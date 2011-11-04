@@ -3,7 +3,7 @@
 This is the documentation for the core Cytoscape Web object.  In addition, there are two objects that are integral to using Cytoscape Web:
 
  * [Element](Documentation/Element): a node or an edge
- * [Element](Documentation/Collection): a set of elements
+ * [Collection](Documentation/Collection): a set of elements
 
 ## Core Cytoscape Web object
 
