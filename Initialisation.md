@@ -67,4 +67,4 @@ An instance of Cytoscape Web has a number of options that can be set on initiali
  * **style** : `object` : A [visual style object](VisualStyleOptions).  The default style of the renderer specified in `renderer` is used by default.
 
  * **ready** : `function(cy)` : A callback function that is called when Cytoscape Web is ready to be interacted with.  You can not call functions on the `cy` object before this function executes.
-  * **cy** : `object` : The core Cytoscape Web object, through which you access the API.
+  * **cy** : `object` : The [core Cytoscape Web object](Core), through which you access the API.
