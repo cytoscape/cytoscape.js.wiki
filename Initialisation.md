@@ -5,7 +5,7 @@ You can initialise Cytoscape Web in one of two ways.  There is a jQuery style an
 
 You can initialise Cytoscape Web on a HTML element using the traditional jQuery style: 
 
-```
+```js
 $("#cy").cytoscapeweb({
   ready: function(cy){
     // you can access the core object API through cy
@@ -18,7 +18,7 @@ This initialises Cytoscape Web and returns back to you your instance of jQuery. 
 
 For example, 
 
-```
+```js
 $("#cy").cytoscapeweb(options).css("background", "red");
 ```
 
@@ -27,7 +27,7 @@ $("#cy").cytoscapeweb(options).css("background", "red");
 ## Object style
 
 You can initialise Cytoscape Web on a HTML element using a jQuery selector.
-```
+```js
 var cy = $.cytoscapeweb({
   selector: "#cy",
   ready: function(cy){
