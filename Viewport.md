@@ -1,3 +1,5 @@
+# Viewport manipulation
+
 ## [cy.center()](Core-center)
 Centre the graph on a [collection](Collection).
 
