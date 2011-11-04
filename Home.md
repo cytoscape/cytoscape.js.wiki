@@ -7,7 +7,7 @@ This is the documentation for the core Cytoscape Web object.  In addition, there
  * [Element](wiki/Element): a node or an edge
  * [Collection](wiki/Collection): a set of elements
 
-## Core API
+## Core API documentation
 
 The core Cytoscape Web object is your interface to the Cytoscape Web visualisation.  It is your entry point to Cytoscape Web:  All of Cytoscape Web's features are accessed through this object.
 
