@@ -15,5 +15,5 @@ The core Cytoscape Web object has a number of functions, which are detailed in t
 
  * [Initialisation](wiki/Initialisation): creating an instance of Cytoscape Web
  * [Viewport manipulation](wiki/Viewport): manipulating the view of the nodes and edges (e.g. panning and zooming)
- * [Graph manipulation](wiki/Graph): accessing, loading, adding, and removing [elements](Documentation/Element) from the graph
+ * [Graph manipulation](wiki/Graph): accessing, loading, adding, and removing [elements](wiki/Element) from the graph
  * [Events](wiki/Events): handling events
