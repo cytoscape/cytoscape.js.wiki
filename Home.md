@@ -1,1 +1,1 @@
-Welcome to the cytoscapeweb wiki!
+[Documentation](Documentation)
