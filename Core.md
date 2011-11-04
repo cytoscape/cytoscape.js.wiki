@@ -4,8 +4,8 @@
 
 This is the documentation for the core Cytoscape Web object.  In addition, there are two objects that are integral to using Cytoscape Web:
 
- * [Element](wiki/Element): a node or an edge
- * [Collection](wiki/Collection): a set of elements
+ * [Element](Element): a node or an edge
+ * [Collection](Collection): a set of elements
 
 ## Core API documentation
 
@@ -13,7 +13,7 @@ The core Cytoscape Web object is your interface to the Cytoscape Web visualisati
 
 The core Cytoscape Web object has a number of functions, which are detailed in the categories below.
 
- * [Initialisation](wiki/Initialisation): creating an instance of Cytoscape Web
- * [Viewport manipulation](wiki/Viewport): manipulating the view of the nodes and edges (e.g. panning and zooming)
- * [Graph manipulation](wiki/Graph): accessing, loading, adding, and removing [elements](wiki/Element) from the graph
- * [Events](wiki/Events): handling events
+ * [Initialisation](Initialisation): creating an instance of Cytoscape Web
+ * [Viewport manipulation](Viewport): manipulating the view of the nodes and edges (e.g. panning and zooming)
+ * [Graph manipulation](Graph): accessing, loading, adding, and removing [elements](wiki/Element) from the graph
+ * [Events](Events): handling events
