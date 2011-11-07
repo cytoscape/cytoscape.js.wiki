@@ -1,12 +1,12 @@
 # cy.center()
 
-Pans the graph to the centre of a [Collection](collection).
+Pans the graph to the centre of a [collection](Collection).
 
 > ## cy.center( collection )
-> * **collection** : The [Collection](collection) to centre the graph on.
+> * **collection** : The [collection](Collection) to centre the graph on.
 >
 > ## cy.center( element )
-> * **element** : The [Element](element) to centre the graph on.
+> * **element** : The [element](Element) to centre the graph on.
 
 ## Details
 
