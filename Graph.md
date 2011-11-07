@@ -3,12 +3,6 @@
 ## [cy.add()](Core-add)
 Add elements to the graph.
 
-## [cy.addEdges()](Core-addEdges)
-Add edges to the graph.
-
-## [cy.addNodes()](Core-addNodes)
-Add nodes to the graph.
-
 ## [cy.remove()](Core-remove)
 Remove elements from the graph.
 
