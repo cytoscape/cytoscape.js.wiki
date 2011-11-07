@@ -13,7 +13,7 @@ Add elements to the graph.
 > ## cy.add( element )
 > * **element** : An [element](Element).
 
-## Description
+## Details
 
 If plain element objects are used, then [a specific format for the objects](ElementObject) must be followed.  It is important to note that the `group` attribute must be specified for plain objects, as this function can not infer whether the elements added are nodes or edges.
 
