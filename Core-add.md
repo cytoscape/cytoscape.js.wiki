@@ -13,11 +13,11 @@ Add elements to the graph.
 > ## cy.add( element )
 > * **element** : An [element](Element).
 
-If plain element objects are used, then [a specific format for the objects](ElementObject) must be followed.
+If plain element objects are used, then [a specific format for the objects](ElementObject) must be followed.  It is important to note that the `group` attribute must be specified for plain objects, as this function can not infer whether the elements added are nodes or edges.
 
 ## Examples
 
-Add an element with a position
+Add nodes and edges to the graph as plain objects:
 
 ```js
 cy.add([
@@ -25,3 +25,16 @@ cy.add([
   { group: "nodes", data: { id: "n1" }, position: { x: 200, y: 200 } },
   { group: "edges", data: { id: "e0", source: "n0", target: "n1" } }
 ]);
+
+Add elements:
+
+```js
+var n0 = cy.node("n1");
+var n1 = cy.node("n2");
+var e0 = cy.edge("e0");
+n1.collection().add(n2).add(n3).remove(); // remove n0, n1, and e0
+
+var n1e0 = n1.collection().add(e0);
+cy.add(n0); // add a single element, n0
+cy.add(n1e0); // add the collection of n1 and e0
+```
