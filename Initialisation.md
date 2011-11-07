@@ -32,6 +32,7 @@ var cy = $("#cy").cytoscapeweb("get"); // now we have a global reference to `cy`
 Alternatively, you can call functions on the Cytoscape Web object associated with a particular HTML element by using the jQuery function call pettern:
 
 ```js
+// pattern: $("#cy").cytoscapeweb(functionName, param1, param2, param3, ...)
 $("#cy").cytoscapeweb("elements", "[weight>20]");
 cy.elements("[weight>20]"); // functionally the same as the above line
 ```
