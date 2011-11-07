@@ -74,7 +74,10 @@ $("#cy").cytoscapeweb({
   renderer: { ... },
   style: { ... },
   ready: function(cy){ ... },
-  elements: { ... }
+  elements: {
+    nodes: [ ... ],
+    edges: [ ... ]
+  }
 });
 
 $.cytoscapeweb({
@@ -92,4 +95,4 @@ $.cytoscapeweb({
  * **ready** : A callback function that is called when Cytoscape Web is ready to be interacted with.  You can not call functions on the `cy` object before this function executes.
   * **cy** : `object` : The [core Cytoscape Web object](Core), through which you access the API.
 
- * **elements** : An [raw elements data object](ElementsDataObject) that specifies details about the nodes and edges in your graph.
+ * **elements.nodes** & **elements.edges** : An array of [raw elements data object](ElementsDataObject) that specifies details about a particular node or edge in your graph.
