@@ -1,6 +1,5 @@
 You can initialise Cytoscape Web in one of two ways.  There is a jQuery style and an object style.  The choice of style is a matter of preference, since neither one will limit what you can do with it.
 
-
 ## jQuery style
 
 You can initialise Cytoscape Web on a HTML element using the traditional jQuery style: 
@@ -96,3 +95,16 @@ $.cytoscapeweb({
   * **cy** : `object` : The [core Cytoscape Web object](Core), through which you access the API.
 
  * **elements.nodes** & **elements.edges** : An array of [raw elements data object](ElementsDataObject) that specifies details about a particular node or edge in your graph.
+
+## Short alias
+
+Cytoscape Web can also be called using a shorter alias, `cy`, for convenience.
+
+For example:
+
+```js
+$("#cy").cy(options); // this line is functionally the same as the longer line below
+$("#cy").cytoscapeweb(options);
+```
+
+It is important to note that if `jQuery.cy` or `jQuery.fn.cy` has already been defined, then Cytoscape Web will not allow the use of the short `cy` alias to avoid naming collisions.
