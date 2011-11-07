@@ -10,3 +10,5 @@ Cytoscape Web is a [graph](http://en.wikipedia.org/wiki/Graph_theory) visualisat
 Cytoscape Web allows you to easily display graphs in your websites.  Because Cytoscape Web allows the user to interact with the graph and the library allows the client to hook into user events, Cytoscape Web is easily integrated into your webapp.
 
 Cytoscape Web also has graph analysis in mind:  The library contains a slew of useful functions in graph theory.
+
+Cytoscape Web was developed at the [Donnelly Centre](http://tdccbr.med.utoronto.ca/) at the [University of Toronto](http://www.utoronto.ca/).
