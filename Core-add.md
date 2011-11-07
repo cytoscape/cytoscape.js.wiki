@@ -8,6 +8,9 @@ Add elements to the graph.
 > **cy.add( collection )**
 > --
 > * **collection** A [collection](Collection) of elements.
-> * **Foo** Another thing
+> 
+> **cy.add( element )**
+> --
+> * **element** An [element](Element).
 
 TODO description paragraphs
