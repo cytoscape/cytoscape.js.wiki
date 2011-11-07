@@ -24,16 +24,16 @@ $("#cy").cytoscapeweb(options).css("background", "red");
 
 Because this style doesn't give you access to the `cy` object outside of the callback function, there is an option to get the `cy` object from a jQuery selector.
 
+```js
+$("#cy").cytoscapeweb(options);
+var cy = $("#cy").cytoscapeweb("get"); // now we have a global reference to `cy`
+```
+
 Alternatively, you can call functions on the Cytoscape Web object associated with a particular HTML element by using the jQuery function call pettern:
 
 ```js
 $("#cy").cytoscapeweb("elements", "[weight>20]");
 cy.elements("[weight>20]"); // functionally the same as the above line
-```
-
-```js
-$("#cy").cytoscapeweb(options);
-var cy = $("#cy").cytoscapeweb("get"); // now we have a global reference to `cy`
 ```
 
 
