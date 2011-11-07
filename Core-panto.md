@@ -5,6 +5,10 @@ Pans the graph to a specified rendered [position](Position).
 > ## cy.panTo( position )
 > * **position** : The rendered [position](Position) to pan the graph to.
 
+## Details
+
+This function pans the graph viewport origin to the specified rendered pixel [position](Position).
+
 ## Examples
 
 Pan the graph to (100, 100) rendered pixels.
