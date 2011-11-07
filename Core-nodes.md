@@ -1,5 +1,5 @@
-# cy.nodes() & cy.edges() & cy.elements()
-Get particular elements with a [selector](Selector).
+# cy.nodes(), cy.edges(), cy.elements(), & cy.filter()
+Get particular elements with a [selector](Selector) or a [filter function](FilterFunction).
 
 > ## cy.nodes( selector )
 > * **selector** : Nodes matching this selector are returned.
@@ -9,6 +9,12 @@ Get particular elements with a [selector](Selector).
 >
 > ## cy.elements( selector )
 > * **selector** : Elements (nodes and edges) matching this selector are returned.
+>
+> ## cy.filter( selector )
+> * **selector** : Elements (nodes and edges) matching this selector are returned.
+>
+> ## cy.filter( function(i, element) )
+> * **function(i, element)** : The [filter function](FilterFunction).  Elements for which this function returns `true` are returned by `cy.filter()`.
 
 ## Details
 
@@ -29,4 +35,15 @@ var collection = cy.edges("[source=n0]");
 Get all nodes and edges with weight greater than 50:
 ```js
 var collection = cy.elements("[weight>50]");
+collection = cy.filter("[weight>50]"); // works the same as the above line
+```
+
+Get nodes with weight greater than 50 with a filter function:
+```js
+var collection = cy.filter(function(i, element){
+  if( element.isNode() && element.data("weight") > 50 ){
+    return true;
+  }
+  return false;
+});
 ```
