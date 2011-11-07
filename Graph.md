@@ -9,7 +9,7 @@ Remove elements from the graph.
 ## [cy.node()](Core-node)
 Get a node by its ID.
 
-## [cy.edge()](Core-edge)
+## [cy.edge()](Core-node)
 Get an edge by its ID.
 
 ## [cy.nodes()](Core-nodes)
