@@ -6,6 +6,9 @@ Add elements to the graph.
 ## [cy.remove()](Core-remove)
 Remove elements from the graph.
 
+## [cy.load()](Core-load)
+Load a graph into Cytoscape Web.
+
 ## [cy.node()](Core-node)
 Get a node by its ID.
 
