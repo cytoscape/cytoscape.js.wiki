@@ -10,7 +10,7 @@ Pans the graph to a specified rendered [position](Position).
 Pan the graph to (100, 100) rendered pixels.
 ```js
 cy.panTo({
-  x: 100, // note these fields work with the SVG renderer but an alternate renderer may use different coordinates
-  y: 100
+  x: 100, // note these fields work with the SVG renderer
+  y: 100  // but an alternate renderer may use different coordinates
 });
 ```
