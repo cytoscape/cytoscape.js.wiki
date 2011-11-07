@@ -25,6 +25,7 @@ cy.add([
   { group: "nodes", data: { id: "n1" }, position: { x: 200, y: 200 } },
   { group: "edges", data: { id: "e0", source: "n0", target: "n1" } }
 ]);
+```
 
 Add elements:
 
