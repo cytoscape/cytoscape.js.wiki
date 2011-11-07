@@ -21,7 +21,7 @@ Get particular edges with a [selector](Selector).
 ## [cy.elements()](Core-nodes)
 Get particular elements (nodes and edges) with a [selector](Selector).
 
-## [cy.filter()](Core-filter)
+## [cy.filter()](Core-nodes)
 Get particular elements (nodes and edges) with a [selector](Selector) or a [filter function](FilterFunction).
 
 ## [cy.collection()](Core-collection)
