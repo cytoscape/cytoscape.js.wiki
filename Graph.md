@@ -15,7 +15,7 @@ Get an edge by its ID.
 ## [cy.nodes()](Core-nodes)
 Get particular nodes with a [selector](Selector).
 
-## [cy.edges()](Core-edges)
+## [cy.edges()](Core-nodes)
 Get particular edges with a [selector](Selector).
 
 ## [cy.elements()](Core-elements)
