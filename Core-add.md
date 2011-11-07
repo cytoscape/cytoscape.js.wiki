@@ -19,7 +19,7 @@ If plain element objects are used, then [a specific format for the objects](Elem
 
 ## Examples
 
-Add a node.
+Add a node from a plain object.
 
 ```js
 cy.add({ group: "nodes", data: { id: "n0" } });
