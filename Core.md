@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy`.  In addition, there are two objects that are integral to using Cytoscape Web:
+This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`).  In addition, there are two objects that are integral to using Cytoscape Web:
 
  * [Element](Element): a node or an edge
  * [Collection](Collection): a set of elements
