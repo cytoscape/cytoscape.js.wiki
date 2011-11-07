@@ -1,4 +1,4 @@
-# Extensions
+# Core extensions
 
 These functions use extensions of Cytoscape Web's [core](Core).  Though the included extensions in Cytoscape Web meet the needs of most clients, you can [write your own custom extensions](Extensions) to Cytoscape Web.
 
