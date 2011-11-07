@@ -1,4 +1,4 @@
-# The core Cytoscape Web Object
+# The core Cytoscape Web object
 
 ## Introduction
 
