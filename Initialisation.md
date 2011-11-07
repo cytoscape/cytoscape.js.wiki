@@ -107,4 +107,4 @@ $("#cy").cy(options); // this line is functionally the same as the longer line b
 $("#cy").cytoscapeweb(options);
 ```
 
-It is important to note that if `jQuery.cy` or `jQuery.fn.cy` have already been defined, then Cytoscape Web will not allow the use of the short `cy` alias to avoid naming collisions.
+It is important to note that if `jQuery.cy` or `jQuery.fn.cy` has already been defined, then Cytoscape Web will not allow the use of the short `cy` alias to avoid naming collisions.
