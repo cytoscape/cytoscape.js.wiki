@@ -105,6 +105,13 @@ For example:
 ```js
 $("#cy").cy(options); // this line is functionally the same as the longer line below
 $("#cy").cytoscapeweb(options);
+
+var cy = $("#cy").cy("get"); // these lines are also the same
+var cy = $("#cy").cytoscapeweb("get");
+
+$("#cy").cy("nodes", ":selected"); // these lines are also all the same
+$("#cy").cytoscapeweb("nodes", ":selected");
+$("#cy").cy("get").nodes(":selected");
 ```
 
 It is important to note that if `jQuery.cy` or `jQuery.fn.cy` has already been defined, then Cytoscape Web will not allow the use of the short `cy` alias to avoid naming collisions.
