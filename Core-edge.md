@@ -6,12 +6,4 @@ Get an edge by ID.
 
 ## Details
 
-The function will return `null` if no edge with the specified ID exists in the graph.  Removed elements can not be accessed by `cy.edge()`.
-
-## Examples
-
-Get the edge with ID `e0`:
-
-```js
-var e0 = cy.edge("e0");
-```
+Behaviourally identical to `cy.node()` but for edges instead of nodes; see [cy.node()](Core-node) for details.
