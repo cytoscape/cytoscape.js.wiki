@@ -8,3 +8,5 @@
 Cytoscape Web is a [graph](http://en.wikipedia.org/wiki/Graph_theory) visualisation library for the web.  It is written in JavaScript as a [jQuery](http://jquery.com) library.
 
 Cytoscape Web allows you to easily display graphs in your websites.  Because Cytoscape Web allows the user to interact with the graph and the library allows the client to hook into user events, Cytoscape Web is easily integrated into your webapp.
+
+Cytoscape Web also has graph analysis in mind:  The library contains a slew of useful functions in graph theory.
