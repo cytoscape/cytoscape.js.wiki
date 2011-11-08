@@ -13,7 +13,7 @@ Pan the graph to an absolute [position](Position).
 Pan the graph relatively from its current [position](Position).
 
 ## [cy.reset()](Core-reset)
-Reset the graph to the default zoom level and panning [position](Position).
+Reset the graph to the default zoom level and the default [position](Position) for panning.
 
-## cy.zoom()
+## [cy.zoom()](Core-zoom)
 Adjust the zoom level of the graph.
