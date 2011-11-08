@@ -2,6 +2,6 @@ An element is the object that represents a node or edge in a graph.  For the pla
 
 ## Element API documentation
 
- * Data, state, & manipulation : reading and manipulating data and state stored in an element
- * Events : handling events
- * Graph theory : useful graph theory functions
+ * [Data, state, & manipulation](ElementData) : reading and manipulating data and state stored in an element
+ * [Events](ElementEvents) : handling events
+ * [Graph theory](ElementGraphTheory) : useful graph theory functions
