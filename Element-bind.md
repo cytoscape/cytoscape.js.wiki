@@ -23,10 +23,17 @@ You can use the functions named after their corresponding events as a shortcut t
 
 ## Examples
 
-Bind to mouse clicks.
+Bind to mouse clicks:
 ```js
 cy.nodes().bind("click", function(event){
   var id = this.data("id"); // `this` holds the 
   console.log( "Clicked node %s", id );
+});
+```
+
+Change the node color to red when clicking `n0`:
+```js
+cy.node("n0").bind("click", function(){
+  this.bypass("fillColor", "red");
 });
 ```
