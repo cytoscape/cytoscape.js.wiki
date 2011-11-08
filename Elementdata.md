@@ -1,4 +1,4 @@
-# Element data, state, & manipulation
+# Element data, type, & manipulation
 
 ## [ele.data()](Element-data)
 Read and write client-defined data associated with the element.
