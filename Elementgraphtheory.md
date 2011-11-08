@@ -5,6 +5,9 @@
 ### [ele.collection()](Element-collection)
 Make a collection from the element.
 
+### [ele.same()](Element-same)
+Determine whether this element is the same as another, specified element.
+
 ### [ele.allAreNeighbors()](Element-allAreNeighbors)
 Determine whether everything in the specified collection is in the neighborhood of the element.
 
