@@ -1,5 +1,7 @@
 # ele.bind() & col.bind()
 
+Bind to a single element, or bind to all elements in a collection.
+
 > ## ele.bind( eventType, function(eventObject) )
 > * **eventType** The [event type](EventType) to bind to the element.
 > * **function(eventObject)** The callback function to be executed when the event occurs.
