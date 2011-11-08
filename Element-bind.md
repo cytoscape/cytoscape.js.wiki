@@ -1,4 +1,4 @@
-# ele.bind()
+# ele.bind(), ele.one(), 
 
 > ## ele.bind( eventType, function(eventObject) )
 > * **eventType** The name of the event to bind to.
@@ -7,9 +7,18 @@
 > ## ele.one( eventType, function(eventObject) )
 > * **eventType** The name of the event to bind to.
 > * **function(eventObject)** The callback function to be executed only on the first time the event occurs after binding with ele.one().
+>
+> ## col.bind( eventType, function(eventObject) )
+> * **eventType** The name of the event to bind to.
+> * **function(eventObject)** The callback function to be executed when the event occurs.
+>
+> ## col.one( eventType, function(eventObject) )
+> * **eventType** The name of the event to bind to.
+> * **function(eventObject)** The callback function to be executed only on the first time the event occurs after binding with ele.one().
 
 ## Details
 
+Note that when binding to a collection with col.one(), it is the same as calling ele.one() individually on each element in the collection.
 
 ## Examples
 
@@ -32,3 +41,5 @@ You can use the functions named after their corresponding events as a shortcut t
 * [ele.bypass()](Element-bypass) : when the element bypass is changed
 * [ele.lock()](Element-lock) : when the element is locked
 * [ele.unlock()](Element-unlock) : when the element is unlocked
+
+TODO more
