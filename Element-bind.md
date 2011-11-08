@@ -31,7 +31,7 @@ cy.nodes().bind("click", function(event){
 });
 ```
 
-Change the node color to red when clicking `n0`:
+Change the color of node `n0` to red on click:
 ```js
 cy.node("n0").bind("click", function(){
   this.bypass("fillColor", "red");
