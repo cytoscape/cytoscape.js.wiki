@@ -15,5 +15,5 @@ Pan the graph relatively from its current [position](Position).
 ## [cy.reset()](Core-reset)
 Reset the graph to the default zoom level and panning [position](Position).
 
-## [cy.zoom()](Core-zoom)
+## cy.zoom()
 Adjust the zoom level of the graph.
