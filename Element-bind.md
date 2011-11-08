@@ -18,7 +18,7 @@
 
 ## Details
 
-Note that when binding to a collection with col.one(), it is the same as calling ele.one() individually on each element in the collection.
+Note that when binding to a collection with `col.one()`, it is the same as calling `ele.one()` individually on each element in the collection.
 
 ## Examples
 
