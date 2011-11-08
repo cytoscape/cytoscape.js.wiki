@@ -1,11 +1,11 @@
 # ele.bind() & col.bind()
 
 > ## ele.bind( eventType, function(eventObject) )
-> * **eventType** The name of the event to bind to.
+> * **eventType** The name of the event to bind to the element.
 > * **function(eventObject)** The callback function to be executed when the event occurs.
 >
 > ## col.bind( eventType, function(eventObject) )
-> * **eventType** The name of the event to bind to.
+> * **eventType** The name of the event to bind to the collection.
 > * **function(eventObject)** The callback function to be executed when the event occurs.
 
 ## Details
