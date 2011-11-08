@@ -11,3 +11,15 @@ Get the model dimensions of the node.
 
 ## [node.renderedDimensions()](Element-renderedDimensions)
 Get the rendered (i.e. on-screen) dimensions of the node.
+
+## [node.grabbed()](Element-grabbed)
+Get whether a node is currently grabbed, meaning the user is moving the node.
+
+## [node.lock()](Element-lock)
+Lock a node so it is unmoveable.
+
+## [node.unlock()](Element-unlock)
+Unlock a node so it is moveable.
+
+## [node.locked()](Element-locked)
+Get whether a node is locked.
