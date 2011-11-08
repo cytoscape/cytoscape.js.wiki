@@ -26,7 +26,7 @@ You can use the functions named after their corresponding events as a shortcut t
 Bind to mouse clicks:
 ```js
 cy.nodes().bind("click", function(event){
-  var id = this.data("id"); // `this` holds the reference to the element that was clicked
+  var id = this.data("id"); // `this` holds the reference to the element that triggered the event
   console.log( "Clicked node %s", id );
 });
 ```
