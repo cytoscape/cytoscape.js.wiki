@@ -1,4 +1,4 @@
-# ele.bind(), ele.one(), 
+# ele.bind() & col.bind()
 
 > ## ele.bind( eventType, function(eventObject) )
 > * **eventType** The name of the event to bind to.
