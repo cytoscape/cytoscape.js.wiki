@@ -1,4 +1,4 @@
-# Element data & type
+# Element data & group
 
 ## [ele.data()](Element-data)
 Read and write client-defined data associated with the element.
