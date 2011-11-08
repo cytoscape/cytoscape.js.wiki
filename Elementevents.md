@@ -18,5 +18,5 @@ TODO more
 ## [ele.unbind()](Element-unbind)
 Remove a callback function to be called when an event occurs for the element.
 
-## [ele.one()](Element-bind)
+## [ele.one()](Element-one)
 Add a callback function to be called one time when an event first occurs for the element.
