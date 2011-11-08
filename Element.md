@@ -10,7 +10,7 @@ You can access the element API by getting an element from the graph.  You can ge
  * [Events](ElementEvents) : handling events
  * [Graph theory](ElementGraphTheory) : useful graph theory functions
 
-## Element typing
+## Element typing (aka "group")
 
 The type of an element&mdash;whether it is a node or an edge&mdash;is determined by its group.  It is an immutable property, which can be accessed via the [`ele.group()`](Element-group) function.
 
