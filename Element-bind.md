@@ -2,7 +2,7 @@
 
 Execute a function whenever an event occurs 
 
- * on the specified element (as per`ele.bind()`) or 
+ * on the specified element (as per `ele.bind()`) or 
  * on any element in the specified collection of elements (as per `col.bind()`).
 
 > ## ele.bind( eventType, function(eventObject) )
