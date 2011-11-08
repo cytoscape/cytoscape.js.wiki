@@ -7,6 +7,7 @@ You can access the element API by getting an element from the graph.  You can ge
  * [Graph manipulation](ElementGraphManipulation) : adding and removing an element
  * [Data & group](ElementData) : reading and manipulating data and group stored in an element
  * [Dimensions & positioning](ElementPositioning) : reading and manipulating an element's dimensions and position
+ * [Styling](ElementStyle) : reading and altering an element's visual style
  * [Events](ElementEvents) : handling events
  * [Graph theory](ElementGraphTheory) : useful graph theory functions
 
