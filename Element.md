@@ -5,7 +5,7 @@ An element is the object that represents a node or edge in a graph.  For the pla
 You can access the element API by getting an element from the graph.  You can get elements via the [graph manipulation and accessor functions](Graph) in the core object API.
 
  * [Graph manipulation](ElementGraphManipulation) : adding and removing an element
- * [Data & group](ElementData) : reading and manipulating data and group stored in an element
+ * [Data & group](ElementData) : storing and reading client data for an element, and reading an element's group
  * [Dimensions & positioning](ElementPositioning) : reading and manipulating an element's dimensions and position
  * [Styling](ElementStyle) : reading and altering an element's visual style
  * [Events](ElementEvents) : handling events
