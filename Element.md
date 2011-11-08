@@ -10,6 +10,6 @@ You can access the element API by getting an element from the graph.  You can ge
 
 ## Element typing
 
-The type of an element&mdash;whether it is a node or an edge&mdash;is determined by its group.  It is an immutable property, which can be accessed via the [ele.group()](Element-group) function.
+The type of an element&mdash;whether it is a node or an edge&mdash;is determined by its group.  It is an immutable property, which can be accessed via the [`ele.group()`](Element-group) function.
 
 It is important to note that some element functions only work on nodes and others only work on edges.  These functions are denoted by `node.someFunction()` or `edge.someFunction` rather than `ele.someFunction`.
