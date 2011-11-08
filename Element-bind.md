@@ -4,17 +4,9 @@
 > * **eventType** The name of the event to bind to.
 > * **function(eventObject)** The callback function to be executed when the event occurs.
 >
-> ## ele.one( eventType, function(eventObject) )
-> * **eventType** The name of the event to bind to.
-> * **function(eventObject)** The callback function to be executed only on the first time the event occurs after binding with ele.one().
->
 > ## col.bind( eventType, function(eventObject) )
 > * **eventType** The name of the event to bind to.
 > * **function(eventObject)** The callback function to be executed when the event occurs.
->
-> ## col.one( eventType, function(eventObject) )
-> * **eventType** The name of the event to bind to.
-> * **function(eventObject)** The callback function to be executed only on the first time the event occurs after binding with ele.one().
 
 ## Details
 
