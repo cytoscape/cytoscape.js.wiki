@@ -11,3 +11,7 @@ You can access the collection API by getting a collection from the graph.  You c
  * [Selection](CollectionSelection) : setting and getting whether elements are selected
  * [Events](CollectionEvents) : handling events
  * [Graph theory](CollectionGraphTheory) : useful graph theory functions
+
+## Details
+
+A collection has an extended version of the [element API](Element):  Every function that an element has can also be used on a collection&mdash;it's like calling the function on each individual element.
