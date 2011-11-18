@@ -2,6 +2,7 @@
 
 > ## cy.zoom( level ) : Set the current zoom level
 > * **level** : The zoom level to zoom to.
+>
 > ## cy.zoom() : Get the current zoom level
 
 ## Details
