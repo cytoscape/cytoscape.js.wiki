@@ -6,7 +6,7 @@ Centre the graph on a [collection](Collection).
 ## [cy.fit()](Core-fit)
 Fit the graph to a [collection](Collection).
 
-## [cy.panTo()](Core-panTo)
+## [cy.pan()](Core-pan)
 Pan the graph to an absolute [position](Position).
 
 ## [cy.panBy()](Core-panBy)
