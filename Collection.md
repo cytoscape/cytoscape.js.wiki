@@ -1,0 +1,13 @@
+A collection is an object that contains a set of [elements](Element).  For the plain object used to create an element when loading a graph, see [the plain element documentation](ElementObject).
+
+## Collection API documentation
+
+You can access the collection API by getting a collection from the graph.  You can get elements via the [graph manipulation and accessor functions](Graph) in the core object API.
+
+ * [Graph manipulation](CollectionGraphManipulation) : adding and removing elements from the graph
+ * [Data & group](CollectionData) : storing and reading client data for elements, and reading an elements' groups
+ * [Dimensions & positioning](CollectionPositioning) : reading and manipulating dimensions and position
+ * [Styling](CollectionStyle) : reading and altering visual style
+ * [Selection](CollectionSelection) : setting and getting whether elements are selected
+ * [Events](CollectionEvents) : handling events
+ * [Graph theory](CollectionGraphTheory) : useful graph theory functions
