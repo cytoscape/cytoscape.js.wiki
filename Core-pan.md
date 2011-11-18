@@ -3,7 +3,11 @@
 Pans the graph to a specified rendered [position](Position).
 
 > ## cy.pan( position )
+> Sets the panning position of the graph.
 > * **position** : The rendered [position](Position) to pan the graph to.
+>
+> ## cy.pan()
+> Gets the panning position of the graph.
 
 ## Details
 
@@ -17,4 +21,6 @@ cy.pan({
   x: 100, // note these fields work with the SVG renderer
   y: 100  // but an alternate renderer may use different coordinates
 });
+
+console.log( cy.pan() ); // prints { x: 100, y: 100 }
 ```
