@@ -6,8 +6,8 @@ You can access the collection API by getting a collection from the graph.  You c
 
  * [Graph manipulation](CollectionGraphManipulation) : adding and removing elements from the graph
  * [Collection manipulation](CollectionManipulation) : adding and removing elements from the collection
- * [Data &amp;amp; group](CollectionData) : storing and reading client data for elements, and reading an elements&amp;#39; groups
- * [Dimensions &amp;amp; positioning](CollectionPositioning) : reading and manipulating dimensions and position
+ * [Data & group](CollectionData) : storing and reading client data for elements, and reading an elements&amp;#39; groups
+ * [Dimensions & positioning](CollectionPositioning) : reading and manipulating dimensions and position
  * [Styling](CollectionStyle) : reading and altering visual style
  * [Selection](CollectionSelection) : setting and getting whether elements are selected
  * [Events](CollectionEvents) : handling events
