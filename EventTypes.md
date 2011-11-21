@@ -23,7 +23,7 @@ There are a number of event types that you can bind to with Cytoscape Web.  They
  * **grab** : when an element is grabbed by the mouse cursor or a finger on a touch input
  * **free** : when an element is freed (i.e. goes from `ele.grabbed() == true` to `ele.grabbed() == false`)
  * **position** : when an element changes position
- * **data** : when an element&amp;amp;#39;s data is changed
- * **bypass** : when an element&amp;amp;#39;s bypass is changed&amp;amp;#39;
+ * **data** : when an element's data is changed
+ * **bypass** : when an element's bypass is changed&amp;amp;amp;#39;
  * **add** : when an element is added to the graph
  * **remove** : when an element is removed from the graph
