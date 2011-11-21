@@ -1,17 +1,17 @@
 # cy.add()
 Add elements to the graph.
 
-> ## cy.add( elementsAsPlainObj )
-> * **elementsAsPlainObj** : An array of elements specified by plain objects.
-> 
-> ## cy.add( elementAsPlainObj )
-> * **elementAsPlainObj** : A single element specified by a plain object.
-> 
-> ## cy.add( collection )
-> * **collection** : A [collection](Collection) of elements.
-> 
-> ## cy.add( element )
-> * **element** : An [element](Element).
+&gt; ## cy.add( elementsAsPlainObj )
+&gt; * **elementsAsPlainObj** : An array of elements specified by [plain objects](ElementObject).
+&gt; 
+&gt; ## cy.add( elementAsPlainObj )
+&gt; * **elementAsPlainObj** : A single element specified by a [plain object](ElementObject).
+&gt; 
+&gt; ## cy.add( collection )
+&gt; * **collection** : A [collection](Collection) of elements.
+&gt; 
+&gt; ## cy.add( element )
+&gt; * **element** : An [element](Element).
 
 ## Details
 
@@ -22,25 +22,25 @@ If plain element objects are used, then [a specific format for the objects](Elem
 Add a node from a plain object.
 
 ```js
-cy.add({ group: "nodes", data: { id: "n0" } });
+cy.add({ group: &quot;nodes&quot;, data: { id: &quot;n0&quot; } });
 ```
 
 Add nodes and edges to the graph as plain objects:
 
 ```js
 cy.add([
-  { group: "nodes", data: { id: "n0" }, position: { x: 100, y: 100 } },
-  { group: "nodes", data: { id: "n1" }, position: { x: 200, y: 200 } },
-  { group: "edges", data: { id: "e0", source: "n0", target: "n1" } }
+  { group: &quot;nodes&quot;, data: { id: &quot;n0&quot; }, position: { x: 100, y: 100 } },
+  { group: &quot;nodes&quot;, data: { id: &quot;n1&quot; }, position: { x: 200, y: 200 } },
+  { group: &quot;edges&quot;, data: { id: &quot;e0&quot;, source: &quot;n0&quot;, target: &quot;n1&quot; } }
 ]);
 ```
 
 Add elements:
 
 ```js
-var n0 = cy.node("n1");
-var n1 = cy.node("n2");
-var e0 = cy.edge("e0");
+var n0 = cy.node(&quot;n1&quot;);
+var n1 = cy.node(&quot;n2&quot;);
+var e0 = cy.edge(&quot;e0&quot;);
 n1.collection().add(n2).add(n3).remove(); // remove n0, n1, and e0
 
 var n1e0 = n1.collection().add(e0);
