@@ -4,7 +4,7 @@
 Add a callback function to be called every time an event occurs for any element in the collection.
 
 ## [col.unbind()](Element-unbind)
-Remove a callback function to be called when an event occurs for any element in the collection.
+Remove a callback function bound by `col.bind()`, `col.one()`, or `col.once()`.
 
 ## [col.one()](Element-one)
 Add a callback function to be called one time when an event first occurs for each element.
@@ -16,4 +16,4 @@ Add a callback function to be called one time when an event first occurs for any
 Add a callback function to be called every time an event occurs for any element that ever matches the current top-level selector.
 
 ## [col.die()](Collection-die)
-Remove a callback function to be called every time an event occurs for any element that ever matches the current top-level selector.
+Remove a callback function bound via `col.live()`.
