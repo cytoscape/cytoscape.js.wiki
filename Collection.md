@@ -5,8 +5,9 @@ A collection is an object that contains a set of [elements](Element).  For the p
 You can access the collection API by getting a collection from the graph.  You can get elements via the [graph manipulation and accessor functions](Graph) in the core object API.
 
  * [Graph manipulation](CollectionGraphManipulation) : adding and removing elements from the graph
- * [Data & group](CollectionData) : storing and reading client data for elements, and reading an elements' groups
- * [Dimensions & positioning](CollectionPositioning) : reading and manipulating dimensions and position
+ * [Collection manipulation](CollectionManipulation) : adding and removing elements from the collection
+ * [Data &amp; group](CollectionData) : storing and reading client data for elements, and reading an elements&#39; groups
+ * [Dimensions &amp; positioning](CollectionPositioning) : reading and manipulating dimensions and position
  * [Styling](CollectionStyle) : reading and altering visual style
  * [Selection](CollectionSelection) : setting and getting whether elements are selected
  * [Events](CollectionEvents) : handling events
@@ -14,7 +15,7 @@ You can access the collection API by getting a collection from the graph.  You c
 
 ## Details
 
-A collection has an extended version of the [element API](Element):  Every function that an element has can also be used on a collection&mdash;it's like calling the function on each individual element.  However, functions that would return a value for an element return in-order arrays of values for collections.  For example:
+A collection has an extended version of the [element API](Element):  Every function that an element has can also be used on a collection&amp;mdash;it&#39;s like calling the function on each individual element.  However, functions that would return a value for an element return in-order arrays of values for collections.  For example:
 
 ```js
 var col = cy.nodes();
