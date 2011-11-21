@@ -6,7 +6,7 @@ Remove elements from the graph.
 > 
 > ## cy.remove( element )
 > * **element** : An [element](Element).
-#
+>
 > ## cy.remove( selector )
 > * **selector** : A [selector](Selector).
 
