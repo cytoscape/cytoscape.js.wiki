@@ -10,7 +10,7 @@ You can access the collection API by getting a collection from the graph.  You c
  * [Styling](CollectionStyle) : reading and altering visual style
  * [Selection](CollectionSelection) : setting and getting whether elements are selected
  * [Events](CollectionEvents) : handling events
- * [Graph theory](CollectionGraphTheory) : useful graph theory functions for accessing statistics, traversing, and modifying collections
+ * [Graph theory](CollectionGraphTheory) : useful graph theory functions for accessing statistics of, traversing about, and modifying collections
 
 ## Details
 
