@@ -15,7 +15,7 @@ You can access the collection API by getting a collection from the graph.  You c
 
 ## Details
 
-A collection has an extended version of the [element API](Element):  Every function that an element has can also be used on a collection&amp;amp;mdash;it&amp;#39;s like calling the function on each individual element.  However, functions that would return a value for an element return in-order arrays of values for collections.  For example:
+A collection has an extended version of the [element API](Element):  Every function that an element has can also be used on a collection&mdash;it's like calling the function on each individual element.  However, functions that would return a value for an element return in-order arrays of values for collections.  For example:
 
 ```js
 var col = cy.nodes();
