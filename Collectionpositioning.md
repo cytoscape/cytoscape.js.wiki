@@ -3,6 +3,9 @@
 ## [nodes.position()](Element-position)
 Get or set the node position.
 
+## [nodes.positions()](Collection-positions)
+Set the position of each node in the collection with a callback function or plain object.
+
 ## [nodes.renderedPosition()](Element-renderedPosition)
 Get the rendered (i.e. on-screen) position of the nodes.
 
