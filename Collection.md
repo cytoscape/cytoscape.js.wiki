@@ -6,8 +6,8 @@ You can access the collection API by getting a collection from the graph.  You c
 
  * [Graph manipulation](CollectionGraphManipulation) : adding and removing elements from the graph
  * [Collection manipulation](CollectionManipulation) : adding and removing elements from the collection
- * [Data &amp; group](CollectionData) : storing and reading client data for elements, and reading an elements&#39; groups
- * [Dimensions &amp; positioning](CollectionPositioning) : reading and manipulating dimensions and position
+ * [Data &amp;amp; group](CollectionData) : storing and reading client data for elements, and reading an elements&amp;#39; groups
+ * [Dimensions &amp;amp; positioning](CollectionPositioning) : reading and manipulating dimensions and position
  * [Styling](CollectionStyle) : reading and altering visual style
  * [Selection](CollectionSelection) : setting and getting whether elements are selected
  * [Events](CollectionEvents) : handling events
@@ -15,11 +15,20 @@ You can access the collection API by getting a collection from the graph.  You c
 
 ## Details
 
-A collection has an extended version of the [element API](Element):  Every function that an element has can also be used on a collection&amp;mdash;it&#39;s like calling the function on each individual element.  However, functions that would return a value for an element return in-order arrays of values for collections.  For example:
+A collection has an extended version of the [element API](Element):  Every function that an element has can also be used on a collection&amp;amp;mdash;it&amp;#39;s like calling the function on each individual element.  However, functions that would return a value for an element return in-order arrays of values for collections.  For example:
 
 ```js
 var col = cy.nodes();
 var data = col.data();
 var shouldBeTrue = data[1] == col.eq(1).data();
 var alsoTrue = data[2] == col[2].data();
+```
+
+Elements in the collection can be accessed similar to in an array, using an index and the `length` property of the collection:
+
+```js
+var col = cy.elements();
+for(var i = 0; i < col.length; i++){
+  col[i].data("foo", "bar");
+}
 ```
