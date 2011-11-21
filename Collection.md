@@ -31,4 +31,19 @@ var col = cy.elements();
 for(var i = 0; i < col.length; i++){
   col[i].data("foo", "bar");
 }
+
+// this loop is the same as above
+for(var i = 0; i < col.size(); i++){ 
+  col.eq(i).data("foo", "bar");
+}
+
+// this loop is also the same as above
+$.each(col, function(i, ele){
+  ele.data("foo", "bar");
+});
+
+// and so is this loop 
+col.each(function(i, ele){
+  ele.data("foo", "bar");
+});
 ```
