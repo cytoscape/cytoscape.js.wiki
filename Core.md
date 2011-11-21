@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`) or simply &quot;the core object&quot;.  In addition, there are two objects that are integral to using Cytoscape Web:
+This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`) or simply &amp;quot;the core object&amp;quot;.  In addition, there are a few objects that are integral to using Cytoscape Web:
 
  * [Element](Element): a node or an edge
  * [Collection](Collection): a set of elements
@@ -10,7 +10,7 @@ This is the documentation for the core Cytoscape Web object, referred to through
 
 ## Core API documentation
 
-The core object is your interface to the Cytoscape Web visualisation.  It is your entry point to Cytoscape Web:  All of Cytoscape Web&#39;s features are accessed through this object.
+The core object is your interface to the Cytoscape Web visualisation.  It is your entry point to Cytoscape Web:  All of Cytoscape Web&amp;#39;s features are accessed through this object.
 
 The core object has a number of functions, which are detailed in the categories below.
 
