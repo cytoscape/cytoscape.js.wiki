@@ -2,23 +2,45 @@
 
 Unbind to an event that happens anywhere in the graph.
 
-> ## cy.unbind( events, handler )
+> ## cy.unbind( events, [handler] )
 >  * **events** : A list of space-separated [event names](EventTypes)
 >  * **handler** : A reference to the handler function to unbind to
+
+## Details
+
+`cy.unbind()` works only for handlers bound directly to the core.
+
+This does not work:
+
+```js
+cy.nodes().bind("click", handler);
+
+// doesn't unbind handler, since handler was bound to a collection
+// of nodes---not the core
+cy.unbind("click"); 
+```
 
 ## Examples
 
 Bind then unbind:
 
 ```js
-var handler = function(){
-  console.log("clicked on cytoweb");
+var handler1 = function(){
+  console.log("handler 1");
 };
 
-cy.bind("click", handler);
-cy.trigger("click"); // handler triggered
+var handler2 = function(){
+  console.log("handler 2");
+};
 
-cy.unbind("click", handler);
-cy.trigger("click"); // handler not triggered
+cy.bind("click", handler1);
+cy.bind("click", handler2);
 
+cy.trigger("click"); // handler1 & handler2 triggered
+
+cy.unbind("click", handler1);
+cy.trigger("click"); // only handler2 triggered 
+
+cy.unbind("click"); // all 
+cy.trigger("click");
 ```
