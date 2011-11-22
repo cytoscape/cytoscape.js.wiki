@@ -7,6 +7,9 @@ This is the documentation for the core Cytoscape Web object, referred to through
  * [Element](Element): a node or an edge
  * [Collection](Collection): a set of elements
  * [Selector](Selector): a string used to select elements in the graph
+ * [Style object](StyleObject) : an object used to describe the visual style of the graph
+ * [Layout object](LayoutObject) : an object used to describe a layout to apply to the graph
+ * [Export object](ExportObject) : an object used to describe an export format to export the graph to
 
 ## Core API documentation
 
