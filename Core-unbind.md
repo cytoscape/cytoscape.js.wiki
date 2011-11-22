@@ -1,9 +1,13 @@
 # cy.unbind()
 
-Unbind to an event that happens anywhere in the graph.
+Unbind to an event that happens anywhere in the graph via `cy.unbind()`, or unbind to an event that occurs specifically on the background of the graph with `cy.background().unbind()`.
 
 > ## cy.unbind( events, [handler] )
 >  * **events** : A list of space-separated [event names](EventTypes)
+>  * **handler** : A reference to the handler function to unbind to
+>
+> ## cy.background().unbind( events, [handler] )
+>  * **events** : A list of space-separated [event names](EventTypes) to unbind to the background
 >  * **handler** : A reference to the handler function to unbind to
 
 ## Details
