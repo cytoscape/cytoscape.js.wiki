@@ -2,14 +2,7 @@
 
 ## Introduction
 
-This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`) or simply &quot;the core object&quot;.  In addition, there are a few objects that are integral to using Cytoscape Web:
-
- * [Element](Element): a node or an edge
- * [Collection](Collection): a set of elements
- * [Selector](Selector): a string used to select elements in the graph
- * [Style object](StyleObject) : an object used to describe the visual style of the graph
- * [Layout object](LayoutObject) : an object used to describe a layout to apply to the graph
- * [Export object](ExportObject) : an object used to describe an export format to export the graph to
+This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`) or simply &quot;the core object&quot;.
 
 ## Core API documentation
 
@@ -22,3 +15,14 @@ The core object has a number of functions, which are detailed in the categories 
  * [Graph manipulation](Graph): accessing, loading, adding, and removing [elements](wiki/Element) from the graph
  * [Events](Events): handling events
  * [Extensions](Extensions): Extensions to the core, including layouts, styling, and exporting
+
+## Other important objects
+
+In addition, there are a few objects that are integral to using Cytoscape Web:
+
+ * [Element](Element): a node or an edge
+ * [Collection](Collection): a set of elements
+ * [Selector](Selector): a string used to select elements in the graph
+ * [Style object](StyleObject) : an object used to describe the visual style of the graph
+ * [Layout object](LayoutObject) : an object used to describe a layout to apply to the graph
+ * [Export object](ExportObject) : an object used to describe an export format to export the graph to
