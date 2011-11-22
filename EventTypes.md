@@ -2,6 +2,20 @@
 
 There are a number of event types that you can bind to with Cytoscape Web.  They are listed below.
 
+Any object that can be bound to (`cy`, `cy.background()`, [elements](Element), and [collections](Collection)) has a set of shortcut functions that can be used in place of `bind()` and `trigger()`.  These shortcut functions share the same name as their corresponding event:
+
+```js
+function handler(){
+  console.log("handler");
+}
+
+cy.nodes().bind("click", handler); // this line
+cy.nodes().click(handler);         // is the same as this line
+
+cy.nodes().trigger("click"); // this line
+cy.nodes().click();          // is the same as this line
+```
+
 ## User input device events
 
 These are normal browser events that you can bind to via Cytoscape Web.  You can bind these events to the [core](Core), to the [background](Events) of the graph, to [elements](Element), or to [collections of elements](Collection).
