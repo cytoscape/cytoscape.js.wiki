@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`) or simply &quot;the core object&quot;.
+This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`), as "the core object", or simply as "the core".
 
 ## Core API documentation
 
