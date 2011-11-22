@@ -85,11 +85,11 @@ $.cytoscapeweb({
 });
 ```
 
- * **layout** : A [layout options object](LayoutOptions).  By default, the [grid layout](GridLayoutOptions) is used with default options.
+ * **layout** : A [layout options object](LayoutObject).  By default, the [grid layout](GridLayout) is used with default options.
 
- * **renderer** : A [renderer options object](RendererOptions).  By default, the [SVG renderer](SvgRendererOptions) is used with default options.
+ * **renderer** : A [renderer options object](RendererObject).  By default, the [SVG renderer](SvgRenderer) is used with default options.
 
- * **style** : A [visual style object](VisualStyleOptions).  The default style of the renderer specified in `renderer` is used by default.
+ * **style** : A [visual style object](StyleObject).  The default style of the renderer specified in `renderer` is used by default.
 
  * **ready** : A callback function that is called when Cytoscape Web is ready to be interacted with.  You can not call functions on the `cy` object before this function executes.
   * **cy** : `object` : The [core Cytoscape Web object](Core), through which you access the API.
