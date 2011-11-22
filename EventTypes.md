@@ -4,7 +4,7 @@ There are a number of event types that you can bind to with Cytoscape Web.  They
 
 ## User input device events
 
-These are normal browser events that you can bind to via Cytoscape Web.  You can bind these events to the core, to the background of the graph, to elements, or to collections of elements.
+These are normal browser events that you can bind to via Cytoscape Web.  You can bind these events to the [core](Core), to the [background](Events) of the graph, to [elements](Element), or to [collections of elements](Collection).
 
  * **mousedown** : when the mouse button is pressed
  * **mouseup** : when the mouse button is released
@@ -18,7 +18,7 @@ These are normal browser events that you can bind to via Cytoscape Web.  You can
 
 ## Graph events
 
-These events are custom to Cytoscape Web.  You can bind to these events for elements and collections of elements.
+These events are custom to Cytoscape Web.  You can bind to these events for [elements](Element) and [collections of elements](Collection).
 
  * **select** : when an element is selected
  * **unselect** : when an element is unselected
