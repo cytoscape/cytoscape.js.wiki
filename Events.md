@@ -2,6 +2,8 @@
 
 These are event functions on the [core API](Core).  There are also event functions for [elements](ElementEvents) and [collections](CollectionEvents).
 
+You can bind to a number of [event types](EventTypes).
+
 ## [cy.bind()](Core-bind)
 Bind to an event that happens anywhere in the graph.
 
