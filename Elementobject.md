@@ -13,4 +13,8 @@ cy.add({
 });
 ```
 
-Only the `group` field is mandatory, though it is strongly recommended to specify an initial position for nodes.  Without an initial position specified, it is up to the renderer to position the node in an arbitrary place.
+For nodes, only the `group` field is mandatory, though it is strongly recommended to specify an initial position.  Without an initial position specified, it is up to the renderer to position the node in an arbitrary place.
+
+For edges, it is also necessary to specify `data.target` and `data.source`, since the source and target of an edge define it.
+
+The `data.id` field is implicitly required.  When elided, the `data.id` field will be given an arbitrary unique ID string.
