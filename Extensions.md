@@ -1,6 +1,6 @@
 # Core extensions
 
-These functions use extensions of Cytoscape Web's [core](Core).  Though the included extensions in Cytoscape Web meet the needs of most clients, you can [write your own custom extensions](WritingExtensions) to Cytoscape Web.
+These functions use extensions of Cytoscape Web's [core](Core).  Though the included extensions in Cytoscape Web meet the needs of most clients, you can [write your own custom extensions](Architecture) to Cytoscape Web.
 
 ## [cy.layout()](Core-layout)
 Apply a layout to the graph, thereby modifying the positions of the nodes.
