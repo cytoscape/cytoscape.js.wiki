@@ -1,5 +1,7 @@
 # Element events
 
+These are functions for binding to events for elements.  You can also bind to [collections](CollectionEvents) and the [core](Events).
+
 ## [ele.bind()](Element-bind)
 Add a callback function to be called every time an event occurs for the element.
 
