@@ -94,7 +94,7 @@ $.cytoscapeweb({
  * **ready** : A callback function that is called when Cytoscape Web is ready to be interacted with.  You can not call functions on the `cy` object before this function executes.
   * **cy** : `object` : The [core Cytoscape Web object](Core), through which you access the API.
 
- * **elements.nodes** & **elements.edges** : An array of [raw elements data object](ElementsDataObject) that specifies details about a particular node or edge in your graph.
+ * **elements.nodes** & **elements.edges** : An array of [raw elements data object](ElementObject) that specifies details about a particular node or edge in your graph.
 
 ## Short alias
 
