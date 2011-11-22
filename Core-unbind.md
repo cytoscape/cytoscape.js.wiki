@@ -41,6 +41,6 @@ cy.trigger("click"); // handler1 & handler2 triggered
 cy.unbind("click", handler1);
 cy.trigger("click"); // only handler2 triggered 
 
-cy.unbind("click"); // all 
-cy.trigger("click");
+cy.unbind("click"); // all click handlers are unbound
+cy.trigger("click"); // nothing triggered
 ```
