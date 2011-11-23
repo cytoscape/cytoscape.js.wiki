@@ -11,5 +11,5 @@ For a collection, an index-aligned array of boolean values is returned such that
 ## Examples
 
 ```js
-var isNode = cy.node("n1").isNode(); // true
+var isItANode = cy.node("n1").isNode(); // true
 ```
