@@ -1,6 +1,6 @@
-# ele.remove() & col.remove()
+# eles.remove()
 
-> ## ele.remove(), col.remove()
+> ## eles.remove()
 
 ## Details
 
