@@ -4,6 +4,14 @@
 
 This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`), as "the core object", or simply as "the core".
 
+There are several types that different functions can be executed on, and the variable names used to denote these types in the documentation are outlined below.
+
+ * `ele.func()` : `func()` works for an element
+ * `eles.func()` : `func()` works for an element and a collection of elements
+ * `col.func()` : `func()` works for a collection of elements
+ * `cy.func()` : `func()` works for the core
+ * `cy.background().func()` : `func()` works for the background
+
 ## Core API documentation
 
 The core object is your interface to the Cytoscape Web visualisation.  It is your entry point to Cytoscape Web:  All of Cytoscape Web's features are accessed through this object.
