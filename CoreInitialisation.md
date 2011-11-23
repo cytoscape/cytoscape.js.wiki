@@ -1,3 +1,5 @@
+# Initialisation
+
 You can initialise Cytoscape Web in one of two ways.  There is a jQuery style and an object style.  The choice of style is a matter of preference, since neither one will limit what you can do with it.
 
 ## jQuery style
