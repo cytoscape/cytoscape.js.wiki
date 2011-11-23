@@ -1,5 +1,7 @@
 # eles.remove()
 
+Remove the element or collection from the graph.
+
 > ## eles.remove()
 
 ## Details
