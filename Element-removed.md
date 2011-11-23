@@ -1,5 +1,7 @@
 # eles.removed()
 
+Get whether an element or collection has been removed from the graph.
+
 > ## eles.removed()
 
 ## Details
