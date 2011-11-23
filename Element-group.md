@@ -1,8 +1,8 @@
-# eles.group()
+# ele.group()
 
 Get the group string for an element or collection.
 
-> ## eles.group()
+> ## ele.group()
 
 ## Details
 
