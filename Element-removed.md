@@ -10,8 +10,8 @@ Get whether the element(s) have been removed.  In the case of a single element, 
 
 A collection also has other, similar functions, including
 
- * [`col.noneRemoved()`](Collection-noneRemoved)
- * [`col.anyRemoved()`](Collection-anyRemoved)
+ * [`col.noneRemoved()`](Collection-noneRemoved),
+ * [`col.anyRemoved()`](Collection-anyRemoved), and
  * [`col.allRemoved()`](Collection-allRemoved).
 
 ## Examples
