@@ -18,11 +18,11 @@ The core object is your interface to the Cytoscape Web visualisation.  It is you
 
 The core object has a number of functions, which are detailed in the categories below.
 
- * [Initialisation](Initialisation): creating an instance of Cytoscape Web
- * [Viewport manipulation](Viewport): manipulating the view of the nodes and edges (e.g. panning and zooming)
- * [Graph manipulation](Graph): accessing, loading, adding, and removing [elements](wiki/Element) from the graph
- * [Events](Events): handling events
- * [Extensions](Extensions): Extensions to the core, including layouts, styling, and exporting
+ * [Initialisation](CoreInitialisation): creating an instance of Cytoscape Web
+ * [Viewport manipulation](CoreViewport): manipulating the view of the nodes and edges (e.g. panning and zooming)
+ * [Graph manipulation](CoreGraph): accessing, loading, adding, and removing [elements](wiki/Element) from the graph
+ * [Events](CoreEvents): handling events
+ * [Extensions](CoreExtensions): Extensions to the core, including layouts, styling, and exporting
 
 ## Other important objects
 
