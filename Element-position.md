@@ -29,3 +29,24 @@ Get the whole position object:
 ```js
 cy.node("n1").position(); // e.g. { x: 100, y: 200 }
 ```
+
+Get the `x` coordinate:
+
+```js
+cy.node("n1").position("x"); // e.g. 100
+```
+
+Set the `x` coordinate:
+
+```js
+cy.node("n1").position("x", 100);
+```
+
+Set the `x` and `y` coordinates via an object:
+
+```js
+cy.node("n1").position({
+  x: 100,
+  y: 200
+});
+```
