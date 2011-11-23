@@ -8,12 +8,6 @@ Get whether an element or collection has been removed from the graph.
 
 Get whether the element(s) have been removed.  In the case of a single element, a single boolean value is returned.  In the case of a collection, an array of booleans is returned with the indices of the array corresponding to the indices of the elements in the collection.
 
-A collection also has other, similar functions, including
-
- * [`col.noneRemoved()`](Collection-noneRemoved),
- * [`col.anyRemoved()`](Collection-anyRemoved), and
- * [`col.allRemoved()`](Collection-allRemoved).
-
 ## Examples
 
 For an element:
