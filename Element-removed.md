@@ -8,12 +8,16 @@ Get whether the element(s) have been removed.  In the case of a single element, 
 
 ## Examples
 
+For an element:
+
 ```js
 var n1 = cy.node("n1");
 console.log( n1.removed() ); // false
 n1.remove();
 console.log( n1.removed() ); // true
 ```
+
+For a collection:
 
 ```js
 var col = cy.nodes();
