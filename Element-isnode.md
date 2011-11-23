@@ -1,8 +1,8 @@
-# eles.isNode()
+# ele.isNode()
 
 Get whether an element is a node, or get whether each element in a collection is a node.
 
-> ## eles.isNode()
+> ## ele.isNode()
 
 ## Details
 
