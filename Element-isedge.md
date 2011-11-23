@@ -2,7 +2,7 @@
 
 Get whether an element is an edge, or get whether each element in a collection is an edge.
 
-> ## eles.isNode()
+> ## eles.isEdge()
 
 ## Details
 
