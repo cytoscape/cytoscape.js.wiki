@@ -1,17 +1,17 @@
-# nodes.position()
+# node.position()
 
 Get or set the position of an element or a collection.
 
-> ## nodes.position()
+> ## node.position()
 > 
-> ## nodes.position( key )
+> ## node.position( key )
 > * **key** : The name of the position dimension to get
 >
-> ## nodes.position( key, value )
+> ## node.position( key, value )
 > * **key** : The name of the position dimension to set
 > * **value** : The value to set to the position dimension
 > 
-> ## nodes.position( obj )
+> ## node.position( obj )
 > * **obj** : A key-value object with position dimensions to update
 
 ## Details
