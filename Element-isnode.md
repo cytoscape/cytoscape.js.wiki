@@ -10,8 +10,6 @@ For a collection, an index-aligned array of boolean values is returned such that
 
  * [`col.anyIsNode()`](Collection-anyIsNode)
  * [`col.allAreNodes()`](Collection-allAreNodes)
- * [`col.anyIsEdge()`](Collection-anyIsEdge)
- * [`col.allAreEdges()`](Collection-allAreEdges)
 
 ## Examples
 
