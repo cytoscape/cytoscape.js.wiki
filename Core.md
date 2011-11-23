@@ -6,11 +6,14 @@ This is the documentation for the core Cytoscape Web object, referred to through
 
 There are several types that different functions can be executed on, and the variable names used to denote these types in the documentation are outlined below.
 
- * `ele.func()` : `func()` works for an [element](Element)
- * `eles.func()` : `func()` works for an [element](Element) and a [collection of elements](Collection)
- * `col.func()` : `func()` works for a [collection of elements](Collection)
- * `cy.func()` : `func()` works for the [core](Core)
- * `cy.background().func()` : `func()` works for the background
+ * `ele.func()` : works for an [element](Element) or a [collection](Collection)
+ * `node.func()` : only works for a node [element](Element) or a [collection](Collection) of nodes
+ * `nodes.func()` : only works for a [collection](Collection) of nodes
+ * `edge.func()` : only works for an edge [element](Element) or a [collection](Collection) of edges
+ * `edges.func()` : only works for a [collection](Collection) of edges
+ * `col.func()` : works only for a [collection of elements](Collection)
+ * `cy.func()` : works for the [core](Core)
+ * `cy.background().func()` : works for the background
 
 ## Core API documentation
 
