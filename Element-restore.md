@@ -1,8 +1,8 @@
-# eles.restore()
+# ele.restore()
 
 Puts an element or a collection back in the graph.
 
-> ## eles.restore()
+> ## ele.restore()
 
 ## Details
 
