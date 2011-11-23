@@ -1,8 +1,8 @@
-# eles.isEdge()
+# ele.isEdge()
 
 Get whether an element is an edge, or get whether each element in a collection is an edge.
 
-> ## eles.isEdge()
+> ## ele.isEdge()
 
 ## Details
 
