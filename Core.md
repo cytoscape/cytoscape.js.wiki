@@ -22,6 +22,8 @@ In addition, there are a few objects that are integral to using Cytoscape Web:
  * [Style object](StyleObject) : an object used to describe the visual style of the graph
  * [Layout object](LayoutObject) : an object used to describe a layout to apply to the graph
  * [Export object](ExportObject) : an object used to describe an export format to export the graph to
+ * [Position object](PositionObject) : an object used to describe a node's position
+ * [Dimensions object](DimensionsObject) : an object used to describe a node's dimensions
 
 
 ## Notation
