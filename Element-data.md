@@ -1,17 +1,17 @@
-# eles.data()
+# ele.data()
 
 Read and write client-defined data associated with the element or collection.
 
-> ## eles.data()
+> ## ele.data()
 > 
-> ## eles.data( key )
+> ## ele.data( key )
 > * **key** : The name of the data field to get
 > 
-> ## eles.data( key, value )
+> ## ele.data( key, value )
 > * **key** : The name of the data field to set
 > * **value** : The value to set to the data field
 > 
-> ## eles.data( obj )
+> ## ele.data( obj )
 > * **obj** : The object of key value pairs to update
 
 ## Details
