@@ -6,7 +6,7 @@ Unlock a node so it is moveable.
 
 ## Details
 
-This function makes it so a node can be moved by the user or programmatically.  You can use this function to make completely static graphs.
+This function makes it so a node can be moved by the user or programmatically.  You can use this function (or equivalently, the `locked` initialisation field for [element objects](ElementObject)) to make completely static graphs.
 
 ## Examples
 
