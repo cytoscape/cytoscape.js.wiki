@@ -15,6 +15,15 @@ Get the rendered (i.e. on-screen) dimensions of the node.
 ## [node.grabbed()](Element-grabbed)
 Get whether a node is currently grabbed, meaning the user is moving the node.
 
+## [node.grabbable()](Element-grabbable)
+Get whether a node is currently grabbable, meaning the user can move the node.
+
+## [node.grabify()](Element-grabify)
+Make a node grabbable, meaning the user can move the node.
+
+## [node.ungrabify()](Element-ungrabify)
+Make a node ungrabbable, meaning the user can not move the node.
+
 ## [node.lock()](Element-lock)
 Lock a node so it is unmoveable.
 
