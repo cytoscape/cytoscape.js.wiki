@@ -1,7 +1,7 @@
 # Element styling
 
 ## [ele.style()](Element-style)
-Get the rendered visual style of the element.
+Get the computed visual style of the element.
 
 ## [ele.bypass()](Element-bypass)
 Override the element's style by setting the bypass, or get the current bypass.
