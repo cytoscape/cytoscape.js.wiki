@@ -10,7 +10,7 @@ cy.add({
   bypass: { ... },
   selected: false, // or true
   locked: false, // or true
-  grabbable: true, // or false
+  grabbable: true // or false
 });
 ```
 
