@@ -20,4 +20,5 @@ It is important to note that the returned neighbourhood is open, meaning that `e
 // assume graph n1 =e1=> n2 =e2=> n3
 cy.node("n2").openNeighborhood(); // (n1, n3, e1, e2)
 cy.node("n1").openNeighborhood(); // (n2, e1)
+cy.edge("e1").openNeighborhood(); // (n1, n2)
 ```
