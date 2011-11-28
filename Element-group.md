@@ -14,5 +14,5 @@ For a collection, an aligned-index array of group strings is returned such that 
 
 ```js
 // get group of node `n1`
-var group = cy.elements("[id = n1]")[0].group();
+var group = cy.elements("[id = n1]")[0].group(); // group == "nodes"
 ```
