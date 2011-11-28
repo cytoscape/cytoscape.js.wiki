@@ -20,4 +20,8 @@ If you want to have a callback function execute once per a collection, use [`col
 
 ## Examples
 
-TODO
+```js
+cy.node("n1").one("click", function(){
+  console.log("1st click of n1");
+});
+```
