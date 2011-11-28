@@ -1,4 +1,5 @@
 # Collection graph theory functions
+An asterisk ( * ) indicates a collection-only function.
 
 ## Elements
 
@@ -8,22 +9,22 @@ Make a collection from the collection.
 ### [ele.same()](Element-same)
 Determine whether this element is the same as another, specified element.
 
-### [col.allSame()](Collection-allSame)
+### * [col.allSame()](Collection-allSame)
 Determine whether this collection contains exactly the same elements as another collection.
 
-### [col.anySame()](Collection-anySame)
+### * [col.anySame()](Collection-anySame)
 Determine whether this collection contains any of the same elements as another collection.
 
 ### [ele.is()](Element-is)
 Determine whether the elements in this collection match a selector.
 
-### [col.not()](Collection-not)
+### * [col.not()](Collection-not)
 Get a collection without a set of specified elements, or get a collection that does not match a specified selector.
 
-### [col.allAre()](Collection-allAre)
+### * [col.allAre()](Collection-allAre)
 Determine whether this collection contains any of the same elements as another collection.
 
-### [col.allAreNeighbors()](Element-allAreNeighbors)
+### * [col.allAreNeighbors()](Element-allAreNeighbors)
 Determine whether everything in the specified collection is in the neighborhood of the collection.
 
 ### [ele.closedNeighborhood()](Element-closedNeighborhood)
@@ -35,28 +36,28 @@ Get the open neighbourhood of the collection.
 ### [ele.neighborhood()](Element-openNeighborhood)
 Get the (implicitly open) neighbourhood of the collection.
 
-### [col.edges()](Collection-edges)
+### * [col.edges()](Collection-edges)
 Get the edges in the collection matching an optional selector.
 
-### [col.nodes()](Collection-nodes)
+### * [col.nodes()](Collection-nodes)
 Get the nodes in the collection matching an optional selector.
 
-### [col.filter()](Collection-filter)
+### * [col.filter()](Collection-filter)
 Get elements that match a specified filter function or selector.
 
-### [col.each()](Collection-each)
+### * [col.each()](Collection-each)
 Call a callback function for each element in the collection.
 
-### [col.eq()](Collection-eq)
+### * [col.eq()](Collection-eq)
 Get the element at a particular index in the collection.
 
-### [col.size()](Collection-size)
+### * [col.size()](Collection-size)
 Get the number of elements in the collection.
 
-### [col.slice()](Collection-slice)
+### * [col.slice()](Collection-slice)
 Get the elements between the ith and jth index in the collection.
 
-### [col.toArray()](Collection-toArray)
+### * [col.toArray()](Collection-toArray)
 Convert the collection to an array of elements.
 
 
