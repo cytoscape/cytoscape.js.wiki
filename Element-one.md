@@ -20,6 +20,8 @@ If you want to have a callback function execute once per a collection, use [`col
 
 ## Examples
 
+Print a message the first time `n1` is clicked after binding:
+
 ```js
 cy.node("n1").one("click", function(){
   console.log("1st click of n1");
