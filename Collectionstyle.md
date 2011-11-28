@@ -1,19 +1,19 @@
 # Collection styling
 
-## [col.style()](Element-style)
+## [ele.style()](Element-style)
 Get the rendered visual style of the element.
 
-## [col.bypass()](Element-bypass)
+## [ele.bypass()](Element-bypass)
 Override each element's style by setting the bypass, or get the current bypass.
 
-## [col.removeBypass()](Element-removeBypass)
+## [ele.removeBypass()](Element-removeBypass)
 Remove part or all of the bypass.
 
-## [col.show()](Element-show)
+## [ele.show()](Element-show)
 Show each element.
 
-## [col.hide()](Element-hide)
+## [ele.hide()](Element-hide)
 Hide each element.
 
-## [col.visible()](Element-visible)
+## [ele.visible()](Element-visible)
 Get whether eacg element is visible.
