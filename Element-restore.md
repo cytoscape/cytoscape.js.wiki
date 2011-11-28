@@ -26,5 +26,7 @@ n1.restore(); // fails since there is another node with id `n1`
 ```js
 var col = cy.nodes("[weight > 50]").remove();
 
+// do some stuff in between, maybe
+
 col.restore();
 ```
