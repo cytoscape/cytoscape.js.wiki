@@ -35,11 +35,16 @@ Get the target node connected to this edge.
 ### [edge.parallelEdges()](Element-parallelEdges)
 Get all edges in the graph also between the nodes of this edge.
 
+### [edge.codirectedEdges()](Element-codirectedEdges)
+Get parallel edges with the same direction as this edge.
 
 ## Nodes
 
 ### [node.edgesWith()](Element-edgesWith)
 Get the edges between this node and another, specified node.
+
+### [node.edgesTo()](Element-edgesTo)
+Get the edges between this node and another, specified node, in that direction.
 
 ### [node.degree()](Element-degree)
 Get the degree of the node, the number of edge connections it has.
