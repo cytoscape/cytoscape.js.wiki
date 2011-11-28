@@ -7,7 +7,7 @@ Determine whether this element is the same as another, specified element.
 
 ## Details
 
-This function returns true if the two elements both reference the same element.
+This function returns true if the two elements both reference the same element.  If `ele` specifies a collection, then this function works as [`col.allSame()`](Collection-allSame).
 
 ## Examples
 
