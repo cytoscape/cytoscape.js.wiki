@@ -46,3 +46,5 @@ col.each(function(i, ele){
   ele.data("foo", "bar");
 });
 ```
+
+When a function would return an array of elements, a collection is returned.  Of course, the collection can be treated as an array, if so desired.
