@@ -8,7 +8,7 @@ Get the closed neighbourhood of the element.
 
 This function returns a [collection](Collection) containing the closed neighbourhood of `ele`.  The returned collection includes both the edges and the nodes in the neighbourhood.
 
-It is important to note that the returned neighbourhood is open, meaning that all elements of `ele` are included in the neighbourhood.
+It is important to note that the returned neighbourhood is closed, meaning that all elements of `ele` are included in the neighbourhood.
 
 ## Examples
 
