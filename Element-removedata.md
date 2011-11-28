@@ -3,6 +3,7 @@
 Removes data fields for an element or collection.
 
 > ## ele.removeData()
+> Remove all data
 > 
 > ## ele.removeData( key )
 > * **key** : The name of the data field to remove
