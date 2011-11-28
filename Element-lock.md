@@ -8,7 +8,7 @@ Locks a node in place so it can not be moved.
 
 A node that is locked can not be grabbed by the user to be moved, nor can a locked node be moved programmatically or by running a layout.
 
-To make a graph that is non-interactive, you can lock all nodes as they are added:
+To make a graph that is static, you can lock all nodes as they are added:
 
 ```js
 cy.add( someArrayOfNodes );
