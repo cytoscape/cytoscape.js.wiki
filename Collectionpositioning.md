@@ -1,28 +1,37 @@
 # Element dimensions & positioning
 
-## [nodes.position()](Element-position)
+## [node.position()](Element-position)
 Get or set the node position.
 
 ## [nodes.positions()](Collection-positions)
-Set the position of each node in the collection with a callback function or plain object.
+Set the positions for a collection of nodes all in one call.
 
-## [nodes.renderedPosition()](Element-renderedPosition)
-Get the rendered (i.e. on-screen) position of the nodes.
+## [node.renderedPosition()](Element-renderedPosition)
+Get the rendered (i.e. on-screen) position of the node.
 
-## [nodes.dimensions()](Element-dimensions)
-Get the model dimensions of the nodes.
+## [node.dimensions()](Element-dimensions)
+Get the model dimensions of the node.
 
-## [nodes.renderedDimensions()](Element-renderedDimensions)
-Get the rendered (i.e. on-screen) dimensions of the nodes.
+## [node.renderedDimensions()](Element-renderedDimensions)
+Get the rendered (i.e. on-screen) dimensions of the node.
 
-## [nodes.grabbed()](Element-grabbed)
-Get whether each node is currently grabbed, meaning the user is moving the node.
+## [node.grabbed()](Element-grabbed)
+Get whether a node is currently grabbed, meaning the user is moving the node.
 
-## [nodes.lock()](Element-lock)
-Locks each node so they are unmoveable.
+## [node.grabbable()](Element-grabbable)
+Get whether a node is currently grabbable, meaning the user can move the node.
 
-## [nodes.unlock()](Element-unlock)
-Unlock each node so they are moveable.
+## [node.grabify()](Element-grabify)
+Make a node grabbable, meaning the user can move the node.
 
-## [nodes.locked()](Element-locked)
-Get whether each node is locked.
+## [node.ungrabify()](Element-ungrabify)
+Make a node ungrabbable, meaning the user can not move the node.
+
+## [node.lock()](Element-lock)
+Lock a node so it is unmoveable.
+
+## [node.unlock()](Element-unlock)
+Unlock a node so it is moveable.
+
+## [node.locked()](Element-locked)
+Get whether a node is locked.
