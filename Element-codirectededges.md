@@ -1,0 +1,21 @@
+# edge.codirectedEdges()
+
+Get parallel edges with the same direction as this edge.
+
+> ## edge.codirectedEdges()
+
+## Details
+
+This function returns the parallel edges for an edge, `edge`, who share the same direction as `edge`.  That is, the returned edges have the same source and target as `edge`.  The set of codirected edges includes the calling edge itself (i.e. `edge`).
+
+When called on a collection, this function returns all codirected edges to the edges in the collection.
+
+## Examples
+
+```js
+//                  =e1=>
+// assume graph  n1 =e2=> n2
+//                  <=e3=
+
+cy.edge("e1").codirectedEdges(); // (e1, e2)
+```
