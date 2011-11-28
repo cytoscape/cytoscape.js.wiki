@@ -24,4 +24,5 @@ n1.removeClass("bar");
 n1.toggleClass("foo"); // n1 has neither foo nor bar
 n1.toggleClass("bar"); // bar added
 n1.toggleClass("bar", true); // add bar, but bar is already there; no effect
+n1.toggleClass("bar", false); // removed bar
 ```
