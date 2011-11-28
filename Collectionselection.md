@@ -1,10 +1,10 @@
 # Collection selection
 
-## [col.select()](Element-select)
-Make eacg element selected.
+## [ele.select()](Element-select)
+Make each element selected.
 
-## [col.unselect()](Element-unselect)
+## [ele.unselect()](Element-unselect)
 Make each element no longer selected.
 
-## [col.selected()](Element-selected)
+## [ele.selected()](Element-selected)
 Get whether each element is selected.
