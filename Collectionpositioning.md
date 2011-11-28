@@ -1,10 +1,9 @@
 # Collection dimensions & positioning
-An asterisk ( * ) indicates a collections-only function.
 
 ## [node.position()](Element-position)
 Get or set the node position.
 
-## * [nodes.positions()](Collection-positions)
+## [nodes.positions()](Collection-positions)
 Set the positions for a collection of nodes all in one call.
 
 ## [node.renderedPosition()](Element-renderedPosition)
