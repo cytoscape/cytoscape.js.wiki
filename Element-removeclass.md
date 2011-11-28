@@ -16,4 +16,5 @@ var n1 = cy.node("n1");
 
 n1.addClass("foo"); // classes: foo
 n1.removeClass("bar"); // classes: foo (i.e. this line has no effect)
+n1.removeClass("foo"); // no classes left
 ```
