@@ -1,6 +1,6 @@
 # ele.unbind()
 
-Remove a callback function to be called when an event occurs for the element.
+Remove a callback function bound by `col.bind()`, `col.one()`, or `col.once()`.
 
 > ## ele.unbind( eventType )
 > * **eventType** : A space-separated list of event types for which all handlers will be unbound
