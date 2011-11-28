@@ -9,7 +9,8 @@ cy.add({
   group: "node", // or "edge"
   bypass: { ... },
   selected: false, // or true
-  locked: false // or true
+  locked: false, // or true
+  grabbable: true, // or false
 });
 ```
 
