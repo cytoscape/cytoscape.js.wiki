@@ -8,7 +8,7 @@ Removes data fields for an element or collection.
 > * **key** : The name of the data field to remove
 > 
 > ## ele.removeData( list )
-> * **list** : A string of space-separated data field names to remove, or an array or data field names to remove
+> * **list** : A string of space-separated data field names to remove, or an array of data field names to remove
 
 ## Details
 
