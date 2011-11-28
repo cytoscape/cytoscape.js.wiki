@@ -1,6 +1,5 @@
 # Collection dimensions & positioning
-
-(*) indicates a collections-only function
+An asterisk ( * ) indicates a collections-only function.
 
 ## [node.position()](Element-position)
 Get or set the node position.
