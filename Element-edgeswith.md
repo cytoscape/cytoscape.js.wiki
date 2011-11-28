@@ -16,5 +16,8 @@ This function returns all edges between `node` and `otherNode`, regardless of di
 // assume graph  n1 =e2=> n2
 //                  <=e3=
 
-cy.node("n1").edgesWith( cy.node("n2") ); // (e1, e2, e3)
+var n1 = cy.node("n1");
+var n2 = cy.node("n2");
+
+n1.edgesWith(n2); // (e1, e2, e3)
 ```
