@@ -1,11 +1,7 @@
-# ele.one() & col.one()
+# ele.one()
 
 > ## ele.one( eventType, function(eventObject) )
 > * **eventType** The [event type](EventType) to bind to the element.
-> * **function(eventObject)** The callback function to be executed only the first time when the event occurs after binding.
->
-> ## col.one( eventType, function(eventObject) )
-> * **eventType** The [event type](EventType) to bind to the collection.
 > * **function(eventObject)** The callback function to be executed only the first time per element when the event occurs after binding.
 
 ## Details
