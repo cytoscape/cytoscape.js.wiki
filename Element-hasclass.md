@@ -16,8 +16,8 @@ var n1 = cy.node("n1");
 
 n1.addClass("foo"); // classes: foo
 if( n1.hasClass("bar") ){
-  console.log("it does have it");
+  console.log("it does have class `bar`");
 } else {
-  console.log("it doesn't have it");
+  console.log("it doesn't have class `bar`");
 }
 ```
