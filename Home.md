@@ -5,6 +5,7 @@
 * [API reference](wiki/Core) : Documentation on the Cytoscape Web core object
 * [Examples](wiki/Examples) : Examples of code using Cytoscape Web that you will probably find useful
 * [Architecture](wiki/Architecture) : A description architecture of Cytoscape Web and how you can extend Cytoscape Web with renderers, layouts, and so on
+* [FAQ](FrequentlyAskedQuestions) : Frequently asked questions
 
 ## About
 
