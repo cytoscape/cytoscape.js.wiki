@@ -9,7 +9,7 @@ Get the rendered position (i.e. on-screen position relative to the Cytoscape Web
 
 ## Details
 
-This function returns a position object if no arguments are specified.
+This function returns a [position object](PositionObject) if no arguments are specified.
 
 Note that this function returns the rendered position rather than the model position.  For the model position, see [`node.position()`](Element-position).  This function is useful for positioning things on-screen relative to a node.
 
