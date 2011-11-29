@@ -10,6 +10,8 @@ Set the positions for a collection of nodes all in one call.
 
 ## Details
 
+The analogue of this function for a single node is [`node.position()`](Element-position).
+
 This function is useful for setting the positions of a set of nodes without having the renderer redraw for each node.  The renderer treats this function as though all nodes in the collection were moved together at once, thereby having the renderer redraw only once.
 
 ## Examples
