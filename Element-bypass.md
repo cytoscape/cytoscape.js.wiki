@@ -19,6 +19,8 @@ Override the element's style by setting the bypass, or get the current bypass.
 
 The bypass acts as an override for the visual style of an element.  It's useful for setting temporary styles to elements or for one-off styles that apply to only a very small number of elements.
 
+You can think of the bypass as analogous to the HTML `style` attribute, and `ele.bypass()` as analogous to the jQuery `css()` function.
+
 Using the bypass for showing UI state on elements is not recommended.  In the default SVG renderer, you can assign values to [visual style properties](StyleObject) for selection.  For other states, you can use a pattern similar to CSS styles with visual style mappers and [`ele.data()`](Element-data).
 
 ```js
