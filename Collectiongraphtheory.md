@@ -15,7 +15,7 @@ Determine whether this collection contains exactly the same elements as another 
 Determine whether this collection contains any of the same elements as another collection.
 
 ### [ele.is()](Element-is)
-Determine whether the elements in this collection match a selector.
+Determine whether any element in this collection match a selector.
 
 ### [col.not()](Collection-not)
 Get a collection without a set of specified elements, or get a collection that does not match a specified selector.
