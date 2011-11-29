@@ -16,6 +16,8 @@ Read and write client-defined data associated with the element or collection.
 
 ## Details
 
+When called with no arguments, `ele.data()` returns the entire data object, a key-value pair object with keys corresponding to data field names.
+
 It is important to note that this function updates all elements in a collection with the same key-value pairs specified.  Getting the data for a collection returns an aligned-index array of the data for each element in the collection.
 
 It is also important to note that some data fields are immutable.  You can not change the following data fields:
