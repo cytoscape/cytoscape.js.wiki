@@ -1,5 +1,7 @@
 # nodes.positions()
 
+Set the positions for a collection of nodes all in one call.
+
 > ## nodes.positions( function(index, element) )
 > * **function(index, element)** : A function that returns a [position object](PositionObject) for a given node, `element`, at index, `index`, in the collection
 > 
