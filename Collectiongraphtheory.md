@@ -75,11 +75,16 @@ Get the target node connected to the edges in the collection.
 ### [edge.parallelEdges()](Element-parallelEdges)
 Get all edges in the graph also between the nodes of any of the edges in the collection.
 
+### [edge.codirectedEdges()](Element-codirectedEdges)
+Get parallel edges with the same direction as the edges in the collection.
 
 ## Nodes
 
 ### [node.edgesWith()](Element-edgesWith)
 Get the edges between the nodes in the collection and another, specified node.
+
+### [node.edgesTo()](Element-edgesTo)
+Get the edges between this node and another, specified node, in that direction.
 
 ### [node.degree()](Element-degree)
 Get the degree of the nodes in the collection, the number of edge connections each node has.
