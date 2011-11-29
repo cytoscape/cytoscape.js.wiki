@@ -18,11 +18,11 @@ Get or set the position of an element or a collection.
 
 It is important to note that the contents of the position object depend entirely on the renderer being used.  A renderer could use polar coordinates, for example.  However, the default SVG renderer uses 2D Cartesian coordinates, e.g. (x, y).
 
-It is also important to note that the position denotes the position of nodes in the model.  It **does not** denote the position of nodes on the screen as per [`nodes.renderedPosition()`](Element-renderedPosition).
+It is also important to note that the position denotes the position of nodes in the model.  It **does not** denote the position of nodes on the screen as per [`node.renderedPosition()`](Element-renderedPosition).
 
-When getting position with `eles.position()` for a collection, an index-aligned array of position objects is returned such that `col.position()[i] == col[i].position()`.
+When getting position with `node.position()` for a collection, an index-aligned array of position objects is returned such that `col.position()[i] == col[i].position()`.
 
-`eles.position()` works only for nodes.  Edges do not have a position.
+`node.position()` works only for nodes.  Edges do not have a position.
 
 ## Examples
 
