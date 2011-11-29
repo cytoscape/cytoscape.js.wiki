@@ -1,10 +1,10 @@
 # Viewport manipulation
 
 ## [cy.center()](Core-center)
-Centre the graph on a [collection](Collection).
+Centre the graph on an [element](Element) or a [collection](Collection).
 
 ## [cy.fit()](Core-fit)
-Fit the graph to a [collection](Collection).
+Fit the graph to an [element](Element) or a [collection](Collection).
 
 ## [cy.pan()](Core-pan)
 Pan the graph to an absolute [position](Position).
