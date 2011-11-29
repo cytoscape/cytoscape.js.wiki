@@ -12,6 +12,8 @@ This function is useful for setting the positions of a set of nodes without havi
 
 ## Examples
 
+Set with a function:
+
 ```js
 cy.nodes().positions(function(i, node){
   if( node.selected() ){
@@ -20,4 +22,10 @@ cy.nodes().positions(function(i, node){
     return { x: Math.random() * 1000, y: Math.random() * 1000 };
   }
 });
+```
+
+Set with an object:
+
+```js
+cy.nodes().positions({ x: 123, y: 456 });
 ```
