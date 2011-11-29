@@ -1,0 +1,23 @@
+# nodes.positions()
+
+> ## nodes.positions( function(index, element) )
+> * **function(index, element)** : A function that returns a [position object](PositionObject) for a given node, `element`, at index, `index`, in the collection
+> 
+> ## nodes.positions( positionObj )
+> * **positionObj** : A [position object](PositionObject) which is used as the position for all elements in the collection
+
+## Details
+
+This function is useful for setting the positions of a set of nodes without having the renderer redraw for each node.  The renderer treats this function as though all nodes in the collection were moved together at once, thereby having the renderer redraw only once.
+
+## Examples
+
+```js
+cy.nodes().positions(function(i, node){
+  if( node.selected() ){
+    return { x: 100, y: 200 };
+  } else {
+    return { x: Math.random() * 1000, y: Math.random() * 1000 };
+  }
+});
+```
