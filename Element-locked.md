@@ -1,17 +1,18 @@
 # node.locked()
 
-Get whether a node is locked.
+Get whether the node is locked.
 
 > ## node.locked()
+> Gets whether the node is locked
 
 ## Details
 
-Returns true if the node is locked, false if the node is unlocked.
+Returns true if the node is locked, false if the node is unlocked.  For a collection, whether the first element is locked is returned.
 
 ## Examples
 
 ```js
-if( cy.node("n1").locked() ){
+if( cy.nodes("#n1").locked() ){
   console.log( "n1 is indeed locked" );
 }
 ```
