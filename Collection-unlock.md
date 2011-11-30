@@ -1,8 +1,9 @@
-# node.unlock();
+# nodes.unlock()
 
-Unlock a node so it is moveable.
+Unlock the nodes so they are moveable.
 
-> ## node.unlock()
+> ## nodes.unlock()
+> Unlocks the nodes
 
 ## Details
 
