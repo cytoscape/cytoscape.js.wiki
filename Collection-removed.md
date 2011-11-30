@@ -1,14 +1,12 @@
-# eles.removed()
+# ele.removed()
 
-Get whether any elements in the collection have been removed.
+Get whether the element has been removed.
 
-> ## eles.removed()
+> ## ele.removed()
 
 ## Details
 
-Get whether the element or whether the elements in the collection have been removed.  In the case of a single element, a single boolean value is returned.
-
-In the case of a collection, an index aligned array of booleans is returned such that `col.removed()[i] == col[i].removed()`.
+This function returns whether the element has been removed.  If there is more than one element in your collection, you will be returned whether the first element in the collection has been removed.
 
 ## Examples
 
