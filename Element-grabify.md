@@ -1,8 +1,9 @@
-# node.grabify()
+# nodes.grabify()
 
-Make a node grabbable, meaning the user can move the node.
+Make the nodes grabbable, meaning the user can move the nodes.
 
-> ## node.grabify()
+> ## nodes.grabify()
+> Makes the nodes grabbable
 
 ## Details
 
