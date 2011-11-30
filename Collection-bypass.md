@@ -9,15 +9,15 @@ Override the style of the elements by setting the bypass, or get the current byp
 > * **name** : The name of the [visual property](StyleObject) to get for the element
 >
 > ## eles.bypass( name, value )
-> * **name** : The name of the [visual property](StyleObject) to set
-> * **value** : The value to set to the visual property
+> * **name** : The name of the [visual property](StyleObject) to set for the elements
+> * **value** : The value to set to the visual property for the elements
 >
 > ## eles.bypass( obj )
 > * **obj** A key-value object containing a pairs of visual style property names and values to update
 
 ## Details
 
-It is important that the getter versions of this function work only for a single element.
+It is important to note that the getter versions of this function work only for a single element.
 
 The bypass acts as an override for the visual style of an element.  It's useful for setting temporary styles to elements or for one-off styles that apply to only a very small number of elements.
 
