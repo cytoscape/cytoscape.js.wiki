@@ -1,8 +1,8 @@
-# ele.remove()
+# eles.remove()
 
 Remove the elements from the graph.
 
-> ## ele.remove()
+> ## eles.remove()
 > Removes the elements from the graph
 
 ## Details
