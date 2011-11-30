@@ -16,7 +16,6 @@ The core object has a number of functions, which are detailed in the categories 
 
 In addition, there are a few objects that are integral to using Cytoscape Web:
 
- * [Element](Element): a node or an edge
  * [Collection](Collection): a set of elements
  * [Selector](Selector): a string used to select elements in the graph
  * [Style object](StyleObject) : an object used to describe the visual style of the graph
@@ -24,7 +23,6 @@ In addition, there are a few objects that are integral to using Cytoscape Web:
  * [Export object](ExportObject) : an object used to describe an export format to export the graph to
  * [Position object](PositionObject) : an object used to describe a node's position
  * [Dimensions object](DimensionsObject) : an object used to describe a node's dimensions
-
 
 ## Notation
 
