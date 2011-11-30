@@ -1,8 +1,8 @@
-# ele.addClass()
+# eles.addClass()
 
-Add a class to the element.
+Add a class to the elements.
 
-> ## ele.addClass( className )
+> ## eles.addClass( className )
 > * **className** : A space-separated list of classes to add to the element
 
 ## Details
@@ -14,7 +14,7 @@ If an element, `ele`, already has a class, say `foo`, and `ele.addClass("foo")` 
 ## Examples
 
 ```js
-var n1 = cy.node("n1");
+var n1 = cy.elements("#n1");
 n1.addClass("foo"); // classes: foo
 n1.addClass("bar baz"); // classes: foo, bar, baz
 ```
