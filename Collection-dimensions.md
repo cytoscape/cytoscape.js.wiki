@@ -1,8 +1,9 @@
 # node.dimensions()
 
-Get the model dimensions of a node or a collection of nodes, e.g. `width` and `height`.
+Get the model dimensions of the node.
 
 > ## node.dimensions()
+> Gets the [dimensions object](DimensionsObject) for the node
 >
 > ## node.dimensions( dimension )
 > * **dimension** The name of the dimension to get
@@ -18,10 +19,10 @@ If no arguments are specified, a [dimensions object](DimensionsObject) is return
 Get all dimensions for `n1`:
 
 ```js
-var dims = cy.node("n1").dimensions(); // e.g. { height: 10, width: 15 }
+var dims = cy.nodes("#n1").dimensions(); // e.g. { height: 10, width: 15 }
 ```
 
 Get width for `n1`:
 
 ```js
-var width = cy.node("n1").dimensions("width"); // e.g. 15
+var width = cy.nodes("#n1").dimensions("width"); // e.g. 15
