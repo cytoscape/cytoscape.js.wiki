@@ -55,6 +55,12 @@ Matches elements that are being grabbed by the user.
 ## [:free selector](Selector-free)
 Matches elements that are not currently being grabbed by the user.
 
+## [:grabbable selector](Selector-grabbable)
+Matches elements that are grabbable by the user, i.e. `ele.grabbable() == true`.
+
+## [:ungrabbable selector](Selector-ungrabbable)
+Matches elements that are not grabbable by the user, i.e. `ele.grabbable() == false`.
+
 ## [:removed selector](Selector-removed)
 Matches elements that have been [removed](Element-remove) from the graph.
 
