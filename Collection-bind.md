@@ -1,4 +1,4 @@
-# ele.bind()
+# eles.bind()
 
 Execute a function whenever an event occurs 
 
