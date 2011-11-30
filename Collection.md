@@ -14,37 +14,11 @@ You can access the collection API by getting a collection from the graph.  You c
 
 ## Details
 
-A collection has an extended version of the [element API](Element):  Every function that an element has can also be used on a collection&mdash;it's like calling the function on each individual element.  However, functions that would return a value for an element return in-order arrays of values for collections.  For example:
+A collection contains a set of nodes and edges.  Calling a function applies the function to all elements in the collection.  When reading values from a collection, `eles.data()` for example, the value of the first element in the collection is returned.  This follows the jQuery convention.  For example:
 
 ```js
-var col = cy.nodes();
-var data = col.data();
-var shouldBeTrue = data[1] == col.eq(1).data();
-var alsoTrue = data[2] == col[2].data();
+// assume graph:
+// n1[weight = 10], n2[weight = 60], n3[weight = 90]
+
+var weight = cy.nodes().data("weight"); // returns 10
 ```
-
-Elements in the collection can be accessed similar to in an array, using an index and the `length` property of the collection:
-
-```js
-var col = cy.elements();
-for(var i = 0; i < col.length; i++){
-  col[i].data("foo", "bar");
-}
-
-// this loop is the same as above
-for(var i = 0; i < col.size(); i++){ 
-  col.eq(i).data("foo", "bar");
-}
-
-// this loop is also the same as above
-$.each(col, function(i, ele){
-  ele.data("foo", "bar");
-});
-
-// and so is this loop 
-col.each(function(i, ele){
-  ele.data("foo", "bar");
-});
-```
-
-When a function would return an array of elements, a collection is returned.  Of course, the collection can be treated as an array, if so desired.
