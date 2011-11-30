@@ -21,7 +21,7 @@ It is important to note that the getter versions of this function work only for 
 
 The bypass acts as an override for the visual style of an element.  It's useful for setting temporary styles to elements or for one-off styles that apply to only a very small number of elements.
 
-You can think of the bypass as analogous to the HTML `style` attribute, and `ele.bypass()` as analogous to the jQuery `css()` function.
+You can think of the bypass as analogous to the HTML `style` attribute, and `eles.bypass()` as analogous to the jQuery `css()` function.
 
 Using the bypass for showing UI state on elements is not recommended.  In the default SVG renderer, you can assign values to [visual style properties](StyleObject) for arbitrary selectors.  For other states, you can use a pattern similar to CSS styles with visual style mappers and [classes](CollectionStyle).
 
@@ -39,3 +39,17 @@ Get the bypass field `fillColor` for `n1`:
 var color = cy.nodes("#n1").bypass("fillColor");
 ```
 
+Set the colour of some nodes:
+
+```js
+cy.nodes(".foo[weight > 50]:selected").bypass("fillColor", "red");
+```
+
+Set some visual properties for some nodes:
+
+```js
+cy.nodes(".foo[weight > 50]:selected").bypass({
+  fillColor: "red",
+  borderColor: "black"
+});
+```
