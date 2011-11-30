@@ -3,6 +3,7 @@
 Put the removed elements in the collection back in the graph.
 
 > ## eles.restore()
+> Puts the removed elements in `eles` back in the graph
 
 ## Details
 
