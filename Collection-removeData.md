@@ -6,10 +6,10 @@ Deletes specified client-defined data associated with the elements.
 > Deletes all data for the elements
 > 
 > ## eles.removeData( key )
-> * **key** : The name of the data field to remove for the elements
+> **key** : The name of the data field to remove for the elements
 > 
 > ## eles.removeData( list )
-> * **list** : A string of space-separated data field names to remove, or an array of data field names to remove for the elements
+> **list** : A string of space-separated data field names to remove, or an array of data field names to remove for the elements
 
 ## Details
 
