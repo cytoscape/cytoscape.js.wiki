@@ -1,8 +1,9 @@
-# node.lock()
+# nodes.lock()
 
-Locks a node in place so it can not be moved.
+Lock the nodes in place so they can not be moved.
 
-> ## node.lock()
+> ## nodes.lock()
+> Locks the nodes
 
 ## Details
 
