@@ -1,14 +1,11 @@
 # eles.bind()
 
-Execute a function whenever an event occurs 
+Execute a function whenever an event occurs on one of the elements in the collection.
 
- * on the specified element (as per `ele.bind()`) or 
- * on any element in the specified collection of elements (as per `col.bind()`).
-
-> ## ele.bind( eventType [, eventData], function(eventObject) )
-> * **eventType** The [event type](EventType) to bind to the element.
+> ## eles.bind( eventType [, eventData], function(eventObject) )
+> * **eventType** The [event type](EventType) to bind to the elements
 > * **eventData** A map of extra data to put in `eventObject.data`
-> * **function(eventObject)** The callback function to be executed when the event occurs.
+> * **function(eventObject)** The callback function to be executed when the event occurs
 
 
 ## Examples
