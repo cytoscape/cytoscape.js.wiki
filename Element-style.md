@@ -3,7 +3,7 @@
 Get the computed visual style of the element.
 
 > ## ele.style()
-> Gets the computed [style object](StyleObject) for the element
+> Gets the computed [style](StyleObject) for the element
 
 ## Details
 
