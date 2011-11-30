@@ -13,7 +13,7 @@ Override the style of the elements by setting the bypass, or get the current byp
 > **value** : The value to set to the visual property for the elements
 >
 > ## eles.bypass( obj )
-> **obj** A key-value object containing a pairs of visual style property names and values to update
+> **obj** : A key-value object containing a pairs of visual style property names and values to update
 
 ## Details
 
