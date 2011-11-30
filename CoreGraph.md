@@ -9,12 +9,6 @@ Remove elements from the graph.
 ## [cy.load()](Core-load)
 Load a graph into Cytoscape Web.
 
-## [cy.node()](Core-node)
-Get a node by its ID.
-
-## [cy.edge()](Core-node)
-Get an edge by its ID.
-
 ## [cy.nodes()](Core-nodes)
 Get particular nodes with a [selector](Selector).
 
