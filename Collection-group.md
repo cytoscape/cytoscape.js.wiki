@@ -7,7 +7,7 @@ Get the group string for the element.
 
 ## Details
 
-For a node, `nodes` is returned.  For an edge, `edges` is returned.
+For a node, `nodes` is returned.  For an edge, `edges` is returned.  If there is more than one element in the collection, the group string for the first element in the collection is returned.
 
 ## Examples
 
