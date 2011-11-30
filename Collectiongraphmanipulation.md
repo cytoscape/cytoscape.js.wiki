@@ -1,10 +1,10 @@
 # Collection graph manipulation
 
-## [eles.remove()](Element-remove)
+## [eles.remove()](Collection-remove)
 Remove the elements in the collection from the graph.
 
-## [eles.removed()](Element-removed)
-Get whether any elements in the collection have been removed.
+## [ele.removed()](Collection-removed)
+Get whether the element has been removed.
 
-## [eles.restore()](Element-restore)
+## [eles.restore()](Collection-restore)
 Put the removed elements in the collection back in the graph.
