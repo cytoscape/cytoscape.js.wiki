@@ -14,5 +14,7 @@ Returns true if the node is locked, false if the node is unlocked.  For a collec
 ```js
 if( cy.nodes("#n1").locked() ){
   console.log( "n1 is indeed locked" );
+} else {
+  console.log( "n1 isn't locked, afterall" );
 }
 ```
