@@ -1,15 +1,15 @@
-# ele.restore()
+# eles.restore()
 
-Puts an element or a collection back in the graph.
+Put the removed elements in the collection back in the graph.
 
-> ## ele.restore()
+> ## eles.restore()
 
 ## Details
 
 Elements for which `ele.data("id")` collides with that of an element in the graph will not be added.
 
 ```js
-var n1 = cy.node("n1");
+var n1 = cy.nodes("#n1");
 n1.remove();
 
 // add another node to the graph with id `n1`
