@@ -4,16 +4,16 @@ Override the style of the elements by setting the bypass, or get the current byp
 
 > ## ele.bypass()
 > Get the bypass object for the element
-> 
-> ## ele.bypass( name )
-> * **name** : The name of the [visual property](StyleObject) to get for the element
 >
+> ## ele.bypass( name )
+> **name** : The name of the [visual property](StyleObject) to get for the element
+> 
 > ## eles.bypass( name, value )
-> * **name** : The name of the [visual property](StyleObject) to set for the elements
-> * **value** : The value to set to the visual property for the elements
+> **name** : The name of the [visual property](StyleObject) to set for the elements  
+> **value** : The value to set to the visual property for the elements
 >
 > ## eles.bypass( obj )
-> * **obj** A key-value object containing a pairs of visual style property names and values to update
+> **obj** A key-value object containing a pairs of visual style property names and values to update
 
 ## Details
 
