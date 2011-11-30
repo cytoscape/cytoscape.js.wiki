@@ -6,7 +6,7 @@ Get the model dimensions of the node.
 > Gets the [dimensions object](DimensionsObject) for the node
 >
 > ## node.dimensions( dimension )
-> * **dimension** The name of the dimension to get
+> **dimension** The name of the dimension to get
 
 ## Details
 
