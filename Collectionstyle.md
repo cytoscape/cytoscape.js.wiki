@@ -4,7 +4,7 @@
 Get the computed visual style of the element.
 
 ## [eles.bypass()](Collection-bypass)
-Get or set the bypass for the elements.
+Override the style of the elements by setting the bypass, or get the current bypass.
 
 ## [eles.removeBypass()](Collection-removeBypass)
 Remove part or all of the bypass.
