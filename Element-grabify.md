@@ -11,6 +11,14 @@ Use this function to make ungrabbable nodes grabbable so the user can move nodes
 
 ## Examples
 
+Make all nodes grabbable:
+
 ```js
 cy.nodes().grabify(); // make all nodes grabbable
+```
+
+Make selected nodes grabbable:
+
+```js
+cy.nodes(":selected").grabbable();
 ```
