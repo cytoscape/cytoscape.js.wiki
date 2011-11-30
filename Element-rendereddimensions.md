@@ -1,11 +1,12 @@
 # node.renderedDimensions()
 
-Get the rendered (i.e. on-screen) dimensions of a node or a collection of nodes, e.g. `width` and `height`.
+Get the rendered (i.e. on-screen) dimensions of the node.
 
 > ## node.renderedDimensions()
+> Get the [dimensions object](DimensionsObject) for this node
 >
 > ## node.renderedDimensions( dimension )
-> * **dimension** The name of the dimension to get
+> **dimension** The name of the dimension to get
 
 ## Details
 
@@ -18,10 +19,10 @@ If no arguments are specified, a [dimensions object](DimensionsObject) is return
 Get all rendered dimensions for `n1`:
 
 ```js
-var dims = cy.node("n1").renderedDimensions(); // e.g. { height: 10, width: 15 }
+var dims = cy.nodes("#n1").renderedDimensions(); // e.g. { height: 10, width: 15 }
 ```
 
 Get rendered width for `n1`:
 
 ```js
-var width = cy.node("n1").renderedDimensions("width"); // e.g. 15
+var width = cy.nodes("#n1").renderedDimensions("width"); // e.g. 15
