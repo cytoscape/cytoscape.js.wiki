@@ -30,7 +30,7 @@ This is the documentation for the core Cytoscape Web object, referred to through
 
 There are several types that different functions can be executed on, and the variable names used to denote these types in the documentation are outlined below.
 
- * `cy.func()` : works for the [core](Core)
+ * `cy.func()` : works for the core
  * `cy.background().func()` : works for the background
  * `eles.func()` : works for one or more elements (nodes and edges)
   * `ele.func()` : works only for a single element (node or edge)
