@@ -1,37 +1,37 @@
 # Collection dimensions & positioning
 
-## [node.position()](Element-position)
-Get or set the node position.
+## [node.position()](Collection-position)
+Get or set the position of the node.
 
 ## [nodes.positions()](Collection-positions)
-Set the positions for a collection of nodes all in one call.
+Set the positions for the nodes in the collection dynamically in one call.
 
-## [node.renderedPosition()](Element-renderedPosition)
+## [node.renderedPosition()](Collection-renderedPosition)
 Get the rendered (i.e. on-screen) position of the node.
 
-## [node.dimensions()](Element-dimensions)
+## [node.dimensions()](Collection-dimensions)
 Get the model dimensions of the node.
 
-## [node.renderedDimensions()](Element-renderedDimensions)
+## [node.renderedDimensions()](Collection-renderedDimensions)
 Get the rendered (i.e. on-screen) dimensions of the node.
 
-## [node.grabbed()](Element-grabbed)
-Get whether a node is currently grabbed, meaning the user is moving the node.
+## [node.grabbed()](Collection-grabbed)
+Get whether the node is currently grabbed, meaning the user is moving the node.
 
-## [node.grabbable()](Element-grabbable)
-Get whether a node is currently grabbable, meaning the user can move the node.
+## [node.grabbable()](Collection-grabbable)
+Get whether the node is currently grabbable, meaning the user can move the node.
 
-## [node.grabify()](Element-grabify)
-Make a node grabbable, meaning the user can move the node.
+## [nodes.grabify()](Collection-grabify)
+Make the nodes grabbable, meaning the user can move the nodes.
 
-## [node.ungrabify()](Element-ungrabify)
-Make a node ungrabbable, meaning the user can not move the node.
+## [nodes.ungrabify()](Collection-ungrabify)
+Make the nodes ungrabbable, meaning the user can not move the nodes.
 
-## [node.lock()](Element-lock)
-Lock a node so it is unmoveable.
+## [nodes.lock()](Collection-lock)
+Lock the nodes so they are unmoveable.
 
-## [node.unlock()](Element-unlock)
-Unlock a node so it is moveable.
+## [nodes.unlock()](Collection-unlock)
+Unlock the nodes so they are moveable.
 
-## [node.locked()](Element-locked)
-Get whether a node is locked.
+## [node.locked()](Collection-locked)
+Get whether the node is locked.
