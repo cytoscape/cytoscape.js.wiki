@@ -3,7 +3,7 @@
 Override the style of the elements by setting the bypass, or get the current bypass.
 
 > ## ele.bypass()
-> Get the bypass object for the element
+> Get the [bypass object](StyleObject) for the element
 >
 > ## ele.bypass( name )
 > **name** : The name of the [visual property](StyleObject) to get for the element
