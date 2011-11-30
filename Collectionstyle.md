@@ -1,7 +1,7 @@
 # Collection styling
 
 ## [ele.style()](Collection-style)
-Get the rendered visual style of the element.
+Get the computed visual style of the element.
 
 ## [eles.bypass()](Collection-bypass)
 Get or set the bypass for the elements.
