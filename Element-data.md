@@ -1,24 +1,25 @@
-# ele.data()
+# eles.data()
 
-Read and write client-defined data associated with the element or collection.
+Read and write client-defined data associated with the elements.
 
 > ## ele.data()
+> Gets the whole data key-value object for the element
 > 
 > ## ele.data( key )
-> * **key** : The name of the data field to get
+> **key** : The name of the data field to get for the element
 > 
-> ## ele.data( key, value )
-> * **key** : The name of the data field to set
-> * **value** : The value to set to the data field
+> ## eles.data( key, value )
+> **key** : The name of the data field to set for the elements  
+> **value** : The value to set to the data field for the elements
 > 
-> ## ele.data( obj )
-> * **obj** : The object of key value pairs to update
+> ## eles.data( obj )
+> **obj** : The object of key value pairs to update for the elements
 
 ## Details
 
-When called with no arguments, `ele.data()` returns the entire data object, a key-value pair object with keys corresponding to data field names.
+When called with no arguments, `ele.data()` returns the entire data object, a key-value pair object with keys corresponding to data field names for the element.
 
-It is important to note that this function updates all elements in a collection with the same key-value pairs specified.  Getting the data for a collection returns an aligned-index array of the data for each element in the collection.
+It is important to note that when setting data this function updates all elements in the collection with the same key-value pairs specified.  Getting the data for a collection returns an aligned-index array of the data for each element in the collection.
 
 It is also important to note that some data fields are immutable.  You can not change the following data fields:
 
@@ -31,7 +32,7 @@ It is also important to note that some data fields are immutable.  You can not c
 Get the whole data object:
 
 ```js
-var data = cy.node("n1").data();
+var data = cy.nodes("#n1").data();
 
 $.each(data, function(key, value){
   console.log("%s = %o", key, value);
@@ -41,20 +42,20 @@ $.each(data, function(key, value){
 Get the `id` data attribute:
 
 ```js
-var id = cy.node("n1").data("id");
+var id = cy.nodes("#n1").data("id");
 console.log("ID should be `n1`: `$s`", id);
 ```
 
 Set `weight`:
 
 ```js
-cy.node("n1").data("weight", 56);
+cy.nodes("#n1").data("weight", 56);
 ```
 
 Set the `foo` and `bar` via an object:
 
 ```js
-cy.node("n1").data({
+cy.nodes("#n1").data({
   foo: 1,
   bar: 2
 });
