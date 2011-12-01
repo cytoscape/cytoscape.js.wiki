@@ -1,10 +1,10 @@
 # Collection selection
 
-## [ele.select()](Element-select)
-Make each element selected.
+## [eles.select()](Collection-select)
+Make the elements selected.
 
-## [ele.unselect()](Element-unselect)
-Make each element no longer selected.
+## [eles.unselect()](Collection-unselect)
+Make the elements no longer selected.
 
-## [ele.selected()](Element-selected)
-Get whether each element is selected.
+## [ele.selected()](Collection-selected)
+Get whether the element is selected.
