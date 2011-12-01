@@ -1,8 +1,9 @@
-# ele.show()
+# eles.show()
 
-Show the element.
+Show the elements.
 
 > ## ele.show()
+> Shows the elements
 
 ## Details
 
