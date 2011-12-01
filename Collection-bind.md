@@ -3,9 +3,9 @@
 Execute a function whenever an event occurs on one of the elements in the collection.
 
 > ## eles.bind( eventType [, eventData], function(eventObject) )
-> * **eventType** The [event type](EventType) to bind to the elements
-> * **eventData** A map of extra data to put in `eventObject.data`
-> * **function(eventObject)** The callback function to be executed when the event occurs
+> **eventType** A space-separated list of [event types](EventType) to bind to the elements
+> **eventData** A map of extra data to put in `eventObject.data`
+> **function(eventObject)** The callback function to be executed when the event occurs
 
 
 ## Examples
@@ -20,7 +20,7 @@ cy.nodes().bind("click", function(event){
 
 Change the color of node `n0` to red on click:
 ```js
-cy.node("n0").bind("click", function(){
+cy.nodes("#n0").bind("click", function(){
   this.bypass("fillColor", "red");
 });
 ```
