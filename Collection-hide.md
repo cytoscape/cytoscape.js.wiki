@@ -1,8 +1,9 @@
-# ele.hide()
+# eles.hide()
 
-Hide the element.
+Hide the elements.
 
-> ## ele.hide()
+> ## eles.hide()
+> Hides the elements
 
 ## Details
 
