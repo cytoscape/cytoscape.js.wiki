@@ -1,6 +1,6 @@
 # eles.unbind()
 
-Remove a callback function bound by `col.bind()`, `col.one()`, or `col.once()`.
+Remove a callback function bound by `eles.bind()`, `eles.one()`, or `eles.once()`.
 
 > ## eles.unbind( eventType )
 > **eventType** : A space-separated list of event types for which all handlers will be unbound
