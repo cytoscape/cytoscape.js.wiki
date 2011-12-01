@@ -1,8 +1,8 @@
 # eles.one()
 
 > ## eles.one( eventType, function(eventObject) )
-> * **eventType** A list of [event types](EventType) to bind to the elements.
-> * **function(eventObject)** The callback function to be executed only the first time per element when the event occurs after binding.
+> **eventType** A list of [event types](EventType) to bind to the elements.  
+> **function(eventObject)** The callback function to be executed only the first time per element when the event occurs after binding.
 
 ## Details
 
