@@ -1,12 +1,12 @@
 # Collection events
 
-## [eles.bind()](Element-bind)
+## [eles.bind()](Collection-bind)
 Add a callback function to be called every time an event occurs for any element in the collection.
 
-## [eles.unbind()](Element-unbind)
+## [eles.unbind()](Collection-unbind)
 Remove a callback function bound by `col.bind()`, `col.one()`, or `col.once()`.
 
-## [eles.one()](Element-one)
+## [eles.one()](Collection-one)
 Add a callback function to be called one time when an event first occurs for each element.
 
 ## [eles.once()](Collection-once)
