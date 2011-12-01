@@ -7,6 +7,8 @@ Make the elements selected.
 
 ## Examples
 
+Select nodes with weight greater than 50:
+
 ```js
-cy.nodes("#n1").select(); // select node n1
+cy.nodes("[weight > 50]").select();
 ```
