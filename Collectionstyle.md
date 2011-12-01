@@ -10,10 +10,10 @@ Override the style of the elements by setting the bypass, or get the current byp
 Remove part or all of the bypass.
 
 ## [eles.show()](Collection-show)
-Show each element.
+Show the elements.
 
 ## [eles.hide()](Collection-hide)
-Hide each element.
+Hide the elements.
 
 ## [ele.visible()](Collection-visible)
 Get whether the element is visible.
