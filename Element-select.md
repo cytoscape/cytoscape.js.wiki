@@ -1,11 +1,12 @@
-# ele.select()
+# eles.select()
 
-Make the element selected.
+Make the elements selected.
 
-> # ele.select()
+> # eles.select()
+> Makes the elements selected
 
 ## Examples
 
 ```js
-cy.node("n1").select(); // select node n1
+cy.nodes("#n1").select(); // select node n1
 ```
