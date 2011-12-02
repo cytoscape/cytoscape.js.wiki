@@ -43,4 +43,11 @@ Change the color of nodes with weight greater than 50 to red on click:
 cy.nodes("[weight > 50]").bind("click", function(){
   this.bypass("fillColor", "red");
 });
+
+cy.add({
+  group: "nodes",
+  data: { weight: 55, id: "newNode" }
+});
+
+cy.nodes("#newNode").click(); // newNode is red
 ```
