@@ -13,14 +13,31 @@ Remove a callback function bound via `col.live()`.
 
 This function unbinds a callback function previously bound to an event via `eles.live()`.  That is, `eles.die()` is to `eles.live()` as `eles.unbind()` is to `eles.bind()`.
 
+The exact same selector used in `eles.live()` must be used in `eles.die()` to successfully unbind the handlers bound via `eles.live()`.  You may consider saving the selector string in a variable for reuse later with `eles.die()`:
+
+```js
+var sel = "node[weight > 30]:unselected";
+var handler = function(){ /* do something clever */ };
+
+// here we bind
+cy.elements(sel).live("click", handler);
+
+// and here we unbind
+cy.elements(sel).die("click", handler);
+```
+
+It is good practice to follow this pattern.
+
 ## Examples
 
 ```js
-cy.nodes().live("click", function(){
+var handler = function(){
   console.log( "just clicked node `%s`", this.data("id") );
-});
+};
+cy.nodes().live("click", handler);
 
 // some time later...
 
-cy.nodes().die("click"); // remove all click handlers
+cy.nodes().die("click", handler); // remove handler
+cy.nodes().die("mouseover"); // also remove any mouseover handlers
 ```
