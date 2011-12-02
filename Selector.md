@@ -22,14 +22,23 @@ Matches elements based on whether they are nodes or edges.
 ## Data attribute exists selector [name]
 Matches elements based on whether they have the specified data attribute defined.
 
-## Data attribute equals selector [name = "value"]
+## Data attribute equals selector [name = 1]
 Matches elements based on whether their data attribute matches a specified value.
 
-## Data attribute not equals selector [name != "value"]
+## Data attribute not equals selector [name != 1]
 Matches elements based on whether their data attribute doesn't match a specified value.
 
-## Data attribute numeric comparison selector (e.g. [name > 1], [name <= 2])
-Matches elements based on whether their data attribute compares true with the specified operator.
+## Data attribute greater than selector [name > 1]
+Matches elements based on whether their data attribute is greater than a specified value.
+
+## Data attribute greater than or equal to selector [name >= 1]
+Matches elements based on whether their data attribute is greater than or equal to a specified value.
+
+## Data attribute less than selector [name < 1]
+Matches elements based on whether their data attribute is less than a specified value.
+
+## Data attribute less than or equal to selector [name <= 1]
+Matches elements based on whether their data attribute is less than or equal to a specified value.
 
 ## :selected selector
 Matches selected elements.
@@ -41,13 +50,13 @@ Matches elements that aren't selected.
 Matches [locked](Element-lock) elements.
 
 ## :unlocked selector
-Matches elements that aren't [locked](Element-lock).
+Matches elements that aren't [locked](Collection-lock).
 
 ## :visible selector
-Matches elements that haven't been [hidden](Element-hide).
+Matches elements that haven't been [hidden](Collection-hide).
 
 ## :hidden selector
-Matches elements that have been [hidden](Element-hide).
+Matches elements that have been [hidden](Collection-hide).
 
 ## :grabbed selector
 Matches elements that are being grabbed by the user.
@@ -62,7 +71,7 @@ Matches elements that are grabbable by the user, i.e. `ele.grabbable() == true`.
 Matches elements that are not grabbable by the user, i.e. `ele.grabbable() == false`.
 
 ## :removed selector
-Matches elements that have been [removed](Element-remove) from the graph.
+Matches elements that have been [removed](Collection-remove) from the graph.
 
 ## :inside selector
 Matches elements that have are in the graph (they are not removed).
