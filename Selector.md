@@ -16,53 +16,53 @@ Selectors can be joined together (effectively creating a logical OR) with commas
 cy.elements("node:locked, edge:selected");
 ```
 
-## [Group selector ("node" or "edge")](Selector-group)
+## Group selector ("node" or "edge")
 Matches elements based on whether they are nodes or edges.
 
-## [Data attribute exists selector [name]](Selector-attributeExists)
+## Data attribute exists selector [name]
 Matches elements based on whether they have the specified data attribute defined.
 
-## [Data attribute equals selector [name = "value"]](Selector-attributeEquals)
+## Data attribute equals selector [name = "value"]
 Matches elements based on whether their data attribute matches a specified value.
 
-## [Data attribute not equals selector [name != "value"]](Selector-attributeNotEquals)
+## Data attribute not equals selector [name != "value"]
 Matches elements based on whether their data attribute doesn't match a specified value.
 
-## [Data attribute numeric comparison selector (e.g. [name > 1], [name <= 2])](Selector-attributeGreaterThan)
+## Data attribute numeric comparison selector (e.g. [name > 1], [name <= 2])
 Matches elements based on whether their data attribute compares true with the specified operator.
 
-## [:selected selector](Selector-selected)
+## :selected selector
 Matches selected elements.
 
-## [:unselected selector](Selector-unselected)
+## :unselected selector
 Matches elements that aren't selected.
 
-## [:locked selector](Selector-locked)
+## :locked selector
 Matches [locked](Element-lock) elements.
 
-## [:unlocked selector](Selector-unlocked)
+## :unlocked selector
 Matches elements that aren't [locked](Element-lock).
 
-## [:visible selector](Selector-visible)
+## :visible selector
 Matches elements that haven't been [hidden](Element-hide).
 
-## [:hidden selector](Selector-hidden)
+## :hidden selector
 Matches elements that have been [hidden](Element-hide).
 
-## [:grabbed selector](Selector-grabbed)
+## :grabbed selector
 Matches elements that are being grabbed by the user.
 
-## [:free selector](Selector-free)
+## :free selector
 Matches elements that are not currently being grabbed by the user.
 
-## [:grabbable selector](Selector-grabbable)
+## :grabbable selector
 Matches elements that are grabbable by the user, i.e. `ele.grabbable() == true`.
 
-## [:ungrabbable selector](Selector-ungrabbable)
+## :ungrabbable selector
 Matches elements that are not grabbable by the user, i.e. `ele.grabbable() == false`.
 
-## [:removed selector](Selector-removed)
+## :removed selector
 Matches elements that have been [removed](Element-remove) from the graph.
 
-## [:inside selector](Selector-inside)
+## :inside selector
 Matches elements that have are in the graph (they are not removed).
