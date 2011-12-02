@@ -38,9 +38,9 @@ cy.nodes().live("click", function(event){
 });
 ```
 
-Change the color of node `n0` to red on click:
+Change the color of nodes with weight greater than 50 to red on click:
 ```js
-cy.nodes("#n0").bind("click", function(){
+cy.nodes("[weight > 50]").bind("click", function(){
   this.bypass("fillColor", "red");
 });
 ```
