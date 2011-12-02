@@ -32,7 +32,7 @@ cy.filter("node[foo = 'bar baz']"); // this works
 ## Selectors
 
 ### Group selector (_node_ or _edge_)
-Matches elements if they are nodes or edges.
+Matches elements based on group (_node_ for nodes, _edge_ for edges).
 
 ### Class selector _.className_
 Matches elements that have the specified class.
