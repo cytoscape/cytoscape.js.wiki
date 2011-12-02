@@ -58,7 +58,7 @@ Matches elements that haven't been [hidden](Collection-hide).
 ## _:hidden_ selector
 Matches elements that have been [hidden](Collection-hide).
 
-## _:grabbed _selector
+## _:grabbed_ selector
 Matches elements that are being grabbed by the user.
 
 ## _:free_ selector
