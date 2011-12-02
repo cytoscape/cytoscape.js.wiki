@@ -20,7 +20,7 @@ cy.nodes().once("click", function(){
 });
 ```
 
-Print a message on the first node click, and print a message on the first nose mouseover.
+Print a message on the first node click, and print a message on the first node mouseover.
 
 ```js
 cy.nodes().once("click mouseover", function(e){
