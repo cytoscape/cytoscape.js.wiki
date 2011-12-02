@@ -16,62 +16,62 @@ Selectors can be joined together (effectively creating a logical OR) with commas
 cy.elements("node:locked, edge:selected");
 ```
 
-## Group selector ("node" or "edge")
+## Group selector (_node_ or _edge_)
 Matches elements based on whether they are nodes or edges.
 
-## Data attribute exists selector [name]
+## Data attribute exists selector _[name]_
 Matches elements based on whether they have the specified data attribute defined.
 
-## Data attribute equals selector [name = 1]
+## Data attribute equals selector _[name = 1]_
 Matches elements based on whether their data attribute matches a specified value.
 
-## Data attribute not equals selector [name != 1]
+## Data attribute not equals selector _[name != 1]_
 Matches elements based on whether their data attribute doesn't match a specified value.
 
-## Data attribute greater than selector [name > 1]
+## Data attribute greater than selector _[name > 1]_
 Matches elements based on whether their data attribute is greater than a specified value.
 
-## Data attribute greater than or equal to selector [name >= 1]
+## Data attribute greater than or equal to selector _[name >= 1]_
 Matches elements based on whether their data attribute is greater than or equal to a specified value.
 
-## Data attribute less than selector [name < 1]
+## Data attribute less than selector _[name < 1]_
 Matches elements based on whether their data attribute is less than a specified value.
 
-## Data attribute less than or equal to selector [name <= 1]
+## Data attribute less than or equal to selector _[name <= 1]_
 Matches elements based on whether their data attribute is less than or equal to a specified value.
 
-## :selected selector
+## _:selected_ selector
 Matches selected elements.
 
-## :unselected selector
+## _:unselected_ selector
 Matches elements that aren't selected.
 
-## :locked selector
+## _:locked_ selector
 Matches [locked](Element-lock) elements.
 
-## :unlocked selector
+## _:unlocked_ selector
 Matches elements that aren't [locked](Collection-lock).
 
-## :visible selector
+## _:visible_ selector
 Matches elements that haven't been [hidden](Collection-hide).
 
-## :hidden selector
+## _:hidden_ selector
 Matches elements that have been [hidden](Collection-hide).
 
-## :grabbed selector
+## _:grabbed _selector
 Matches elements that are being grabbed by the user.
 
-## :free selector
+## _:free_ selector
 Matches elements that are not currently being grabbed by the user.
 
-## :grabbable selector
+## _:grabbable_ selector
 Matches elements that are [grabbable](Collection-grabbable) by the user.
 
-## :ungrabbable selector
+## _:ungrabbable_ selector
 Matches elements that are not [grabbable](Collection-grabbable) by the user.
 
-## :removed selector
+## _:removed_ selector
 Matches elements that have been [removed](Collection-remove) from the graph.
 
-## :inside selector
+## _:inside_ selector
 Matches elements that have are in the graph (they are not removed).
