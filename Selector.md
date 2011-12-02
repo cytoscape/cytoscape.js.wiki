@@ -65,10 +65,10 @@ Matches elements that are being grabbed by the user.
 Matches elements that are not currently being grabbed by the user.
 
 ## :grabbable selector
-Matches elements that are grabbable by the user, i.e. `ele.grabbable() == true`.
+Matches elements that are [grabbable](Collection-grabbable) by the user.
 
 ## :ungrabbable selector
-Matches elements that are not grabbable by the user, i.e. `ele.grabbable() == false`.
+Matches elements that are not [grabbable](Collection-grabbable) by the user.
 
 ## :removed selector
 Matches elements that have been [removed](Collection-remove) from the graph.
