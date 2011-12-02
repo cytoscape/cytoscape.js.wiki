@@ -32,28 +32,31 @@ cy.filter("node[foo = 'bar baz']"); // this works
 ## Selectors
 
 ### Group selector (_node_ or _edge_)
-Matches elements based on whether they are nodes or edges.
+Matches elements if they are nodes or edges.
+
+### Class selector _.className_
+Matches elements that have the specified class.
 
 ### Data attribute exists selector _[name]_
-Matches elements based on whether they have the specified data attribute defined.
+Matches elements if they have the specified data attribute defined.
 
 ### Data attribute equals selector _[name = 1]_
-Matches elements based on whether their data attribute matches a specified value.
+Matches elements if their data attribute matches a specified value.
 
 ### Data attribute not equals selector _[name != 1]_
-Matches elements based on whether their data attribute doesn't match a specified value.
+Matches elements if their data attribute doesn't match a specified value.
 
 ### Data attribute greater than selector _[name > 1]_
-Matches elements based on whether their data attribute is greater than a specified value.
+Matches elements if their data attribute is greater than a specified value.
 
 ### Data attribute greater than or equal to selector _[name >= 1]_
-Matches elements based on whether their data attribute is greater than or equal to a specified value.
+Matches elements if their data attribute is greater than or equal to a specified value.
 
 ### Data attribute less than selector _[name < 1]_
-Matches elements based on whether their data attribute is less than a specified value.
+Matches elements if their data attribute is less than a specified value.
 
 ### Data attribute less than or equal to selector _[name <= 1]_
-Matches elements based on whether their data attribute is less than or equal to a specified value.
+Matches elements if their data attribute is less than or equal to a specified value.
 
 ### _:selected_ selector
 Matches selected elements.
