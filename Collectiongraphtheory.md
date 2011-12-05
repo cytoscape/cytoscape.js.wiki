@@ -15,7 +15,7 @@ Determine whether this collection contains any of the same elements as another c
 Determine whether any element in this collection matches a selector.
 
 ### [eles.not()](Collection-not)
-Get a new collection with specified elements filtered out.
+Get a new collection without some specified elements.
 
 ### [eles.allAre()](Collection-allAre)
 Determine whether this collection contains any of the same elements as another collection.
