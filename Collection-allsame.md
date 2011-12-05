@@ -1,8 +1,8 @@
-# ele.allSame()
+# eles.allSame()
 
 Determine whether this collection contains any of the same elements as another collection.
 
-> ## ele.allSame( collection )
+> ## eles.allSame( collection )
 > **collection** The collection to compare to
 
 ## Details
