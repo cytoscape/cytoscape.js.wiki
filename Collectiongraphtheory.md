@@ -86,29 +86,29 @@ Get the edges between this node and another, specified node, in that direction.
 ### [node.degree()](Collection-degree)
 Get the degree of the nodes in the collection, the number of edge connections each node has.
 
-### [node.indegree()](Collection-indegree)
+### [node.indegree()](Collection-degree)
 Get the indegree of the nodes in the collection, the number of incoming edge connections each node has.
 
-### [node.outdegree()](Collection-outdegree)
+### [node.outdegree()](Collection-degree)
 Get the outdegree of the nodes in the collection, the number of outgoing edge connections each node has.
 
-### [nodes.totalDegree()](Collection-totalDegree)
+### [nodes.totalDegree()](Collection-degree)
 Get the total degree of the nodes in the collection, equal to the number of edge connections the nodes have in total.
 
-### [nodes.minDegree()](Collection-minDegree)
+### [nodes.minDegree()](Collection-degree)
 Get the minimum degree of the nodes in the collection.
 
-### [nodes.maxDegree()](Collection-maxDegree)
+### [nodes.maxDegree()](Collection-degree)
 Get the maximum degree of the nodes in the collection.
 
-### [nodes.minIndegree()](Collection-minIndegree)
+### [nodes.minIndegree()](Collection-degree)
 Get the minimum indegree of the nodes in the collection.
 
-### [nodes.maxIndegree()](Collection-maxIndegree)
+### [nodes.maxIndegree()](Collection-degree)
 Get the maximum indegree of the nodes in the collection.
 
-### [nodes.minOutdegree()](Collection-minOutdegree)
+### [nodes.minOutdegree()](Collection-degree)
 Get the minimum outdegree of the nodes in the collection.
 
-### [nodes.maxOutdegree()](Collection-maxOutdegree)
+### [nodes.maxOutdegree()](Collection-degree)
 Get the maximum outdegree of the nodes in the collection.
