@@ -3,7 +3,7 @@
 Get the edges between two sets of nodes.
 
 > ## nodes.edgesWith( otherNodes )
-> * **otherNodes** : The node or collection of nodes to find connected edges for
+> **otherNodes** : The node or collection of nodes to find connected edges for
 
 ## Details
 
