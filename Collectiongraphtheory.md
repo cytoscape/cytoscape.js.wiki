@@ -11,8 +11,8 @@ Determine whether this collection contains exactly the same elements as another 
 ### [col.anySame()](Collection-anySame)
 Determine whether this collection contains any of the same elements as another collection.
 
-### [ele.is()](Element-is)
-Determine whether any element in this collection match a selector.
+### [ele.is()](Collection-is)
+Determine whether any element in this collection matches a selector.
 
 ### [col.not()](Collection-not)
 Get a collection without a set of specified elements, or get a collection that does not match a specified selector.
@@ -20,16 +20,16 @@ Get a collection without a set of specified elements, or get a collection that d
 ### [col.allAre()](Collection-allAre)
 Determine whether this collection contains any of the same elements as another collection.
 
-### [col.allAreNeighbors()](Element-allAreNeighbors)
+### [col.allAreNeighbors()](Collection-allAreNeighbors)
 Determine whether everything in the specified collection is in the neighborhood of the collection.
 
-### [ele.closedNeighborhood()](Element-closedNeighborhood)
+### [ele.closedNeighborhood()](Collection-closedNeighborhood)
 Get the closed neighbourhood of the collection.
 
-### [ele.openNeighborhood()](Element-openNeighborhood)
+### [ele.openNeighborhood()](Collection-openNeighborhood)
 Get the open neighbourhood of the collection.
 
-### [ele.neighborhood()](Element-openNeighborhood)
+### [ele.neighborhood()](Collection-openNeighborhood)
 Get the (implicitly open) neighbourhood of the collection.
 
 ### [col.edges()](Collection-edges)
@@ -60,37 +60,55 @@ Convert the collection to an array of elements.
 
 ## Edges
 
-### [edge.connectedNodes()](Element-connectedNodes)
+### [edge.connectedNodes()](Collection-connectedNodes)
 Get the nodes connected to the edges in the collection.
 
-### [edge.source()](Element-source)
+### [edge.source()](Collection-source)
 Get the source nodes connected to the edges in the collection.
 
-### [edge.target()](Element-target)
+### [edge.target()](Collection-target)
 Get the target node connected to the edges in the collection.
 
-### [edge.parallelEdges()](Element-parallelEdges)
+### [edge.parallelEdges()](Collection-parallelEdges)
 Get all edges in the graph also between the nodes of any of the edges in the collection.
 
-### [edge.codirectedEdges()](Element-codirectedEdges)
+### [edge.codirectedEdges()](Collection-codirectedEdges)
 Get parallel edges with the same direction as the edges in the collection.
 
 ## Nodes
 
-### [node.edgesWith()](Element-edgesWith)
+### [node.edgesWith()](Collection-edgesWith)
 Get the edges between the nodes in the collection and another, specified node.
 
-### [node.edgesTo()](Element-edgesTo)
+### [node.edgesTo()](Collection-edgesTo)
 Get the edges between this node and another, specified node, in that direction.
 
-### [node.degree()](Element-degree)
+### [node.degree()](Collection-degree)
 Get the degree of the nodes in the collection, the number of edge connections each node has.
 
-### [node.indegree()](Element-indegree)
+### [node.indegree()](Collection-indegree)
 Get the indegree of the nodes in the collection, the number of incoming edge connections each node has.
 
-### [node.outdegree()](Element-outdegree)
+### [node.outdegree()](Collection-outdegree)
 Get the outdegree of the nodes in the collection, the number of outgoing edge connections each node has.
 
-### [node.totalDegree()](Collection-totalDegree)
+### [nodes.totalDegree()](Collection-totalDegree)
 Get the total degree of the nodes in the collection, equal to the number of edge connections the nodes have in total.
+
+### [nodes.minDegree()](Collection-minDegree)
+Get the minimum degree of the nodes in the collection.
+
+### [nodes.maxDegree()](Collection-maxDegree)
+Get the maximum degree of the nodes in the collection.
+
+### [nodes.minIndegree()](Collection-minIndegree)
+Get the minimum indegree of the nodes in the collection.
+
+### [nodes.maxIndegree()](Collection-maxIndegree)
+Get the maximum indegree of the nodes in the collection.
+
+### [nodes.minOutdegree()](Collection-minOutdegree)
+Get the minimum outdegree of the nodes in the collection.
+
+### [nodes.maxOutdegree()](Collection-maxOutdegree)
+Get the maximum outdegree of the nodes in the collection.
