@@ -51,7 +51,7 @@ Get the element at a particular index in the collection.
 Get the number of elements in the collection.
 
 ### [eles.slice()](Collection-slice)
-Get the elements between the ith and jth index in the collection.
+Get a subset of the collection between two indices.
 
 
 
