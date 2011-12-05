@@ -1,8 +1,8 @@
-# ele.is()
+# eles.is()
 
 Determine whether any element in this collection matches a selector.
 
-> ## ele.is( selector )
+> ## eles.is( selector )
 > **selector** : A [selector](Selector) string to compare the collection to
 
 ## Details
