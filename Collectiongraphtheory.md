@@ -53,9 +53,6 @@ Get the number of elements in the collection.
 ### [eles.slice()](Collection-slice)
 Get the elements between the ith and jth index in the collection.
 
-### [eles.toArray()](Collection-toArray)
-Convert the collection to an array of elements.
-
 
 
 ## Edges
