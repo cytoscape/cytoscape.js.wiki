@@ -1,7 +1,6 @@
 # eles.neighborhood() et al
 
-> ## eles.neighborhood()
-> ## eles.openNeighborhood()
+> ## eles.neighborhood() & eles.openNeighborhood()
 > Get the open neighbourhood of the elements
 >
 > ## eles.closedNeighborhood()
