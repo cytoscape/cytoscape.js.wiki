@@ -1,6 +1,6 @@
-# edge.connectedNodes()
+# edges.connectedNodes()
 
-Get the nodes connected to the edge.
+Get the nodes connected to the edges in the collection.
 
 > ## edge.connectedNodes()
 
@@ -13,7 +13,7 @@ This function returns the two nodes connected to an edge in a collection.  If `e
 ```js
 // assume graph n1 =e1=> n2 =e2=> n3
 
-cy.edge("e1").connectedNodes(); // (n1, n2)
+cy.edges("#e1").connectedNodes(); // (n1, n2)
 
-cy.edge("e1").collection().add( cy.edge("e2") ).connectedNodes(); // (n1, n2, n3)
+cy.edges("#e1").collection().add( cy.edge("e2") ).connectedNodes(); // (n1, n2, n3)
 ```
