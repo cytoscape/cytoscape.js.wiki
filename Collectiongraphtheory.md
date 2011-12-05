@@ -75,10 +75,10 @@ Get parallel edges with the same direction as the edges in the collection.
 ## Nodes
 
 ### [nodes.edgesWith()](Collection-edgesWith)
-Get the edges between the nodes in the collection and another, specified node.
+Get the edges between two sets of nodes.
 
 ### [nodes.edgesTo()](Collection-edgesTo)
-Get the edges between this node and another, specified node, in that direction.
+Get the edges from this set of nodes to another set of nodes.
 
 ### [node.degree()](Collection-degree)
 Get the degree of the nodes in the collection, the number of edge connections each node has.
