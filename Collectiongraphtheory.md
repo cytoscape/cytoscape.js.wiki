@@ -23,13 +23,13 @@ Determine whether all elements in the collection match a selector.
 ### [eles.allAreNeighbors()](Collection-allAreNeighbors)
 Determine whether everything in the specified collection is in the neighborhood of the collection.
 
-### [eles.closedNeighborhood()](Collection-closedNeighborhood)
+### [eles.closedNeighborhood()](Collection-neighborhood)
 Get the closed neighbourhood of the collection.
 
-### [eles.openNeighborhood()](Collection-openNeighborhood)
+### [eles.openNeighborhood()](Collection-neighborhood)
 Get the open neighbourhood of the collection.
 
-### [eles.neighborhood()](Collection-openNeighborhood)
+### [eles.neighborhood()](Collection-neighborhood)
 Get the (implicitly open) neighbourhood of the collection.
 
 ### [eles.edges()](Collection-edges)
