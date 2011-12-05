@@ -3,6 +3,10 @@
 Get all edges in the graph also between the nodes of any of the edges in the collection.
 
 > ## edges.parallelEdges()
+> Gets the parallel edges
+>
+> ## edges.parallelEdges( selector )
+> **selector** : A [selector](Selector) to filter the parallel edges
 
 ## Details
 
