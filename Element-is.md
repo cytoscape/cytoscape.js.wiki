@@ -1,0 +1,16 @@
+# ele.is()
+
+Determine whether any element in this collection matches a selector.
+
+> ## ele.is( selector )
+> **selector** : A [selector](Selector) string to compare the collection to
+
+## Details
+
+This function is useful on collections of size 1 to determine whether the particular element matches the selector.  It's also useful to tell if any element in the collection matches the selector.
+
+## Examples
+
+```js
+var areAnyNodesSelected = cy.nodes().is(":selected");
+```
