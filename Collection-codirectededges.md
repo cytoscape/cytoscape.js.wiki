@@ -3,6 +3,10 @@
 Get parallel edges with the same direction as the edges in the collection.
 
 > ## edges.codirectedEdges()
+> Gets the codirected edges
+> 
+> ## edges.codirectedEdges( selector )
+> **selector** : A selector to filter the codirected edges
 
 ## Details
 
