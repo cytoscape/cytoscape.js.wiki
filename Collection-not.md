@@ -14,6 +14,15 @@ This function returns a new collection from the current collection without the s
 
 ## Examples
 
+Get unselected nodes:
+
 ```js
 var unselectedNodes = cy.nodes().not(":selected");
+```
+
+Get all nodes but `n1`:
+
+```js
+var n1 = cy.nodes("#n1");
+var allButN1 = cy.nodes().not( n1 );
 ```
