@@ -1,4 +1,4 @@
-# ele.degree() et al
+# node.degree() et al
 
 > ## node.degree()
 > Get the degree of the element
