@@ -79,7 +79,7 @@ Matches elements that have been [hidden](Collection-hide).
 ### _:grabbed_ selector
 Matches elements that are being grabbed by the user.
 
-### _:ungrabbed selector
+### _:ungrabbed_ selector
 Matches elements that are not currently being grabbed by the user.
 
 ### _:grabbable_ selector
