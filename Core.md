@@ -18,12 +18,12 @@ In addition, there are a few objects that are integral to using Cytoscape Web:
 
  * [Collection](Collection): a set of elements (nodes and edges)
  * [Selector](Selector): a string used to select elements in the graph
- * [Event types](EventTypes) : a string used to distinguish event types
- * [Style object](StyleObject) : an object used to describe the visual style of the graph
- * [Layout object](LayoutObject) : an object used to describe a layout to apply to the graph
- * [Export object](ExportObject) : an object used to describe an export format to export the graph to
- * [Position object](PositionObject) : an object used to describe a node's position
- * [Dimensions object](DimensionsObject) : an object used to describe a node's dimensions
+ * [Event types](EventTypes): a string used to distinguish event types
+ * [Style object](StyleObject): an object used to describe the visual style of the graph
+ * [Layout object](LayoutObject): an object used to describe a layout to apply to the graph
+ * [Export object](ExportObject): an object used to describe an export format to export the graph to
+ * [Position object](PositionObject): an object used to describe a node's position
+ * [Dimensions object](DimensionsObject): an object used to describe a node's dimensions
 
 ## Notation
 
