@@ -18,7 +18,7 @@ Determine whether any element in this collection matches a selector.
 Get a new collection without some specified elements.
 
 ### [eles.allAre()](Collection-allAre)
-Determine whether this collection contains any of the same elements as another collection.
+Determine whether all elements in the collection match a selector.
 
 ### [eles.allAreNeighbors()](Collection-allAreNeighbors)
 Determine whether everything in the specified collection is in the neighborhood of the collection.
