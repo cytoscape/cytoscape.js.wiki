@@ -16,8 +16,8 @@ This function returns all edges between `node` and `otherNode`, in that directio
 // assume graph  n1 =e2=> n2
 //                  <=e3=
 
-var n1 = cy.node("n1");
-var n2 = cy.node("n2");
+var n1 = cy.nodes("#n1");
+var n2 = cy.nodes("#n2");
 
 n1.edgesTo(n2); // (e1, e2)
 ```
