@@ -1,13 +1,13 @@
-# node.edgesWith()
+# nodes.edgesWith()
 
-Get the edges between this node and another, specified node.
+Get the edges between two sets of nodes.
 
-> ## node.edgesWith( otherNode )
-> * **otherNode** : The node or collection of nodes to find connected edges for
+> ## nodes.edgesWith( otherNodes )
+> * **otherNodes** : The node or collection of nodes to find connected edges for
 
 ## Details
 
-This function returns all edges between `node` and `otherNode`, regardless of direction.  In general, this function returns edges between any node in `node` and any node in `otherNode`, where `node` and `otherNode` may be collections containing nodes.
+This function returns all edges between `nodes` and `otherNodes`, regardless of direction.  In general, this function returns edges between any node in `nodes` and any node in `otherNodes`, where `nodes` and `otherNodes` may be collections containing nodes.
 
 ## Examples
 
@@ -16,8 +16,8 @@ This function returns all edges between `node` and `otherNode`, regardless of di
 // assume graph  n1 =e2=> n2
 //                  <=e3=
 
-var n1 = cy.node("n1");
-var n2 = cy.node("n2");
+var n1 = cy.nodes("#n1");
+var n2 = cy.nodes("#n2");
 
 n1.edgesWith(n2); // (e1, e2, e3)
 ```
