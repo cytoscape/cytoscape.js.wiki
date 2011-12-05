@@ -1,4 +1,4 @@
-## eles.eq()
+# eles.eq()
 
 Get the element at a particular index in the collection.
 
