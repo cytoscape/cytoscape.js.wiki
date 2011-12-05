@@ -1,13 +1,13 @@
-# node.edgesTo()
+# nodes.edgesTo()
 
-Get the edges between this node and another, specified node, in that direction.
+Get the edges from this set of nodes to another set of nodes.
 
-> ## node.edgesTo( otherNode )
-> * **otherNode** : The node or collection of nodes to find connected edges for
+> ## nodes.edgesTo( otherNodes )
+> * **otherNodes** : The node or collection of nodes to find connected edges for
 
 ## Details
 
-This function returns all edges between `node` and `otherNode`, in that direction (i.e. `source == node` and `target == otherNode`).  In general, this function returns edges from any node in `node` to any node in `otherNode`, where `node` and `otherNode` may be collections containing nodes.
+This function returns all edges between `nodes` and `otherNodes`, in that direction (i.e. `source == node` and `target == otherNode`).  In general, this function returns edges from any node in `nodes` to any node in `otherNodes`, where `nodes` and `otherNodes` may be collections containing nodes.
 
 ## Examples
 
