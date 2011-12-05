@@ -1,6 +1,6 @@
 # ele.anySame()
 
-Determine whether this collection contains exactly the same elements as another collection.
+Determine whether this collection contains any of the same elements as another collection.
 
 > ## ele.anySame( collection )
 > **collection** : The set of elements to compare to
