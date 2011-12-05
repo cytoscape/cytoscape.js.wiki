@@ -3,6 +3,7 @@
 Get an empty [collection](Collection).
 
 > ## cy.collection()
+> Gets an empty collection that you can use
 
 ## Details
 
