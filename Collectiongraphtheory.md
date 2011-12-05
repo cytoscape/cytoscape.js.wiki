@@ -2,9 +2,6 @@
 
 ## Elements
 
-### [ele.collection()](Element-collection)
-Make a collection from the collection.
-
 ### [ele.same()](Element-same)
 Determine whether this element is the same as another, specified element.
 
