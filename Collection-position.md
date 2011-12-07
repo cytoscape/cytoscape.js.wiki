@@ -5,11 +5,11 @@ Get or set the position of the node.
 > ## node.position()
 > Get the [position object](PositionObject) of the node
 > 
-> ## node.position( key )
-> **key** : The name of the position dimension to get for the node
+> ## node.position( dimension )
+> **dimension** : The name of the position dimension to get for the node
 >
-> ## nodes.position( key, value )
-> **key** : The name of the position dimension to set for the nodes  
+> ## nodes.position( dimension, value )
+> **dimension** : The name of the position dimension to set for the nodes  
 > **value** : The value to set to the position dimension for the nodes
 > 
 > ## nodes.position( obj )
