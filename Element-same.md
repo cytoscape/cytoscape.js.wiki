@@ -7,13 +7,13 @@ Determine whether this element is the same as another, specified element.
 
 ## Details
 
-This function returns true if the two elements both reference the same element.  If `ele` specifies a collection, then this function works as [`col.allSame()`](Collection-allSame).
+This function returns true if the two elements both reference the same element.  Both `ele` and `otherElement` should be one element. 
 
 ## Examples
 
 ```js
-var n1 = cy.node("n1");
-var n2 = cy.node("n2");
+var n1 = cy.nodes("#n1");
+var n2 = cy.nodes("#n2");
 
 var same12 = n1.same(n2); // false
 var same11 = n1.same(n1); // true
