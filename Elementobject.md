@@ -1,5 +1,7 @@
 # Element object
 
+## Description
+
 The element object is used when specifying objects for creation, as in [`cy.add()`](Core-add).  It is simply the fields of an element, specified as a plain object:
 
 ```js
@@ -13,6 +15,64 @@ cy.add({
   grabbable: true // or false
 });
 ```
+
+Wherever an element object can be passed to a function, a set of element objects can be passed.  For example, an array of element objects suffices:
+
+```js
+cy.add([
+
+{ // 1st node
+  data: { ... },
+  position: { ... },
+  group: "node", // or "edge"
+  bypass: { ... },
+  selected: false, // or true
+  locked: false, // or true
+  grabbable: true // or false
+},
+
+{ // 2nd node
+  data: { ... },
+  position: { ... },
+  group: "node", // or "edge"
+  bypass: { ... },
+  selected: false, // or true
+  locked: false, // or true
+  grabbable: true // or false
+}
+
+]);
+```
+
+Alternatively, you can elide the `group` fields in each element object if the objects are put in a map by group:
+
+```js
+cy.add({
+  nodes: [
+    { // 1st node
+      data: { ... },
+      position: { ... },
+      bypass: { ... },
+      selected: false, // or true
+      locked: false, // or true
+      grabbable: true // or false
+    },
+    
+    { // 2nd node
+      data: { ... },
+      position: { ... },
+      bypass: { ... },
+      selected: false, // or true
+      locked: false, // or true
+      grabbable: true // or false
+    } 
+  ],
+  
+  edges: [ ... ]
+});
+```
+
+## Notes
 
 For nodes, only the `group` field is mandatory, though it is strongly recommended to specify an initial position.  Without an initial position specified, it is up to the renderer to position the node in an arbitrary place.
 
