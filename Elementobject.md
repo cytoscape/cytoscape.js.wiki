@@ -17,6 +17,8 @@ cy.add({
 });
 ```
 
+It is important to note that the `renderedPosition` field is useful to set the on-screen position of nodes while adding them via `cy.add()`.  **Note that you can use the `renderedPosition` field only with `cy.add()`.**
+
 Wherever an element object can be specified (e.g. to a function), a set of element objects can be passed.  For example, an array of element objects suffices:
 
 ```js
