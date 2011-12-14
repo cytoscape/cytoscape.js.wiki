@@ -1,6 +1,13 @@
 # Position object
 
-A position object is a map containing dimension-value key-value pairs.  The dimensions used depend on the renderer being used.  The default SVG renderer uses 2D Cartesian coordinates (i.e. x and y).
+A position object is a map containing dimension-value key-value pairs.  The dimensions used depend on the renderer being used.  The default SVG renderer uses 2D Cartesian coordinates (i.e. x and y):
+
+```js
+var position = {
+  x: 100,
+  y: 200
+};
+```
 
 A position object may be used in one of two contexts, a model position or a rendered position.
 
