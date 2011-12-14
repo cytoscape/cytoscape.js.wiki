@@ -16,7 +16,7 @@ cy.add({
 });
 ```
 
-Wherever an element object can be passed to a function, a set of element objects can be passed.  For example, an array of element objects suffices:
+Wherever an element object can be specified (e.g. to a function), a set of element objects can be passed.  For example, an array of element objects suffices:
 
 ```js
 cy.add([
