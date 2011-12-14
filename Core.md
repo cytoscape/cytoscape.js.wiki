@@ -6,24 +6,24 @@ The core object is your interface to the Cytoscape Web visualisation.  It is you
 
 The core object has a number of functions, which are detailed in the categories below.
 
- * [Initialisation](CoreInitialisation): creating an instance of Cytoscape Web
- * [Viewport manipulation](CoreViewport): manipulating the view of the nodes and edges (e.g. panning and zooming)
- * [Graph manipulation](CoreGraph): accessing, loading, adding, and removing [elements](wiki/Element) from the graph
- * [Events](CoreEvents): handling events
- * [Extensions](CoreExtensions): Extensions to the core, including layouts, styling, and exporting
+ * [Initialisation](CoreInitialisation) : Creating an instance of Cytoscape Web
+ * [Viewport manipulation](CoreViewport) : Manipulating the view of the nodes and edges (e.g. panning and zooming)
+ * [Graph manipulation](CoreGraph) : Accessing, loading, adding, and removing [elements](wiki/Element) from the graph
+ * [Events](CoreEvents) : Handling events
+ * [Extensions](CoreExtensions) : Extensions to the core, including layouts, styling, and exporting
 
 ## Other important objects
 
 In addition, there are a few objects that are integral to using Cytoscape Web:
 
- * [Collection](Collection): a set of elements (nodes and edges)
- * [Selector](Selector): a string used to select elements in the graph
- * [Event types](EventTypes): a string used to distinguish event types
- * [Style object](StyleObject): an object used to describe the visual style of the graph
- * [Layout object](LayoutObject): an object used to describe a layout to apply to the graph
- * [Export object](ExportObject): an object used to describe an export format to export the graph to
- * [Position object](PositionObject): an object used to describe a node's position
- * [Dimensions object](DimensionsObject): an object used to describe a node's dimensions
+ * [Collection](Collection) : A set of elements (nodes and edges)
+ * [Selector](Selector) : A string used to select elements in the graph
+ * [Event types](EventTypes) : A string used to distinguish event types
+ * [Style object](StyleObject) : An object used to describe the visual style of the graph
+ * [Layout object](LayoutObject) : An object used to describe a layout to apply to the graph
+ * [Export object](ExportObject) : An object used to describe an export format to export the graph to
+ * [Position object](PositionObject) : An object used to describe a node's position
+ * [Dimensions object](DimensionsObject) : An object used to describe a node's dimensions
 
 ## Notation
 
