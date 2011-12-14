@@ -2,7 +2,7 @@
 
 ## Details
 
-A selector functions similar to a [jQuery selector](http://api.jquery.com/category/selectors/) on DOM elements, but selectors in Cytoscape Web instead work on [graph elements](Element).
+A selector functions similar to a [jQuery selector](http://api.jquery.com/category/selectors/) on DOM elements, but selectors in Cytoscape Web instead work on [graph elements](Collection).
 
 The selectors can be combined together to make powerful queries in Cytoscape Web, for example:
 
