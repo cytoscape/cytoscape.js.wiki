@@ -43,6 +43,12 @@ _stroke_ : A stroke style string (one of `"solid"`, `"dot"`, `"longdash"`, or `"
 
 _nodeshape_ : A node shape string (one of `"ellipse"`, `"rectangle"`, `"roundrectangle"`, or `"triangle"`)
 
+_cursor_ : A valid CSS cursor string (e.g. `"grabbing"`, `"pointer"`, `"default"`, et cetera)
+
+_visibility_ : A valid CSS visibility string (e.g. `"visible"` or `"hidden"`)
+
+_valign_ : A vertical alignment string (one of `"top"`, `"bottom"`, or `"middle"`.
+
 ### global
 Contains global visual styles, such as the selection colour.  The list of properties available to set is as follows:
 
@@ -64,4 +70,6 @@ Contains a map of [selectors](Selector).  Each selector maps to an object descri
 * **height** : _number_ : The height of nodes
 * **width** : _number_ : The width of nodes
 * **shape** : _nodeshape_ : The shape of nodes
-* **
+* **cursor** : _cursor_ : The cursor shown when put on top of the element
+* **visibility** : _visibility_ : Whether the element is visible or hidden
+* **labelValign** : 
