@@ -55,7 +55,7 @@ _valign_ : A vertical alignment string (one of `"top"`, `"bottom"`, or `"middle"
 
 _halign_ : A horizontal alignment string (one of `"left"`, `"right"`, or `"middle"`)
 
-_fontsize_ : A valid CSS font size string or plain number (e.g. `12`, `"14pt"`, "inherit", et cetera)
+_fontsize_ : A valid CSS font size string or plain number (e.g. `12`, `"14pt"`, `"inherit"`, et cetera)
 
 _fontstyle_ : A valid CSS font style string
 
