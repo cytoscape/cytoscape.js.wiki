@@ -61,11 +61,6 @@ $("#cy").cytoscapeweb({
     edges: [ ... ]
   }
 });
-
-$.cytoscapeweb({
-  selector: "#cy", // you use selector only with the object style
-  ...
-});
 ```
 
  * **layout** : A [layout options object](LayoutObject).  By default, the [grid layout](GridLayout) is used with default options.
