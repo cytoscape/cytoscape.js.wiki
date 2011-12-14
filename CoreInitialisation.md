@@ -1,6 +1,6 @@
 # Initialisation
 
-## Initialisation pattern
+## Getting started
 
 You can initialise Cytoscape Web on a HTML element using the traditional jQuery style: 
 
