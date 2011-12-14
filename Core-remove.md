@@ -4,9 +4,6 @@ Remove elements from the graph.
 > ## cy.remove( collection )
 > * **collection** : A [collection](Collection) of elements.
 > 
-> ## cy.remove( element )
-> * **element** : An [element](Element).
->
 > ## cy.remove( selector )
 > * **selector** : A [selector](Selector).
 
@@ -19,7 +16,7 @@ Though the elements specified to this function are removed from the graph, they 
 Remove an element:
 
 ```js
-var n0 = cy.node("n0");
+var n0 = cy.nodes("#n0");
 cy.remove(n0);
 ```
 
