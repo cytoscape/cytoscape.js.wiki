@@ -35,13 +35,13 @@ The properties in the sections that follow are annotated with their associated t
 
 _number_ : A non-negative number
 
-_percent_ : A number between 0 and 1 inclusive
+_percent_ : A number between `0` and `1` inclusive
 
-_colour_ : A valid CSS colour in a string (e.g. "red", "rgba(255, 0, 0, 0.5)", "#f00", "#ff0000", et cetera)
+_colour_ : A valid CSS colour in a string (e.g. `"red"`, `"rgba(255, 0, 0, 0.5)"`, `"#f00"`, `"#ff0000"`, et cetera)
 
-_stroke_ : A stroke style string (one of "solid", "dot", "longdash", or "dash")
+_stroke_ : A stroke style string (one of `"solid"`, `"dot"`, `"longdash"`, or `"dash"`)
 
-_nodeshape_ : A node shape string (one of "ellipse", "rectangle", "roundrectangle", or "triangle")
+_nodeshape_ : A node shape string (one of `"ellipse"`, `"rectangle"`, `"roundrectangle"`, or `"triangle"`)
 
 ### global
 Contains global visual styles, such as the selection colour.  The list of properties available to set is as follows:
