@@ -33,21 +33,41 @@ var styleObj = {
 
 The properties in the sections that follow are annotated with their associated types.  Those types are described below.
 
+_string_ : An arbitrary string
+
 _number_ : A non-negative number
 
 _percent_ : A number between `0` and `1` inclusive
 
-_colour_ : A valid CSS colour in a string (e.g. `"red"`, `"rgba(255, 0, 0, 0.5)"`, `"#f00"`, `"#ff0000"`, et cetera)
+_color_ : A valid CSS colour in a string (e.g. `"red"`, `"rgba(255, 0, 0, 0.5)"`, `"#f00"`, `"#ff0000"`, et cetera)
 
 _stroke_ : A stroke style string (one of `"solid"`, `"dot"`, `"longdash"`, or `"dash"`)
 
 _nodeshape_ : A node shape string (one of `"ellipse"`, `"rectangle"`, `"roundrectangle"`, or `"triangle"`)
 
+__arrowshape_ : An arrow shape string (one of `"none"`, `"triangle"`, `"circle"`, or `"square"`)
+
 _cursor_ : A valid CSS cursor string (e.g. `"grabbing"`, `"pointer"`, `"default"`, et cetera)
 
 _visibility_ : A valid CSS visibility string (e.g. `"visible"` or `"hidden"`)
 
-_valign_ : A vertical alignment string (one of `"top"`, `"bottom"`, or `"middle"`.
+_valign_ : A vertical alignment string (one of `"top"`, `"bottom"`, or `"middle"`
+
+_halign_ : A horizontal alignment string (one of `"left"`, `"right"`, or `"middle"`)
+
+_fontsize_ : A valid CSS font size string or plain number (e.g. `12`, `"14pt"`, "inherit", et cetera)
+
+_fontstyle_ : A valid CSS font style string
+
+_fontdecoration_ : A valid CSS font decoration string
+
+_fontvariant_ : A valid CSS font variant string
+
+_fontfamily_ : A valid CSS font family string
+
+_fontweight_ : A valid CSS font weight string
+
+
 
 ### global
 Contains global visual styles, such as the selection colour.  The list of properties available to set is as follows:
@@ -61,15 +81,43 @@ Contains global visual styles, such as the selection colour.  The list of proper
 ### selectors
 Contains a map of [selectors](Selector).  Each selector maps to an object describing the visual style corresponding to that selector.  The list of available properties is as follows:
 
-* **fillColor** : _colour_ : The fill colour of nodes
-* **fillOpacity** : _percent_ : The fill opacity of nodes
-* **borderColor** : _colour_ : The colour of node borders
+Nodes:
+
+* **fillColor** : _color_ : The fill colour of a node
+* **fillOpacity** : _percent_ : The fill opacity of a node
+* **borderColor** : _color_ : The colour of node borders
 * **borderOpacity** : _percent_ : The opacity of node borders
 * **borderWidth** : _number_ : The thickness of node borders (a border is positioned on the centre of a node's outer shape edge)
 * **borderStyle** : _stroke_ : The stroke style of node borders
-* **height** : _number_ : The height of nodes
-* **width** : _number_ : The width of nodes
-* **shape** : _nodeshape_ : The shape of nodes
+* **height** : _number_ : The height of a node
+* **width** : _number_ : The width of a node
+* **shape** : _nodeshape_ : The shape of a node
+
+Edges:
+
+* **width** : _number_ : The width of a edge's line
+* **style** : _stroke_ : The stroke style for an edge's line
+* **lineColor** : _color_ : The colour of an edge's line
+* **targetArrowColor** : _color_ : The colour of an edge's target arrow
+* **targetArrowShape** : _arrowshape_ : The shape of an edge's target arrow
+* **sourceArrowColor** : _color_ : The colour of an edge's source arrow
+* **sourceArrowShape** : _arrowshape_ : The shape of an edge's source arrow
+
+Both nodes & edges:
+
 * **cursor** : _cursor_ : The cursor shown when put on top of the element
 * **visibility** : _visibility_ : Whether the element is visible or hidden
-* **labelValign** : 
+* **labelValign** : _valign_ : The vertical alignment of an element's label
+* **labelHalign** : halign : The horizontal alignment of an element's label
+* **labelText** : _string_ : The text to show for an element's label
+* **labelFillColor** : _color_ : The fill colour of a label
+* **labelOutlineColor** : _color_ : The colour of a label's outline
+* **labelOutlineWidth** : _number_ : The thickness of a label's outline (starts outside the boundary of the text)
+* **labelFontSize** : _fontsize_ : The font size of labels
+* **labelFontStyle** : _fontstyle_ : The font style of labels
+* **labelFontDecoration** : _fontdecoration_ : The font decoration of labels
+* **labelFontVariant** : _fontvariant_ : The font variant of labels
+* **labelFontFamily** : _fontfamily_ : The font family of labels (i.e the font name)
+* **labelFontWeight** : _fontweight_ : The font weight of labels
+* **labelOpacity** : _percent_ : The overall opacity of labels
+* **labelOutlineOpacity** : _percent_ : The opacity of the outline of labels
