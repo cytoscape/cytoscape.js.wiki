@@ -72,7 +72,7 @@ _fontweight_ : A valid CSS font weight string
 ### global
 Contains global visual styles, such as the selection colour.  The list of properties available to set is as follows:
 
-* **panCursor** : The cursor used when panning
+* **panCursor** : _cursor_ : The cursor used when panning
 * **selectionFillColor** : _colour_ : The fill colour of the selection rectangle
 * **selectionOpacity** : _percent_ : The fill opacity of the selection rectangle
 * **selectionBorderColor** : _colour_ : The border colour of the selection rectangle
