@@ -9,6 +9,7 @@ cy.add({
   data: { ... },
   position: { ... },
   renderedPosition: { ... }, // can be used as a shortcut to set rendered position but only for cy.add()
+                             // see the notes section for more info
   group: "node", // or "edge"
   bypass: { ... },
   selected: false, // or true
@@ -16,8 +17,6 @@ cy.add({
   grabbable: true // or false
 });
 ```
-
-It is important to note that the `renderedPosition` field is useful to set the on-screen position of nodes while adding them via `cy.add()`.  Note that you can use the `renderedPosition` field **only with** `cy.add()`.  You can **not** use the `renderedPosition` field in Cytoscape Web's initialisation options (i.e. in `options.elements`), because the renderer is not initialised yet and so can not be queried for rendered dimension calculations.
 
 Wherever an element object can be specified (e.g. to a function), a set of element objects can be passed.  For example, an array of element objects suffices:
 
@@ -77,8 +76,14 @@ cy.add({
 
 ## Notes
 
+### Mandatory fields
+
 For nodes, only the `group` field is mandatory, though it is strongly recommended to specify an initial position.  Without an initial position specified, it is up to the renderer to position the node in an arbitrary place.
 
 For edges, it is also necessary to specify `data.target` and `data.source`, since the source and target of an edge define it.
 
 The `data.id` field is implicitly required.  When elided, the `data.id` field will be given an arbitrary unique ID string.
+
+### Specifying rendered position instead of model position
+
+It is important to note that the `renderedPosition` field is useful to set the on-screen position of nodes while adding them via `cy.add()`.  Note that you can use the `renderedPosition` field **only with** `cy.add()`.  You can **not** use the `renderedPosition` field in Cytoscape Web's initialisation options (i.e. in `options.elements`), because the renderer is not initialised yet and so can not be queried for rendered dimension calculations.
