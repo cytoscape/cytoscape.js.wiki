@@ -8,6 +8,7 @@ The element object is used when specifying objects for creation, as in [`cy.add(
 cy.add({
   data: { ... },
   position: { ... },
+  renderedPosition: { ... }, // can be used as a shortcut to set rendered position but only for cy.add()
   group: "node", // or "edge"
   bypass: { ... },
   selected: false, // or true
