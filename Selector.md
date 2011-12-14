@@ -36,22 +36,22 @@ Matches elements that have the specified class.
 ### Data attribute exists selector _[name]_
 Matches elements if they have the specified data attribute defined.
 
-### Data attribute equals selector _[name = 1]_
+### Data attribute equals selector _[name = value]_
 Matches elements if their data attribute matches a specified value.
 
-### Data attribute not equals selector _[name != 1]_
+### Data attribute not equals selector _[name != value]_
 Matches elements if their data attribute doesn't match a specified value.
 
-### Data attribute greater than selector _[name > 1]_
+### Data attribute greater than selector _[name > value]_
 Matches elements if their data attribute is greater than a specified value.
 
-### Data attribute greater than or equal to selector _[name >= 1]_
+### Data attribute greater than or equal to selector _[name >= value]_
 Matches elements if their data attribute is greater than or equal to a specified value.
 
-### Data attribute less than selector _[name < 1]_
+### Data attribute less than selector _[name < value]_
 Matches elements if their data attribute is less than a specified value.
 
-### Data attribute less than or equal to selector _[name <= 1]_
+### Data attribute less than or equal to selector _[name <= value]_
 Matches elements if their data attribute is less than or equal to a specified value.
 
 ### _:selected_ selector
