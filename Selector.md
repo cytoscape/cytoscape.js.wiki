@@ -18,15 +18,11 @@ Selectors can be joined together (effectively creating a logical OR) with commas
 cy.elements("node:locked, edge:selected");
 ```
 
-It is important to note that strings of more than one word need to be enclosed by quotation marks, so it's good practice to always enclose strings in quotes.
+It is important to note that strings need to be enclosed by quotation marks:
 
 ```js
-cy.filter("node[foo = bar]"); // this works for 'bar'
-cy.filter("node[foo = 'bar']"); // but this is better
-cy.filter("node[foo = bar ]"); // this searches for 'bar' even though there's
-                               // an extra space because there are no quotes
-cy.filter("node[foo = bar baz]"); // this doesn't work
-cy.filter("node[foo = 'bar baz']"); // this works
+cy.filter("node[foo = bar]");   // this doesn't work
+cy.filter("node[foo = 'bar']"); // but this does
 ```
 
 ## Selectors
