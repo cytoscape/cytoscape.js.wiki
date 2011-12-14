@@ -29,6 +29,8 @@ var styleObj = {
 };
 ```
 
+The contents of `selectors` is a lot like CSS.  Each element is assigned its style from each matching selector style, in order.
+
 ### Types of properties
 
 The properties in the sections that follow are annotated with their associated types.  Those types are described below.
