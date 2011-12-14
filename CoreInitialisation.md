@@ -1,8 +1,6 @@
 # Initialisation
 
-You can initialise Cytoscape Web in one of two ways.  There is a jQuery style and an object style.  The choice of style is a matter of preference, since neither one will limit what you can do with it.
-
-## jQuery style
+## Initialisation pattern
 
 You can initialise Cytoscape Web on a HTML element using the traditional jQuery style: 
 
@@ -37,23 +35,6 @@ Alternatively, you can call functions on the Cytoscape Web object associated wit
 $("#cy").cytoscapeweb("elements", "[weight>20]");
 cy.elements("[weight>20]"); // functionally the same as the above line
 ```
-
-
-
-## Object style
-
-You can initialise Cytoscape Web on a HTML element using a jQuery selector.
-```js
-var cy = $.cytoscapeweb({
-  selector: "#cy",
-  ready: function(cy){
-    // you can access the core object API through cy in the callback here
-  },
-  ...
-}); // or you can access the core object API through cy stored in the return value
-```
-
-Then you can access API functions through the object, `cy`, returned by the plugin initialisation function.
 
 
 
