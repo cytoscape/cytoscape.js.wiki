@@ -86,8 +86,8 @@ The `data.id` field is implicitly required.  When elided, the `data.id` field wi
 
 ### Specifying rendered position instead of model position
 
-It is important to note that the `renderedPosition` field is useful to set the on-screen position of nodes while adding them via `cy.add()` or `cy.load()`.
+It is important to note that the `renderedPosition` field is useful to set the on-screen position of nodes while adding them via `cy.add()`.
 
-Note that you can use the `renderedPosition` field **only with** functions like `cy.add()` after the core has fired the `ready` event.  You can **not** use the `renderedPosition` field in Cytoscape Web's initialisation options (i.e. in `options.elements`), because the renderer is not initialised yet and so can not be queried for rendered dimension calculations.
+Note that you can use the `renderedPosition` field **only with** `cy.add()` after the core has fired the `ready` event.  You can **not** use the `renderedPosition` field in Cytoscape Web's initialisation options (i.e. in `options.elements`), because the renderer is not initialised yet and so can not be queried for rendered dimension calculations.
 
 **The only scenario where it makes sense to use the `renderedPosition` field is when you are adding nodes and would like to position them at a specific on-screen location.**  Otherwise, you should be using regular, model positions.
