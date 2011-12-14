@@ -56,10 +56,7 @@ $("#cy").cytoscapeweb({
   renderer: { ... },
   style: { ... },
   ready: function(cy){ ... },
-  elements: {
-    nodes: [ ... ],
-    edges: [ ... ]
-  }
+  elements: ...
 });
 ```
 
