@@ -29,14 +29,39 @@ var styleObj = {
 };
 ```
 
+### Types of properties
+
+The properties in the sections that follow are annotated with their associated types.  Those types are described below.
+
+_number_ : A non-negative number
+
+_percent_ : A number between 0 and 1 inclusive
+
+_colour_ : A valid CSS colour in a string (e.g. "red", "rgba(255, 0, 0, 0.5)", "#f00", "#ff0000", et cetera)
+
+_stroke_ : A stroke style string (one of "solid", "dot", "longdash", or "dash")
+
+_nodeshape_ : A node shape string (one of "ellipse", "rectangle", "roundrectangle", or "triangle")
+
 ### global
-Contains global visual styles, such as the selection colour.  The list of properties available to set in 
+Contains global visual styles, such as the selection colour.  The list of properties available to set is as follows:
 
 * **panCursor** : The cursor used when panning
-* **selectionFillColor** : The fill colour of the selection rectangle
-* **selectionOpacity** : The fill opacity of the selection rectangle
-* **selectionBorderColor** : The border colour of the selection rectangle
-* **selectionBorderWidth** : The thickness of the border of the selection rectangle
+* **selectionFillColor** : _colour_ : The fill colour of the selection rectangle
+* **selectionOpacity** : _percent_ : The fill opacity of the selection rectangle
+* **selectionBorderColor** : _colour_ : The border colour of the selection rectangle
+* **selectionBorderWidth** : _number_ : The thickness of the border of the selection rectangle
 
 ### selectors
-Contains a map of [selectors](Selector).  Each selector maps to an object describing the visual style corresponding to that selector.  The list of 
+Contains a map of [selectors](Selector).  Each selector maps to an object describing the visual style corresponding to that selector.  The list of available properties is as follows:
+
+* **fillColor** : _colour_ : The fill colour of nodes
+* **fillOpacity** : _percent_ : The fill opacity of nodes
+* **borderColor** : _colour_ : The colour of node borders
+* **borderOpacity** : _percent_ : The opacity of node borders
+* **borderWidth** : _number_ : The thickness of node borders (a border is positioned on the centre of a node's outer shape edge)
+* **borderStyle** : _stroke_ : The stroke style of node borders
+* **height** : _number_ : The height of nodes
+* **width** : _number_ : The width of nodes
+* **shape** : _nodeshape_ : The shape of nodes
+* **
