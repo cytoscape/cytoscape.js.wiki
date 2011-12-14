@@ -15,11 +15,11 @@ Cytoscape Web allows you to easily display graphs in your websites.  Because Cyt
 
 Cytoscape Web also has graph analysis in mind:  The library contains a slew of useful functions in graph theory.
 
-Cytoscape Web was developed at the [Donnelly Centre](http://tdccbr.med.utoronto.ca/) at the [University of Toronto](http://www.utoronto.ca/):
+Cytoscape Web was developed at the [Donnelly Centre](http://tdccbr.med.utoronto.ca/) at the [University of Toronto](http://www.utoronto.ca/).  Notable developers include
 
- * [Max Franz](http://maxfranz.com) : core, layouts, SVG renderer
- * Christian Lopes : SVG renderer
- * Marek Zaluski : initial SVG prototype
+ * [Max Franz](http://maxfranz.com) : core, layouts, SVG renderer,
+ * Christian Lopes : SVG renderer, and
+ * Marek Zaluski : initial SVG prototype.
 
 ## Licensing
 
