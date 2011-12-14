@@ -8,7 +8,7 @@ The element object is used when specifying objects for creation, as in [`cy.add(
 cy.add({
   data: { ... },
   position: { ... },
-  renderedPosition: { ... }, // can be used as a shortcut to set rendered position but only for cy.add()
+  renderedPosition: { ... }, // can be used as a shortcut to set rendered position but not for init options
                              // see the notes section for more info
   group: "node", // or "edge"
   bypass: { ... },
@@ -86,4 +86,4 @@ The `data.id` field is implicitly required.  When elided, the `data.id` field wi
 
 ### Specifying rendered position instead of model position
 
-It is important to note that the `renderedPosition` field is useful to set the on-screen position of nodes while adding them via `cy.add()`.  Note that you can use the `renderedPosition` field **only with** `cy.add()`.  You can **not** use the `renderedPosition` field in Cytoscape Web's initialisation options (i.e. in `options.elements`), because the renderer is not initialised yet and so can not be queried for rendered dimension calculations.
+It is important to note that the `renderedPosition` field is useful to set the on-screen position of nodes while adding them via `cy.add()` or `cy.load()`.  Note that you can use the `renderedPosition` field **only with** `cy.add()`.  You can **not** use the `renderedPosition` field in Cytoscape Web's initialisation options (i.e. in `options.elements`), because the renderer is not initialised yet and so can not be queried for rendered dimension calculations.
