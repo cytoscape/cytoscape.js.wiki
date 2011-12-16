@@ -2,6 +2,8 @@
 
 A layout that positions nodes in a grid of rows and columns.
 
+The viewport is split into a a grid, containing a number of cells.  A node is positioned in the centre of its corresponding cell.
+
 ## Coordinate system
 2D Cartesian (`x` and `y`)
 
