@@ -13,11 +13,14 @@ var defaults = {
   name: "grid",
   fit: true,
   rows: undefined,
-  columns: undefined
+  columns: undefined,
+  ready: undefined
 };
 ```
 
 ## Description of options
+
+**ready** : A callback function that executes when the layout is done.
 
 **fit** : A boolean indicating whether to adjust the zoom and pan of the graph to fit the graph to the viewport.
 
