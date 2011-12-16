@@ -6,13 +6,18 @@ Positions nodes continuously using the Springy force-directed algorithm for a gi
 2D Cartesian (`x` and `y`)
 
 ## Default options
+```
 var defaults = {
+  ready: undefined,
   maxSimulationTime: 1000,
   ungrabifyWhileSimulating: true,
   fit: true
 };
+```
 
 ## Description of options
+
+**ready** : A callback function that executes when the layout is done.
 
 **maxSimulationTime** : The maximum number of milliseconds to run the simulation.
 
