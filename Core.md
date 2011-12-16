@@ -22,7 +22,7 @@ In addition, there are a few objects that are integral to using Cytoscape Web:
  * [Position object](PositionObject) : An object used to describe a node's position
  * [Dimensions object](DimensionsObject) : An object used to describe a node's dimensions
  * [Style object](StyleObject) : An object used to describe the visual style of the graph
- * [Component options object](ComponentOptionsObject) : An object used to specify options to components, like renderers, layouts, exporters, and so on
+ * [Extension options object](ExtensionOptionsObject) : An object used to specify options to components, like renderers, layouts, exporters, and so on
 
 ## Notation
 
