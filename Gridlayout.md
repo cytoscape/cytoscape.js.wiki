@@ -24,3 +24,5 @@ var defaults = {
 **rows** : An integer indicating how many rows the grid should be made up of.  If `rows` is set but not `columns`, then `columns` is set automatically to fit the number of nodes in the graph.
 
 **columns** : An integer indicating how many columns the grid should be made up of.  If `columns` is set but not `rows`, then `rows` is set automatically to fit the number of nodes in the graph.
+
+**Note: If neither `rows` nor `columns` is set, then both `rows` and `columns` are set automatically to best make use of the available viewport space.
