@@ -30,7 +30,11 @@ var defaults = {
 
 **fit** : A boolean indicating whether the graph should fit to the viewport when the simulation finishes.
 
+**padding** : An array of four numbers indicating the padding to use when fitting the graph using Arbor's fitting algorithm.  The numbers are ordered in CSS short form order (i.e. `[ top, right, bottom, left ]`).
+
 **ungrabifyWhileSimulating** : A boolean indicating whether grabbing nodes shall be disabled while the simulation is running.  It is recommended you have this option enabled so that the simulation finishes quicker &mdash; the user moving nodes about may complicate and delay the simulation finishing.
+
+The following options are well set by Arbor.  You probably won't want to change these, apart in cases where you want to set a function for `nodeMass` or `edgeLength`.
 
 **repulsion** : The force repelling nodes from each other.  The default Arbor value is used when unspecified.
 
@@ -81,5 +85,3 @@ var options = {
   // other options etc...
 };
 ```
-
-**padding** : An array of four numbers indicating the padding to use when fitting the graph using Arbor's fitting algorithm.  The numbers are ordered in CSS short form order (i.e. `[ top, right, bottom, left ]`).
