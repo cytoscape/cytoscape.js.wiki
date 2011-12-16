@@ -1,4 +1,4 @@
-## eles.die()
+# eles.die()
 
 Remove a callback function bound via `col.live()`.
 
