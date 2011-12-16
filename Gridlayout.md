@@ -11,10 +11,10 @@ The viewport is conceptually split into a a grid, containing a number of cells. 
 ```js
 var defaults = {
   name: "grid",
+  ready: undefined,
   fit: true,
   rows: undefined,
-  columns: undefined,
-  ready: undefined
+  columns: undefined
 };
 ```
 
