@@ -10,6 +10,7 @@ Positions nodes continuously using the [Arbor](http://arborjs.org/) force-direct
 var defaults = {
   maxSimulationTime: 1000,
   fit: true,
+  padding: [ 50, 50, 50, 50 ],
   ungrabifyWhileSimulating: true,
   repulsion: undefined,
   stiffness: undefined,
@@ -19,8 +20,7 @@ var defaults = {
   dt: undefined,
   precision: undefined,
   nodeMass: undefined,
-  edgeLength: undefined,
-  padding: [ 50, 50, 50, 50 ]
+  edgeLength: undefined
 };
 ```
 
@@ -32,9 +32,9 @@ var defaults = {
 
 **padding** : An array of four numbers indicating the padding to use when fitting the graph using Arbor's fitting algorithm.  The numbers are ordered in CSS short form order (i.e. `[ top, right, bottom, left ]`).
 
-**ungrabifyWhileSimulating** : A boolean indicating whether grabbing nodes shall be disabled while the simulation is running.  It is recommended you have this option enabled so that the simulation finishes quicker &mdash; the user moving nodes about may complicate and delay the simulation finishing.
+**ungrabifyWhileSimulating** : A boolean indicating whether grabbing nodes shall be disabled while the simulation is running.  It is recommended you have this option enabled so that the simulation finishes quicker &mdash; the user moving nodes about may complicate and delay the simulation finishing.  
 
-The following options are well set by Arbor.  You probably won't want to change these, apart in cases where you want to set a function for `nodeMass` or `edgeLength`.
+> The following options are well set by Arbor.  You probably won't want to change these, apart in cases where you want to set a function for `nodeMass` or `edgeLength`.
 
 **repulsion** : The force repelling nodes from each other.  The default Arbor value is used when unspecified.
 
