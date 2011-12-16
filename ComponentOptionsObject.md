@@ -15,6 +15,8 @@ var options = {
 };
 ```
 
+Note the above is just an example; it isn't for any existing component.
+
 The `options.name` field is the identifier which indicates the particular component to use.  The types of component options objects are detailed in the sections that follow.
 
 Only components that are included with the default distribution of Cytoscape Web are included here.  Refer to the documentation and source code of third party layouts, renderers, exporters, and the like.
