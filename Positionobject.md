@@ -11,7 +11,7 @@ var position = {
 };
 ```
 
-A position object may be used in one of two contexts, a **model position** or a **rendered position**.
+A position object may be used in one of two contexts, a **model position** or a **rendered position**.  Unless specifically labelled as "rendered position", a position is implicitly a model position.
 
 ## Model position
 
