@@ -1,0 +1,24 @@
+# Grid layout
+
+A layout that positions nodes in a grid of rows and columns.
+
+## Coordinate system
+2D Cartesian (`x` and `y`)
+
+## Default options
+```js
+var defaults = {
+  name: "grid",
+  fit: true,
+  rows: undefined,
+  columns: undefined
+};
+```
+
+## Description of options
+
+**fit** : A boolean indicating whether to adjust the zoom and pan of the graph to fit the graph to the viewport.
+
+**rows** : An integer indicating how many rows the grid should be made up of.  If `rows` is set but not `columns`, then `columns` is set automatically to fit the number of nodes in the graph.
+
+**columns** : An integer indicating how many columns the grid should be made up of.  If `columns` is set but not `rows`, then `rows` is set automatically to fit the number of nodes in the graph.
