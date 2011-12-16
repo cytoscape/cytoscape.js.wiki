@@ -18,7 +18,9 @@ This initialises Cytoscape Web and returns back to you your instance of jQuery. 
 For example, 
 
 ```js
-$("#cy").cytoscapeweb(options).css("background", "red");
+$("#cy").cytoscapeweb(options)
+  .css("background", "red")
+  .css("border-color", "black"); // can use jquery functions on #cy div 
 ```
 
 Because this style doesn't give you access to the `cy` object outside of the callback function, there is an option to get the `cy` object from a jQuery selector.
@@ -28,7 +30,7 @@ $("#cy").cytoscapeweb(options);
 var cy = $("#cy").cytoscapeweb("get"); // now we have a global reference to `cy`
 ```
 
-Alternatively, you can call functions on the Cytoscape Web object associated with a particular HTML element by using the jQuery function call pettern:
+Alternatively, you can call functions on the Cytoscape Web object associated with a particular HTML element by using the jQuery function call pattern:
 
 ```js
 // pattern: $("#cy").cytoscapeweb(functionName, param1, param2, param3, ...)
