@@ -8,6 +8,7 @@ Positions nodes continuously using the [Arbor](http://arborjs.org/) force-direct
 ## Default options
 ```js
 var defaults = {
+  ready: undefined,
   maxSimulationTime: 1000,
   fit: true,
   padding: [ 50, 50, 50, 50 ],
@@ -25,6 +26,8 @@ var defaults = {
 ```
 
 ## Description of options
+
+**ready** : A callback function that executes when the layout is done.
 
 **maxSimulationTime** : The maximum number of milliseconds to run Arbor until the simulation terminates.  Note that this is a limit on simulation time, and fitting may take additional time.
 
