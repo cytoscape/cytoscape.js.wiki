@@ -1,5 +1,7 @@
 # cy.style()
 
+Apply a visual style to the graph or get the current visual style.
+
 > ## cy.style()
 > Gets the current [style object](StyleObject) 
 >
