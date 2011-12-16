@@ -3,7 +3,7 @@
 Export the graph to a particular format.
 
 > ## cy.exportTo( exportObject )
-> * **exportObject** : An [export options object](ExportOptions), required fields depend on the exporter specified in `exportObject.name`
+> * **exportObject** : An [options object](ComponentOptionsObject), required fields depend on the exporter specified in `exportObject.name`
 
 ## Examples
 
