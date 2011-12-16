@@ -60,9 +60,9 @@ $("#cy").cytoscapeweb({
 });
 ```
 
-**layout** : A [layout options object](LayoutObject).  By default, the [grid layout](GridLayout) is used with default options.
+**layout** : A [layout options object](ExtensionOptionsObject).  By default, the [grid layout](GridLayout) is used with default options.
 
-**renderer** : A [renderer options object](RendererObject).  By default, the [SVG renderer](SvgRenderer) is used with default options.
+**renderer** : A [renderer options object](ExtensionOptionsObject).  By default, the [SVG renderer](SvgRenderer) is used with default options.
 
 **style** : A [visual style object](StyleObject).  The default style of the renderer specified in `renderer` is used by default.
 
