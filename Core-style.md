@@ -1,5 +1,8 @@
 # cy.style()
 
+> ## cy.style()
+> Gets the current [style object](StyleObject) 
+>
 > ## cy.style( styleObject )
 > * **styleObject** : A [style object](StyleObject) in the renderer's defined format
 
