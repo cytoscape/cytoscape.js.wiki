@@ -12,8 +12,8 @@ Get or set the position of the node.
 > **dimension** : The name of the position dimension to set for the nodes  
 > **value** : The value to set to the position dimension for the nodes
 > 
-> ## nodes.position( obj )
-> **obj** : A key-value object with position dimensions to update for the nodes
+> ## nodes.position( point )
+> **point** : A key-value object with position dimensions to update for the nodes
 
 ## Details
 
