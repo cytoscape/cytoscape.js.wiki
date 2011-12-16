@@ -4,9 +4,6 @@ Pans the graph to the centre of a [collection](Collection).
 
 > ## cy.center( collection )
 > * **collection** : The [collection](Collection) to centre the graph on.
->
-> ## cy.center( element )
-> * **element** : The [element](Element) to centre the graph on.
 
 ## Details
 
