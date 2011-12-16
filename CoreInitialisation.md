@@ -20,7 +20,7 @@ For example,
 ```js
 $("#cy").cytoscapeweb(options)
   .css("background", "red")
-  .css("border-color", "black"); // can use jquery functions on #cy div 
+  .css("border-color", "black"); // can use jquery functions on 'cy' div 
 ```
 
 Because this style doesn't give you access to the `cy` object outside of the callback function, there is an option to get the `cy` object from a jQuery selector.
