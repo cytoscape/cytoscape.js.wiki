@@ -6,6 +6,7 @@ Positions nodes continuously using the [Arbor](http://arborjs.org/) force-direct
 2D Cartesian (`x` and `y`)
 
 ## Default options
+```js
 var defaults = {
   maxSimulationTime: 1000,
   fit: true,
@@ -21,6 +22,7 @@ var defaults = {
   edgeLength: undefined,
   padding: [ 50, 50, 50, 50 ]
 };
+```
 
 ## Description of options
 
