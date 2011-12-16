@@ -2,6 +2,8 @@
 
 Positions nodes in random positions.
 
+Nodes are positioned on the range between (0, 0) and (w, h) where w and h denote the viewport width and height, respectively.
+
 ## Coordinate system
 2D Cartesian (`x` and `y`)
 
