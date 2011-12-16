@@ -6,7 +6,7 @@ Read and write client-defined data associated with the elements.
 > Gets the whole data key-value object for the element
 > 
 > ## ele.data( key )
-> Gets the whole data key-value object for the element
+> Gets the data field with the specified key  
 > **key** : The name of the data field to get for the element
 > 
 > ## eles.data( key, value )
