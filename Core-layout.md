@@ -3,7 +3,7 @@
 Apply a layout to the graph.
 
 > ## cy.layout( options )
-> * **options** : An [options object](ComponentOptionsObject), required fields depend on the layout specified in `options.name`
+> * **options** : An [options object](ExtensionOptionsObject), required fields depend on the layout specified in `options.name`
 
 ## Details
 
