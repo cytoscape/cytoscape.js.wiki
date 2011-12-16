@@ -3,7 +3,7 @@
 Positions nodes continuously using the Springy force-directed algorithm for a given amount of time.
 
 ## Coordinate system
-2D Cartesian
+2D Cartesian (`x` and `y`)
 
 ## Default options
 var defaults = {
