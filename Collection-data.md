@@ -7,14 +7,14 @@ Read and write client-defined data associated with the elements.
 > 
 > ## ele.data( key )
 > Gets the data field with the specified key  
-> **key** : The name of the data field to get for the element
+> * **key** : The name of the data field to get for the element
 > 
 > ## eles.data( key, value )
-> **key** : The name of the data field to set for the elements  
-> **value** : The value to set to the data field for the elements
+> * **key** : The name of the data field to set for the elements  
+> * **value** : The value to set to the data field for the elements
 > 
 > ## eles.data( obj )
-> **obj** : The object of key value pairs to update for the elements
+> * **obj** : The object of key value pairs to update for the elements
 
 ## Details
 
