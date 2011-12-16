@@ -2,8 +2,11 @@
 
 Pans the graph to the centre of a [collection](Collection).
 
+> ## cy.center()
+> Centres on all elements in the graph. 
+>
 > ## cy.center( collection )
-> * **collection** : The [collection](Collection) to centre the graph on.
+> **collection** : The [collection](Collection) to centre the graph on.
 
 ## Details
 
