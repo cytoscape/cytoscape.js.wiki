@@ -91,4 +91,4 @@ $("#cy").cy("get").nodes(":selected");
 $("#cy").cytoscapeweb("get").nodes(":selected");
 ```
 
-It is important to note that if `jQuery.cy` or `jQuery.fn.cy` has already been defined, then Cytoscape Web will not allow the use of the short `cy` alias to avoid naming collisions.
+It is important to note that if `jQuery.cy` or `jQuery.fn.cy` has already been defined, then Cytoscape Web will not allow the use of the short `cy` alias to avoid naming collisions.  So if another jQuery plugin uses the `cy` name, then you have to use the full `cytoscapeweb` name to use Cytoscape Web.
