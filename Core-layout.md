@@ -2,8 +2,8 @@
 
 Apply a layout to the graph.
 
-> ## cy.layout( layoutObject )
-> * **layoutObject** : An [options object](ComponentOptionsObject), required fields depend on the layout specified in `layoutObject.name`
+> ## cy.layout( options )
+> * **options** : An [options object](ComponentOptionsObject), required fields depend on the layout specified in `options.name`
 
 ## Details
 
