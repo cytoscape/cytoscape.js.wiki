@@ -21,9 +21,9 @@ Only components that are included with the default distribution of Cytoscape Web
 
 ## Layouts
 
-* [Null layout](NullLayout) : `options.name = "null"`
-* [Grid layout](GridLayout) : `options.name = "grid"`
-* [Random layout](RandomLayout) : `options.name = "random"`
-* [Preset layout](PresetLayout) : `options.name = "preset"`
-* [Arbor (force-directed) layout](ArborLayout) : `options.name = "arbor"`
-* [Springy (force-directed) layout](SpringyLayout) : `options.name = "springy"`
+* [Null layout](NullLayout)
+* [Grid layout](GridLayout)
+* [Random layout](RandomLayout)
+* [Preset layout](PresetLayout)
+* [Arbor (force-directed) layout](ArborLayout)
+* [Springy (force-directed) layout](SpringyLayout)
