@@ -8,9 +8,11 @@ A stub layout that positions all nodes at (0, 0).
 ## Default options
 ```js
 var defaults = {
-  name: "null"
+  name: "null",
+  ready: function(){}
 };
 ```
 
 ## Description of options
-No settable option fields are available (`options.name` is always `"null"`)
+
+**ready** : A callback function that executes when the layout is done.
