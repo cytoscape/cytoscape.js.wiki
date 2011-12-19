@@ -45,7 +45,7 @@ cy.elements("[weight>20]"); // functionally the same as the above line
 
 All of your code that uses the core object API, i.e. through the `cy` object in the examples above, must do so after the `ready` callback function has executed.  You can specify the `ready` callback in the initialisation options, outlined in the following section.
 
-Because the `ready` event may occur before you can bind to the core, you can use this shortcut:
+Because the `ready` event may occur before you can bind to the core, you can use this shortcut to spread your code among several JavaScript files without having to call a bunch of global functions in `options.ready`.
 
 ```js
 // in foo.js
