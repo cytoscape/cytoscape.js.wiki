@@ -51,10 +51,14 @@ Because the `ready` event may occur before you can bind to the core, you can use
 // in foo.js
 $(function(){ // on jquery ready
 
-  $("#cy").cytoscapeweb(function(){ // on cytoscape web ready on the `cy` div
+  $("#cy").cytoscapeweb(function(eventObject){ // on cytoscape web ready on the `cy` div
     // this code executes when cytoscape web is ready even though we
     // don't actually initialise cytoscape web on the `cy` div until
     // bar.js is loaded
+
+    var cy = this; // `this` holds the reference to the core object
+    var alsoCy = eventObject.cy; // you can also access the core object from the event
+
     console.log("Ready, Freddie!");
   });
 
