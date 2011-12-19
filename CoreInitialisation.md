@@ -43,9 +43,28 @@ cy.elements("[weight>20]"); // functionally the same as the above line
 
 ## The ready callback
 
-All of your code that uses the core object API, i.e. through the `cy` object in the examples above, must do so after the `ready` callback function has executed.  You can specify the `ready` callback in the initialisation options, outlined below.
+All of your code that uses the core object API, i.e. through the `cy` object in the examples above, must do so after the `ready` callback function has executed.  You can specify the `ready` callback in the initialisation options, outlined in the following section.
 
+Because the `ready` event may occur before you can bind to the core, you can use this shortcut:
 
+```js
+// in foo.js
+$(function(){ // on jquery ready
+
+  $("#cy").cytoscapeweb(function(){ // on cytoscape web ready on the `cy` div
+    // this code executes when cytoscape web is ready even though we
+    // don't actually initialise cytoscape web on the `cy` div until
+    // bar.js is loaded
+    console.log("Ready, Freddie!");
+  });
+
+});
+
+// in bar.js
+$(function(){ // on jquery ready
+  $("#cy").cytoscapeweb(options);
+});
+```
 
 
 ## Initialisation options
