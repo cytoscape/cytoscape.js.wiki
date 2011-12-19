@@ -64,7 +64,7 @@ $(function(){ // on jquery ready
 
 });
 
-// in bar.js
+// in bar.js (should be after foo.js in your js includes)
 $(function(){ // on jquery ready
   $("#cy").cytoscapeweb(options);
 });
