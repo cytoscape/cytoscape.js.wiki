@@ -57,7 +57,7 @@ $(function(){ // on jquery ready
     // bar.js is loaded
 
     var cy = this; // `this` holds the reference to the core object
-    var alsoCy = eventObject.cy; // you can also access the core object from the event
+    var alsoCy = eventObject.cy; // you can access the core object also from the event
 
     console.log("Ready, Freddie!");
   });
