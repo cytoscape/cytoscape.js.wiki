@@ -1,0 +1,1 @@
+Add a callback function to be called one time when an event first occurs anywhere on the graph.
