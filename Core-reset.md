@@ -3,6 +3,7 @@
 Reset the graph to the default zoom level and panning position.
 
 > ## cy.reset()
+> Resets the graph to its default viewport state
 
 ## Details
 
