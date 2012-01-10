@@ -3,10 +3,10 @@
 Pans the graph to the centre of a [collection](Collection) and adjusts the zoom level so that all elements in the collection just fit to the bounds of Cytoscape Web's container HTML element.
 
 > ## cy.fit( collection )
-> * **collection** : The [collection](Collection) to fit the graph to.
+> **collection** : The [collection](Collection) to fit the graph to.
 >
 > ## cy.fit( element )
-> * **element** : The [element](Element) to fit the graph to.
+> **element** : The [element](Element) to fit the graph to.
 
 ## Details
 
