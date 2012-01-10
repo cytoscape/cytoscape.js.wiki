@@ -2,8 +2,8 @@
 
 Relatively pans the graph by a specified rendered [position](Position).
 
-> ## cy.panBy( position )
-> * **position** : The rendered [position](Position) to pan the graph by.
+> ## cy.panBy( renderedPosition )
+> **renderedPosition** : The rendered [position](Position) to pan the graph by.
 
 ## Details
 
