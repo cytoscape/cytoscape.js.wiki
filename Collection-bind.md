@@ -3,8 +3,8 @@
 Execute a function whenever an event occurs on one of the elements in the collection.
 
 > ## eles.bind( eventType [, eventData], function(eventObject) )
-> **eventType** A space-separated list of [event types](EventType) to bind to the elements
-> **eventData** A map of extra data to put in `eventObject.data`
+> **eventType** A space-separated list of [event types](EventType) to bind to the elements  
+> **eventData** A map of extra data to put in `eventObject.data`  
 > **function(eventObject)** The callback function to be executed when the event occurs
 
 
