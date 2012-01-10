@@ -2,9 +2,9 @@
 
 Pans the graph to a specified rendered [position](Position).
 
-> ## cy.pan( position )
+> ## cy.pan( renderedPosition )
 > Set the panning position of the graph.  
-> **position** : The rendered [position](Position) to pan the graph to.
+> **renderedPosition** : The rendered [position](Position) to pan the graph to.
 >
 > ## cy.pan()
 > Get the panning position of the graph.
