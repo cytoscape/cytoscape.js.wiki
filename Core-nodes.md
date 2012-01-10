@@ -2,19 +2,19 @@
 Get particular elements with a [selector](Selector) or a [filter function](FilterFunction).
 
 > ## cy.nodes( selector )
-> * **selector** : A [collection](Collection) of nodes matching this [selector](Selector) are returned.
+> **selector** : A [collection](Collection) of nodes matching this [selector](Selector) are returned.
 >
 > ## cy.edges( selector )
-> * **selector** : A [collection](Collection) of edges matching this [selector](Selector) are returned.
+> **selector** : A [collection](Collection) of edges matching this [selector](Selector) are returned.
 >
 > ## cy.elements( selector )
-> * **selector** : A [collection](Collection) of elements (nodes and edges) matching this [selector](Selector) are returned.
+> **selector** : A [collection](Collection) of elements (nodes and edges) matching this [selector](Selector) are returned.
 >
 > ## cy.filter( selector )
-> * **selector** : A [collection](Collection) of elements (nodes and edges) matching this [selector](Selector) are returned.
+> **selector** : A [collection](Collection) of elements (nodes and edges) matching this [selector](Selector) are returned.
 >
 > ## cy.filter( function(i, element) )
-> * **function(i, element)** : The [filter function](FilterFunction).  Elements for which this function returns `true` are returned by `cy.filter()` in a [collection](Collection).
+> **function(i, element)** : The [filter function](FilterFunction).  Elements for which this function returns `true` are returned by `cy.filter()` in a [collection](Collection).
 
 ## Details
 
