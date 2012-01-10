@@ -8,7 +8,8 @@
 > Zoom about a point  
 > **options** : The options defining the zoom `level` and `position` or `renderedPosition` to zoom about
 >
-> ## cy.zoom() : Get the current zoom level
+> ## cy.zoom()
+> Get the current zoom level
 
 ## Details
 
