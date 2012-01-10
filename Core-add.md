@@ -1,11 +1,11 @@
 # cy.add()
 Add elements to the graph.
 
-> ## cy.add( elementsAsPlainObj )
-> **elementsAsPlainObj** : An array of elements specified by [plain objects](ElementObject).
+> ## cy.add( eleObjs )
+> **eleObjs** : An array of elements specified by [plain objects](ElementObject).
 > 
-> ## cy.add( elementAsPlainObj )
-> **elementAsPlainObj** : A single element specified by a [plain object](ElementObject).
+> ## cy.add( eleObj )
+> **eleObj** : A single element specified by a [plain object](ElementObject).
 > 
 > ## cy.add( collection )
 > **collection** : A [collection](Collection) of elements.
