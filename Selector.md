@@ -54,6 +54,27 @@ Matches elements if their data attribute is less than a specified value.
 ### Data attribute less than or equal to selector _[name <= value]_
 Matches elements if their data attribute is less than or equal to a specified value.
 
+### Data attribute equals ignore case selector _[name @= value]_
+Matches elements if their data attribute contains the specified value as a substring.
+
+### Data attribute contains selector _[name *= value]_
+Matches elements if their data attribute contains the specified value as a substring.
+
+### Data attribute contains ignore case selector _[name @*= value]_
+Matches elements if their data attribute contains the specified value as a substring ignoring case.
+
+### Data attribute starts with selector _[name ^= value]_
+Matches elements if their data attribute starts with the specified value.
+
+### Data attribute starts with ignore case selector _[name @^= value]_
+Matches elements if their data attribute starts with the specified value ignoring case.
+
+### Data attribute ends with selector _[name $= value]_
+Matches elements if their data attribute ends with the specified value.
+
+### Data attribute ends with ignore case selector _[name @$= value]_
+Matches elements if their data attribute ends with the specified value ignoring case.
+
 ### _:selected_ selector
 Matches selected elements.
 
