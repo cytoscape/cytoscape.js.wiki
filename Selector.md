@@ -31,7 +31,7 @@ cy.filter("node[foo = 'bar']"); // but this does
 Matches elements based on group (_node_ for nodes, _edge_ for edges).
 
 ### _.className_
-Matches elements that have the specified class.
+Matches elements that have the specified class (e.g. use `.foo` for a class named "foo").
 
 ### _[name]_
 Matches elements if they have the specified data attribute defined.
