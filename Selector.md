@@ -28,52 +28,52 @@ cy.filter("node[foo = 'bar']"); // but this does
 ## Selectors
 
 ### Group selector (_node_ or _edge_)
-Matches elements based on group (_node_ for nodes, _edge_ for edges).
+Matches elements based on group (`node` for nodes, `edge` for edges).
 
 ### _.className_
 Matches elements that have the specified class (e.g. use `.foo` for a class named "foo").
 
 ### _[name]_
-Matches elements if they have the specified data attribute defined.
+Matches elements if they have the specified data attribute defined (e.g. `[foo]` for an attribute named "foo").
 
 ### _[name = value]_
-Matches elements if their data attribute matches a specified value.
+Matches elements if their data attribute matches a specified value (e.g. `[foo = 'bar']` or `[num = 2]`).
 
 ### _[name != value]_
-Matches elements if their data attribute doesn't match a specified value.
+Matches elements if their data attribute doesn't match a specified value (e.g. `[foo != 'bar']` or `[num != 2]`).
 
 ### _[name > value]_
-Matches elements if their data attribute is greater than a specified value.
+Matches elements if their data attribute is greater than a specified value (e.g. `[foo > 'bar']` or `[num > 2]`).
 
 ### _[name >= value]_
-Matches elements if their data attribute is greater than or equal to a specified value.
+Matches elements if their data attribute is greater than or equal to a specified value (e.g. `[foo >= 'bar']` or `[num >= 2]`).
 
 ### _[name < value]_
-Matches elements if their data attribute is less than a specified value.
+Matches elements if their data attribute is less than a specified value (e.g. `[foo < 'bar']` or `[num < 2]`).
 
 ### _[name <= value]_
-Matches elements if their data attribute is less than or equal to a specified value.
+Matches elements if their data attribute is less than or equal to a specified value (e.g. `[foo <= 'bar']` or `[num <= 2]`).
 
 ### _[name @= value]_
-Matches elements if their data attribute contains the specified value as a substring.
+Matches elements if their data attribute contains the specified value ignoring case (e.g. `[foo @= 'bar']`).
 
 ### _[name *= value]_
-Matches elements if their data attribute contains the specified value as a substring.
+Matches elements if their data attribute contains the specified value as a substring (e.g. `[foo *= 'bar']`).
 
 ### _[name @*= value]_
-Matches elements if their data attribute contains the specified value as a substring ignoring case.
+Matches elements if their data attribute contains the specified value as a substring ignoring case (e.g. `[foo @*= 'bar']`).
 
 ### _[name ^= value]_
-Matches elements if their data attribute starts with the specified value.
+Matches elements if their data attribute starts with the specified value (e.g. `[foo ^= 'bar']`).
 
 ### _[name @^= value]_
-Matches elements if their data attribute starts with the specified value ignoring case.
+Matches elements if their data attribute starts with the specified value ignoring case (e.g. `[foo @^= 'bar']`).
 
 ### _[name $= value]_
-Matches elements if their data attribute ends with the specified value.
+Matches elements if their data attribute ends with the specified value (e.g. `[foo $= 'bar']`).
 
 ### _[name @$= value]_
-Matches elements if their data attribute ends with the specified value ignoring case.
+Matches elements if their data attribute ends with the specified value ignoring case (e.g. `[foo @$= 'bar']`).
 
 ### _:selected_ selector
 Matches selected elements.
