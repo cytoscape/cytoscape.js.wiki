@@ -66,38 +66,38 @@ Matches elements if their data attribute ends with the specified value (e.g. `[f
 ### _@_ data attribute operator modifier
 Prepended to an operator so that is case insensitive (e.g. `[foo @$= 'ar']`, `[foo @>= 'a']`, `[foo @= 'bar']`)
 
-### _:selected_ selector
+### _:selected_
 Matches selected elements.
 
-### _:unselected_ selector
+### _:unselected_
 Matches elements that aren't selected.
 
-### _:locked_ selector
+### _:locked_
 Matches [locked](Element-lock) elements.
 
-### _:unlocked_ selector
+### _:unlocked_
 Matches elements that aren't [locked](Collection-lock).
 
-### _:visible_ selector
+### _:visible_
 Matches elements that haven't been [hidden](Collection-hide).
 
-### _:hidden_ selector
+### _:hidden_
 Matches elements that have been [hidden](Collection-hide).
 
-### _:grabbed_ selector
+### _:grabbed_
 Matches elements that are being grabbed by the user.
 
-### _:free_ selector
+### _:free_
 Matches elements that are not currently being grabbed by the user.
 
-### _:grabbable_ selector
+### _:grabbable_
 Matches elements that are [grabbable](Collection-grabbable) by the user.
 
-### _:ungrabbable_ selector
+### _:ungrabbable_
 Matches elements that are not [grabbable](Collection-grabbable) by the user.
 
-### _:removed_ selector
+### _:removed_
 Matches elements that have been [removed](Collection-remove) from the graph.
 
-### _:inside_ selector
+### _:inside_
 Matches elements that have are in the graph (they are not removed).
