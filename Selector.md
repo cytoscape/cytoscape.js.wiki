@@ -54,26 +54,17 @@ Matches elements if their data attribute is less than a specified value (e.g. `[
 ### _[name <= value]_
 Matches elements if their data attribute is less than or equal to a specified value (e.g. `[foo <= 'bar']` or `[num <= 2]`).
 
-### _[name @= value]_
-Matches elements if their data attribute contains the specified value ignoring case (e.g. `[foo @= 'bar']`).
-
 ### _[name *= value]_
 Matches elements if their data attribute contains the specified value as a substring (e.g. `[foo *= 'bar']`).
-
-### _[name @*= value]_
-Matches elements if their data attribute contains the specified value as a substring ignoring case (e.g. `[foo @*= 'bar']`).
 
 ### _[name ^= value]_
 Matches elements if their data attribute starts with the specified value (e.g. `[foo ^= 'bar']`).
 
-### _[name @^= value]_
-Matches elements if their data attribute starts with the specified value ignoring case (e.g. `[foo @^= 'bar']`).
-
 ### _[name $= value]_
 Matches elements if their data attribute ends with the specified value (e.g. `[foo $= 'bar']`).
 
-### _[name @$= value]_
-Matches elements if their data attribute ends with the specified value ignoring case (e.g. `[foo @$= 'bar']`).
+### _@_ data attribute operator modifier
+Prepended to an operator so that is case insensitive (e.g. `[foo @$= 'ar']`, `[foo @>= 'a']`, `[foo @= 'bar']`)
 
 ### _:selected_ selector
 Matches selected elements.
