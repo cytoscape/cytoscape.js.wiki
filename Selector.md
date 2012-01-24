@@ -34,7 +34,16 @@ Matches elements based on group (`node` for nodes, `edge` for edges).
 Matches elements that have the specified class (e.g. use `.foo` for a class named "foo").
 
 ### _[name]_
-Matches elements if they have the specified data attribute defined (e.g. `[foo]` for an attribute named "foo").
+Matches elements if they have the specified data attribute defined aka not `undefined` (e.g. `[foo]` for an attribute named "foo").  Here, `null` is considered a defined value.
+
+### _[?name]_
+Matches elements if the specified data attribute is a [truthy](http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/) value (e.g. `[?foo]`).
+
+### _[!name]_
+Matches elements if the specified data attribute is a [falsey](http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/) value (e.g. `[!foo]`).
+
+### _[^name]_
+Matches elements if the specified data attribute is not defined aka `undefined` (e.g `[^foo]`).  Here, `null` is considered a defined value.
 
 ### _[name = value]_
 Matches elements if their data attribute matches a specified value (e.g. `[foo = 'bar']` or `[num = 2]`).
