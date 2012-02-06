@@ -26,7 +26,10 @@ $.cytoscapeweb("collection", "weight", function(){
 
   this.each(function(){
     var w = this.data("weight");
-    total += (w == null ? 0 : w);
+    
+    if( w != null ){
+      total += w;
+    }
   });
 
   return total;
