@@ -35,3 +35,11 @@ To learn how to write a layout, please see the [layout specification](Layout).
 An exporter is a component that allows Cytoscape Web to return the graph in special formats, such as SVG.  An exporter may be tied to a particular renderer, as is the case with the SVG exporter.  Generally, exporters are used only for formats strongly tied to the client side.  Almost all of the time, you should be using the native JSON format.
 
 To learn how to write an exporter, please see the [exporter specification](Exporter).
+
+## Core plugins
+
+Functions can be added to the core, functioning as a plugin.  To learn how to write a core plugin, please see the [core plugin specification](CorePlugin).
+
+## Collection plugins
+
+Functions can be added to [element collections](Collection).  To learn how to write a collection plugin, please see the [core plugin specification](CollectionPlugin).
