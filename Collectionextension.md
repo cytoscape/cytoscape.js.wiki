@@ -41,5 +41,5 @@ You can use the function in your application code as follows:
 ```js
 // somewhere in the app...
 
-console.log( "The selected nodes have a weight of %s", cy.nodes(":selected").weight() );
+console.log( "The selected nodes have a total weight of %s", cy.nodes(":selected").weight() );
 ```
