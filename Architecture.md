@@ -36,10 +36,10 @@ An exporter is a component that allows Cytoscape Web to return the graph in spec
 
 To learn how to write an exporter, please see the [exporter specification](Exporter).
 
-## Core plugins
+## Core extensions
 
-Functions can be added to the core, functioning as a plugin.  To learn how to write a core plugin, please see the [core plugin specification](CorePlugin).
+Functions can be added to the core, functioning as an extension.  To learn how to write a core extension, please see the [core extension specification](CoreExtension).
 
-## Collection plugins
+## Collection extensions
 
-Functions can be added to [element collections](Collection).  To learn how to write a collection plugin, please see the [core plugin specification](CollectionPlugin).
+Functions can be added to [element collections](Collection).  To learn how to write a collection extension, please see the [collection extension specification](CollectionExtension).
