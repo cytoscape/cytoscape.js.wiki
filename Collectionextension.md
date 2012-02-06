@@ -11,25 +11,24 @@ Collection extensions are a mechanism of adding third-party functions to [collec
 You can add a function to collections via the extension registration API:
 
 ```js
-$.cytoscapeweb("collection", "someFunctionName", function( cy ){
+$.cytoscapeweb("collection", "someFunctionName", function(){
   // this function defines eles.someFunctionName
 });
 ```
 
-It's important to note that the reference to the core object, `cy`, is passed automatically as the first parameter to the function definition.  However, when calling the function in your application code, like `cy.someFunctionName()`, you don't include the `cy` argument, as shown in the following example.
-
-Remember:  The `cy` reference is there only in your code definition so you have access to it.  You don't need to worry about passing the reference or using argument placeholders in your application code.
-
 ## Example
 
-Here is an example that adds a function named `percent` that returns a value between 0 and 1 inclusive that indicates the percent of the whole graph the elements in the collection make up &mdash; after filtering by the specified selector.
+Here is an example that adds a function named `weight` that calculates the aggregate weight (stored as data) of a collection of elements.
 
 ```js
-$.cytoscapeweb("collection", "percent", function( cy, selector ){
-  var collection = this;
-  var filtered = this.filter( selector );
+$.cytoscapeweb("collection", "weight", function(){
+  var total = 0;
 
-  return filtered.size() / cy.elements().size();
+  this.each(function(){
+    total += this.data("weight");
+  });
+
+  return total;
 });
 ```
 
@@ -38,7 +37,5 @@ You can use the function in your application code as follows:
 ```js
 // somewhere in the app...
 
-console.log( "%s percent of the graph is selected nodes", 100 * cy.nodes().percent(":selected") );
+console.log( "The selected nodes have a weight of %s", cy.nodes(":selected").weight() );
 ```
-
-Note that you don't have to pass a reference of `cy` to the `percent` function.
