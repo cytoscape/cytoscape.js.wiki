@@ -10,3 +10,11 @@ var bar = $(".foo").data("bar"); // gives value of bar for 1st element with clas
 // cytoscape web example
 var bar = cy.elements(".foo").data("bar"); // gives value of bar for 1st element with class foo
 ```
+
+## What doesn't the arbor.js layout work for me?
+The problem is probably how you've set things up rather than the layout's fault.  For the arbor layout to work,
+
+ * arbor.js must be included in a `<script>` tag in your webapp in addition to jquery.cytoscapeweb.layout.arbor.js,
+ * arbor.js must not be combined with other files (as in concatenating and minifying your production code),
+ * arbor.js must be the version provided with jquery.cytoscapeweb.layout.arbor.js (we patched it with some bugfixes), and
+ * arbor.js must be on the same domain and protocol as the webapp (for webworkers to work properly).
