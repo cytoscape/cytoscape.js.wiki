@@ -10,11 +10,12 @@ cy.add({
   position: { ... },
   renderedPosition: { ... }, // can be used as a shortcut to set rendered position but not for init options
                              // see the notes section for more info
-  group: "node", // or "edge"
+  group: "nodes", // or "edges"
   bypass: { ... },
   selected: false, // or true
   locked: false, // or true
-  grabbable: true // or false
+  grabbable: true, // or false
+  scratch: { ... }
 });
 ```
 
@@ -26,7 +27,7 @@ cy.add([
 { // 1st node
   data: { ... },
   position: { ... },
-  group: "node", // or "edge"
+  group: "nodes", // or "edges"
   bypass: { ... },
   selected: false, // or true
   locked: false, // or true
@@ -36,7 +37,7 @@ cy.add([
 { // 2nd node
   data: { ... },
   position: { ... },
-  group: "node", // or "edge"
+  group: "nodes", // or "edges"
   bypass: { ... },
   selected: false, // or true
   locked: false, // or true
