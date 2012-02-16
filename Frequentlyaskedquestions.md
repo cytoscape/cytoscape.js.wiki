@@ -17,4 +17,4 @@ The problem is probably how you've set things up rather than the layout's fault.
 * `arbor.js` must be included in a `<script>` tag in your webapp in addition to `jquery.cytoscapeweb.layout.arbor.js`,  
 * `arbor.js` must not be combined with other files (as in concatenating and minifying your production code),  
 * `arbor.js` must be the version provided with `jquery.cytoscapeweb.layout.arbor.js` (we patched it with some bugfixes), and  
-* `arbor.js` must be on the same domain and protocol as the webapp (for webworkers to work properly).
+* `arbor.js` must be on the same domain and protocol (e.g. HTTP/HTTPS) as the webapp (for webworkers to work properly).
