@@ -4,7 +4,7 @@ Load a graph into Cytoscape Web.
 
 > ## cy.load( eleObjs [, load] [, done] )
 > **eleObjs** : The set of elements as [plain objects](ElementObject) to load into Cytoscape Web  
-> **load( cy )** : A callback function that is called when the graph is loaded
+> **load( cy )** : A callback function that is called when the graph is loaded  
 > **done( cy )** : A callback function that is called when the initial layout is done running after loading the graph
 
 ## Details
