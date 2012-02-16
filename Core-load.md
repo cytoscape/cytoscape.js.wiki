@@ -2,8 +2,10 @@
 
 Load a graph into Cytoscape Web.
 
-> ## cy.load( eleObjs )
-> **eleObjs** : The set of elements as [plain objects](ElementObject) to load into Cytoscape Web
+> ## cy.load( eleObjs [, load] [, done] )
+> **eleObjs** : The set of elements as [plain objects](ElementObject) to load into Cytoscape Web  
+> **load( cy )** : A callback function that is called when the graph is loaded
+> **done( cy )** : A callback function that is called when the initial layout is done running after loading the graph
 
 ## Details
 
@@ -32,4 +34,24 @@ cy.load({
     { data: { id: "e1", source: "n1", target: "n2" } }
   ]
 });
+```
+
+With specified callbacks:
+```js
+cy.load([ { data: { id: "n1" }, group: "nodes" } ], function(cy){
+  console.log("cy loaded elements");
+}, function(cy){
+  console.log("cy laid out elements");
+});
+```
+
+This is equivalent to:
+```js
+cy.one("load", function(cy){
+  console.log("cy loaded elements");
+}).one("layoutdone", function(cy){
+  console.log("cy laid out elements");
+});
+
+cy.load([ { data: { id: "n1" }, group: "nodes" } ]);
 ```
