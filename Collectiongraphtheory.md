@@ -1,6 +1,21 @@
 # Collection graph theory functions
 
-## Elements
+## Iteration
+
+### [eles.each()](Collection-each)
+Call a callback function for each element in the collection.
+
+### [eles.eq()](Collection-eq)
+Get the element at a particular index in the collection.
+
+### [eles.size()](Collection-size)
+Get the number of elements in the collection.
+
+### [eles.slice()](Collection-slice)
+Get a subset of the collection between two indices.
+
+
+## Comparison
 
 ### [ele.same()](Element-same)
 Determine whether this element is the same as another, specified element.
@@ -14,14 +29,17 @@ Determine whether this collection contains any of the same elements as another c
 ### [eles.is()](Collection-is)
 Determine whether any element in this collection matches a selector.
 
-### [eles.not()](Collection-not)
-Get a new collection without some specified elements.
-
 ### [eles.allAre()](Collection-allAre)
 Determine whether all elements in the collection match a selector.
 
 ### [eles.allAreNeighbors()](Collection-allAreNeighbors)
 Determine whether everything in the specified collection is in the neighborhood of the collection.
+
+
+## Traversing
+
+### [eles.not()](Collection-not)
+Get a new collection without some specified elements.
 
 ### [eles.closedNeighborhood()](Collection-neighborhood)
 Get the closed neighbourhood of the collection.
@@ -41,21 +59,8 @@ Get the nodes in the collection matching an optional selector.
 ### [eles.filter()](Collection-filter)
 Get elements that match a specified filter function or selector.
 
-### [eles.each()](Collection-each)
-Call a callback function for each element in the collection.
 
-### [eles.eq()](Collection-eq)
-Get the element at a particular index in the collection.
-
-### [eles.size()](Collection-size)
-Get the number of elements in the collection.
-
-### [eles.slice()](Collection-slice)
-Get a subset of the collection between two indices.
-
-
-
-## Edges
+## Edge traversing
 
 ### [edges.connectedNodes()](Collection-connectedNodes)
 Get the nodes connected to the edges in the collection.
@@ -72,13 +77,17 @@ Get all edges in the graph also between the nodes of any of the edges in the col
 ### [edges.codirectedEdges()](Collection-codirectedEdges)
 Get parallel edges with the same direction as the edges in the collection.
 
-## Nodes
+
+## Node traversing
 
 ### [nodes.edgesWith()](Collection-edgesWith)
 Get the edges between two sets of nodes.
 
 ### [nodes.edgesTo()](Collection-edgesTo)
 Get the edges from this set of nodes to another set of nodes.
+
+
+## Degree
 
 ### [node.degree()](Collection-degree)
 Get the degree of the nodes in the collection, the number of edge connections each node has.
