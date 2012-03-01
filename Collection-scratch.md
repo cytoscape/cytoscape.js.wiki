@@ -5,8 +5,8 @@ Read or write per-element data used to store things like extension state.
 > Gets the scratchpad value with the specified name  
 > **name** : The name of scratchpad value to get
 >
-> ## ele.scratch( name, value )
-> Sets the scratchpad value with the specified name to the specified value  
+> ## eles.scratch( name, value )
+> Sets the scratchpad value with the specified name to the specified value for all elements in the collection 
 > **name** : The name of the scratchpad value to set  
 > **value** : The value of the scratchpad value to set
 
