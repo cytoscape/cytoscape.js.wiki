@@ -3,10 +3,12 @@
 Get a subset of the collection between two indices.
 
 > ## eles.slice( start )
-> **start** : The index of the first element to include in the returned collection; all elements after and including this one are included
+> Gets all elements including and after the specified index  
+> **start** : The index of the first element to include in the returned collection
 >
 > ## eles.slice( start, end )
-> **start** : The index of the first element to include in the returned collection
+> Gets elements between two specified indices  
+> **start** : The index of the first element to include in the returned collection  
 > **end** : The index of the end of the slice; the element at this index is not included
 
 ## Details
