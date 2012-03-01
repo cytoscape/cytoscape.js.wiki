@@ -1,4 +1,4 @@
-# eles.data()
+# ele.data()
 
 Read and write client-defined data associated with the elements.
 
