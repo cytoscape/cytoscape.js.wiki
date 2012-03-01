@@ -1,6 +1,6 @@
 # Collection data & group
 
-## [eles.data()](Collection-data)
+## [ele.data()](Collection-data)
 Read and write client-defined data associated with the elements.
 
 ## [eles.removeData()](Collection-removeData)
