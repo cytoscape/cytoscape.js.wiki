@@ -3,6 +3,7 @@
 Get whether the element has been removed.
 
 > ## ele.removed()
+> Gets whether the element is removed from the graph
 
 ## Details
 
