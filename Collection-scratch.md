@@ -31,4 +31,4 @@ You can get values in a similar fashion:
 ```js
 var hello1 = node.scratch("foo").bar; // this 
 var hello2 = node.scratch("foo.bar"); // is the same as this
-````
+```
