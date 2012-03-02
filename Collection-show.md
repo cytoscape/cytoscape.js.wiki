@@ -2,8 +2,8 @@
 
 Show the elements.
 
-> ## ele.show()
-> Shows the elements
+> ## eles.show()
+> Shows all the elements in the collection  
 
 ## Details
 
