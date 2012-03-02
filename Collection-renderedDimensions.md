@@ -3,16 +3,17 @@
 Get the rendered (i.e. on-screen) dimensions of the node.
 
 > ## node.renderedDimensions()
-> Get the [dimensions object](DimensionsObject) for this node
+> Get the dimensions for this node
 >
 > ## node.renderedDimensions( dimension )
+> Get the value of the specified dimension for the node  
 > **dimension** The name of the dimension to get
 
 ## Details
 
 It is important to note that the dimensions in use are dependent on the renderer being used.  The default SVG renderer uses 2D Cartesian coordinates, so `height` and `width` are defined.
 
-If no arguments are specified, a [dimensions object](DimensionsObject) is returned.
+If no arguments are specified, a key-value object is returned containing the dimension names as keys.
 
 ## Examples
 
