@@ -1,6 +1,6 @@
 # node.renderedPosition()
 
-Get or set the rendered position (i.e. on-screen position relative to the Cytoscape Web container) of a node or a collection of nodes.
+Get or set the [rendered position](PositionObject) of a node or a collection of nodes.
 
 > ## node.renderedPosition()
 > Gets the rendered [position object](PostionObject) for this node  
