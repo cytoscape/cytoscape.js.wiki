@@ -1,12 +1,12 @@
 # Collection data & group
 
-## [ele.data()](Collection-data)
+## [eles.data()](Collection-data)
 Read and write client-defined data associated with the elements.
 
 ## [eles.removeData()](Collection-removeData)
 Deletes specified client-defined data associated with the elements.
 
-## [ele.scratch()](Collection-scratch)
+## [eles.scratch()](Collection-scratch)
 Read or write per-element data used to store things like extension state.
 
 ## [ele.removeScratch()](Collection-removeScratch)
