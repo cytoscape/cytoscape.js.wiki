@@ -16,6 +16,19 @@ $.cytoscapeweb("collection", "someFunctionName", function(){
 });
 ```
 
+It's important to note that when writing your own collection extension, it should be in its own file and the code should be contained within jQuery.ready.
+
+```js
+// jquery.cytoscapeweb.collection.someFunctionName.js
+$(function(){ // on jquery ready
+
+  $.cytoscapeweb("collection", "someFunctionName", function(){
+    // this function defines eles.someFunctionName
+  });
+
+});
+```
+
 ## Example
 
 Here is an example that adds a function named `weight` that calculates the aggregate weight (stored as data) of a collection of elements.
