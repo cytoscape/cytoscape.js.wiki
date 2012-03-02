@@ -3,9 +3,9 @@
 Add a callback function to be called every time an event occurs for any element that ever matches the current top-level selector.
 
 > ## eles.live( eventType [, eventData], function(eventObject) )
-> **eventType** A space-separated list of [event types](EventType) to bind to the elements
-> **eventData** A map of extra data to put in `eventObject.data`
-> **function(eventObject)** The callback function to be executed when the event occurs
+> **eventType** A space-separated list of [event types](EventType) to bind to the elements  
+> **eventData** A map of extra data to put in `eventObject.data`  
+> **function(eventObject)** The callback function to be executed when the event occurs  
 
 ## Details
 
