@@ -7,6 +7,11 @@ Execute a function whenever an event occurs on one of the elements in the collec
 > **eventData** A map of extra data to put in `eventObject.data`  
 > **function(eventObject)** The callback function to be executed when the event occurs
 
+## Details
+
+This function calls a callback function when the corresponding event occurs, similar to jQuery.bind.  Inside the callback function, the reference to `this` refers to the [element](Collection) that had the event triggered.
+
+For programmatic triggering of events, see [`eles.trigger()`](Collection-trigger). 
 
 ## Examples
 
