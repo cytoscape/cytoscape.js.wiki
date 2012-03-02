@@ -3,7 +3,11 @@
 Make the elements selected.
 
 > # eles.select()
-> Makes the elements selected
+> Selects all elements in the collection
+
+## Details
+
+This function makes the elements in the collection selected.  It does not modify the selection state of any other elements in the graph (e.g. automatic deselection).
 
 ## Examples
 
