@@ -3,17 +3,20 @@
 Get or set the rendered position (i.e. on-screen position relative to the Cytoscape Web container) of a node or a collection of nodes.
 
 > ## node.renderedPosition()
-> Gets the rendered [position object](PostionObject) for this node
+> Gets the rendered [position object](PostionObject) for this node  
 > 
 > ## node.renderedPosition( dimension )
+> Gets the specified rendered dimension for the node  
 > **dimension** : The name of the dimension value to get (e.g. `"x"`)
 > 
-> ## node.renderedPosition( dimension, value )
+> ## nodes.renderedPosition( dimension, value )
+> Sets the value of the specified rendered dimension for all nodes in the collection  
 > **dimension** : The name of the dimension value to set (e.g. `"x"`)  
 > **value** : The value of the dimension to set (e.g. `100`)
 >
-> ## node.renderedPosition( position )
-> **position** : The [position object](PostionObject) to set as this node's rendered position
+> ## nodes.renderedPosition( position )
+> Sets the the rendered [position object](PostionObject)  for all nodes in the collection  
+> **position** : The [position object](PostionObject) to set as the rendered position
 
 ## Details
 
