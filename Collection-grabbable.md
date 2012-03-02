@@ -3,6 +3,7 @@
 Get whether a node is currently grabbable, meaning the user can move the node.
 
 > ## node.grabbable()
+> Gets whether the node is grabbable
 
 ## Details
 
