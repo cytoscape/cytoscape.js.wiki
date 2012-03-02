@@ -3,7 +3,11 @@
 Make the elements no longer selected.
 
 > ## eles.unselect()
-> Unselects the elements
+> Unselects all elements in the collection
+
+## Details
+
+This function makes all elements in the collection not selected.
 
 ## Examples
 
