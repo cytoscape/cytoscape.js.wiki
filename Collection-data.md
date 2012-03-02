@@ -15,7 +15,7 @@ Read and write client-defined data associated with the elements.
 > **value** : The value to set to the data field for the elements
 > 
 > ## eles.data( obj )
-> Updates the data fields with those specified in `obj` for all elements in the collection
+> Updates the data fields with those specified in `obj` for all elements in the collection  
 > **obj** : The object of key value pairs to update for the elements
 
 ## Details
