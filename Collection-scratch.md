@@ -1,4 +1,4 @@
-# ele.scratch()
+# eles.scratch()
 Read or write per-element data used to store things like extension state.
 
 > ## ele.scratch( name )
