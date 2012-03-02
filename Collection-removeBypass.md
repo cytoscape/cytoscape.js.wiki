@@ -3,13 +3,15 @@
 Remove part or all of the bypass.
 
 > ## eles.removeBypass()
-> Removes all of the bypass
+> Removes all of the bypass for all elements in the collection
 > 
 > ## eles.removeBypass( key )
-> * **key** : The name of the [visual property](StyleObject) to remove
+> Removes a particular visual style property in the bypass for all nodes in the collection  
+> **key** : The name of the [visual property](StyleObject) to remove
 > 
 > ## eles.removeBypass( list )
-> * **list** : A string of space-separated [visual property](StyleObject) names to remove, or an array of [visual property](StyleObject) names to remove
+> Removes all specified visual style property in the bypass for all nodes in the collection  
+> **list** : A string of space-separated [visual property](StyleObject) names to remove, or an array of [visual property](StyleObject) names to remove
 
 ## Details
 
