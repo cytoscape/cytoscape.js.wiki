@@ -34,6 +34,7 @@ $(function(){ // on jquery ready
 Here is an example that adds a function named `weight` that calculates the aggregate weight (stored as data) of a collection of elements.
 
 ```js
+$(function(){
 $.cytoscapeweb("collection", "weight", function(){
   var total = 0;
 
@@ -46,6 +47,7 @@ $.cytoscapeweb("collection", "weight", function(){
   });
 
   return total;
+});
 });
 ```
 
