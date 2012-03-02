@@ -3,7 +3,7 @@
 Hide the elements.
 
 > ## eles.hide()
-> Hides the elements
+> Hides the elements in the collection
 
 ## Details
 
