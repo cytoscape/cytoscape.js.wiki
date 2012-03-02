@@ -6,7 +6,7 @@ Remove a callback function bound via `col.live()`.
 > **eventType** : A space-separated list of event types for which all handlers will be unbound
 >
 > ## eles.die( eventType, handler )
-> **eventType** : A space-separated list of event types for which handler will be unbound
+> **eventType** : A space-separated list of event types for which handler will be unbound  
 > **handler** : The callback function to unbind
 
 ## Details
