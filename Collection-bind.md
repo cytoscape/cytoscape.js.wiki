@@ -9,7 +9,7 @@ Execute a function whenever an event occurs on one of the elements in the collec
 
 ## Details
 
-This function calls a callback function when the corresponding event occurs, similar to jQuery.bind.  Inside the callback function, the reference to `this` refers to the [element](Collection) that had the event triggered.
+This function calls a callback function when the corresponding event occurs, similar to [`jQuery.bind`](http://api.jquery.com/bind/).  Inside the callback function, the reference to `this` refers to the [element](Collection) that had the event triggered.
 
 For programmatic triggering of events, see [`eles.trigger()`](Collection-trigger). 
 
