@@ -7,7 +7,7 @@ Get or set the position of the node.
 Set the positions for the nodes in the collection dynamically in one call.
 
 ## [node.renderedPosition()](Collection-renderedPosition)
-Get or set the rendered position (i.e. on-screen position relative to the Cytoscape Web container) of a node or a collection of nodes.
+Get or set the [rendered position](PositionObject) of a node or a collection of nodes.
 
 ## [node.dimensions()](Collection-dimensions)
 Get the model dimensions of the node.
