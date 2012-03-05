@@ -15,18 +15,22 @@ You define a core extension much in the same way you define most extensions.  Th
 The pattern is as follows:
 
 ```js
-$.cytoscapeweb("core", "someFunctionName", function(){
-  // this function is the definition of cy.someFunctionName
+$(function(){
+  $.cytoscapeweb("core", "someFunctionName", function(){
+    // this function is the definition of cy.someFunctionName
+  });
 });
 ```
 
 Here is a simple extension that calculates the number of nodes in the graph with a given selector.
 
 ```js
-$.cytoscapeweb("core", "number", function( selector ){
-  var cy = this;
+$(function(){
+  $.cytoscapeweb("core", "number", function( selector ){
+    var cy = this;
 
-  return cy.elements( selector ).size();
+    return cy.elements( selector ).size();
+  });
 });
 ```
 
