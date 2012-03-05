@@ -15,10 +15,8 @@ You define a core extension much in the same way you define most extensions.  Th
 The pattern is as follows:
 
 ```js
-$(function(){
-  $.cytoscapeweb("core", "someFunctionName", function(){
-    // this function is the definition of cy.someFunctionName
-  });
+$.cytoscapeweb("core", "someFunctionName", function(){
+  // this function is the definition of cy.someFunctionName
 });
 ```
 
