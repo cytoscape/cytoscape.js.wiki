@@ -6,6 +6,8 @@ Extensions add functionality to Cytoscape Web by extending the existing API with
 
 It is important to note that **plugins** are fundamentally different than **extensions**.  Whereas extensions simply extend the existing API on a low level, plugins are high level UI components.  Plugins are just regular jQuery plugins that add useful, reusable UI to Cytoscape Web.
 
+This document serves as an overview on how to write a Cytoscape Web extension.  For writing jQuery plugins, see the [jQuery documentation](http://docs.jquery.com/Plugins/Authoring).
+
 ## Types of extensions
 
 There are several types of extensions you can write for Cytoscape Web, outlined below by their respective `name`s.
