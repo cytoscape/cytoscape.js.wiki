@@ -10,7 +10,7 @@ This document serves as an overview on how to write a Cytoscape Web extension.  
 
 ## Types of extensions
 
-There are several types of extensions you can write for Cytoscape Web, outlined below by their respective `name`s.
+There are several types of extensions you can write for Cytoscape Web, outlined below by their respective `types`s.
 
 * [`layout`](Layout) : a layout that positions nodes
 * [`renderer`](Renderer) : a renderer that draws the graph
