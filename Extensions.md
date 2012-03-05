@@ -10,8 +10,8 @@ There are several types of extensions you can write for Cytoscape Web, outlined 
 
 * [`layout`](Layout) : a layout that positions nodes
 * [`renderer`](Renderer) : a renderer that draws the graph
-* [`core`](CoreExtensions) : a function added to the [core API](Core)
-* [`collection`](CollectionExtensions) : a function added to the [collections API](Collection)
+* [`core`](CoreExtension) : a function added to the [core API](Core)
+* [`collection`](CollectionExtension) : a function added to the [collections API](Collection)
 
 ## Naming conventions
 
