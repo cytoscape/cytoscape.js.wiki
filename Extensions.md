@@ -33,4 +33,4 @@ $(function(){ // need to wait for jQuery.ready
 });
 ```
 
-The return type of the implementation function as well as any other behavioural expectations of the extension are described in the documentation for the specific extension types, linked to at the top of this document.
+The return type of the implementation function as well as any other behavioural expectations of the extension are described in the documentation for the specific extension types, linked to at the top of this document in "Types of extensions".
