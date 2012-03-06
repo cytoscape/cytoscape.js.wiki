@@ -3,7 +3,7 @@
 Determine whether this element is the same as another, specified element.
 
 > ## ele.same( otherElement )
-> * **otherElement** : Another element to compare to
+> **otherElement** : Another element to compare to
 
 ## Details
 
