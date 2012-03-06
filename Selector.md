@@ -75,6 +75,12 @@ Matches elements if their data attribute ends with the specified value (e.g. `[f
 ### _@_ data attribute operator modifier
 Prepended to an operator so that is case insensitive (e.g. `[foo @$= 'ar']`, `[foo @>= 'a']`, `[foo @= 'bar']`)
 
+### _:animated_
+Matches elements that are currently being animated.
+
+### _:unanimated_
+Matches elements that are not currently being animated.
+
 ### _:selected_
 Matches selected elements.
 
