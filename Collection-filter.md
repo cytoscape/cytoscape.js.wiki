@@ -3,9 +3,11 @@
 Get elements that match a specified filter function or selector.
 
 > ## eles.filter( selector )
+> Gets the elements in the collection matching the specified selector  
 > **selector** : Elements matching this selector will be in the returned collection
 > 
 > ## eles.filter( function(i, element) )
+> Gets the elements in the collection for which the specified callback function returns a truthy value  
 > **function(i, element)** : The filter function which returns true for elements desired to be in the returned collection
 
 ## Details
