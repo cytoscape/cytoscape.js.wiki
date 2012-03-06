@@ -3,7 +3,7 @@
 Determine whether this collection contains any of the same elements as another collection.
 
 > ## eles.allSame( collection )
-> **collection** The collection to compare to
+> **collection** : The collection to compare to
 
 ## Details
 
