@@ -12,6 +12,9 @@ Read or write per-element data used to store things like extension state.
 ## [ele.removeScratch()](Collection-removeScratch)
 Remove per-element data used to store things like extension state.
 
+## [ele.json()](Collection-json)
+Get the element as a [plain JavaScript object](ElementObject).
+
 ## [ele.group()](Collection-group)
 Get the group string for the element.
 
