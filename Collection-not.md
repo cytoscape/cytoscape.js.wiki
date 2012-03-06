@@ -3,9 +3,11 @@
 Get a new collection without some specified elements.
 
 > ## eles.not( collection )
+> Gets a new collection from the current collection without the specified elements  
 > **collection** : The elements not to be in the new collection
 > 
 > ## eles.not( selector )
+> Gets a new collection from the current collection without those elements matching the specified selector  
 > **selector** : Elements matching this selector will not be in the new collection
 
 ## Details
