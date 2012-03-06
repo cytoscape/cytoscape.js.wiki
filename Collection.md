@@ -8,6 +8,7 @@ You can access the collection API by getting a collection from the graph.  You c
  * [Data & group](CollectionData) : storing and reading client data for elements, and reading an elements' groups
  * [Dimensions & positioning](CollectionPositioning) : reading and manipulating dimensions and position
  * [Styling](CollectionStyle) : reading and altering visual style
+ * [Animation](CollectionAnimation) : animating visual style and position
  * [Selection](CollectionSelection) : setting and getting whether elements are selected
  * [Events](CollectionEvents) : handling events
  * [Graph theory](CollectionGraphTheory) : useful graph theory functions for accessing statistics of, traversing about, and modifying collections
