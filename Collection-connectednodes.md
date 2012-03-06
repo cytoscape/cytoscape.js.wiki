@@ -2,7 +2,12 @@
 
 Get the nodes connected to the edges in the collection.
 
-> ## edge.connectedNodes()
+> ## edges.connectedNodes()
+> Gets the nodes connected to the edges in the collection
+> 
+> ## edges.connectedNodes( selector )
+> Gets the nodes connected to the edges in the collection; the nodes in the resultant collection are filtered by the specified selector  
+> **selector** : The selector used to filter the connected nodes
 
 ## Details
 
