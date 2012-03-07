@@ -7,7 +7,7 @@ Animate the elements in the collection.
 > `position` : A position object to animate the elements to  
 > `bypass` : A bypass object to animate the elements to  
 > **options** : A plain object containing animation options  
-> `duration` : The duration of the animation in milliseconds (default 400 ms)
+> `duration` : The duration of the animation in milliseconds (default 400 ms)  
 > `complete( currentTime )` : A callback function that is called when the animation is complete  
 > `step( currentTime )` : A callback function that is called each time the animation steps  
 > `queue` : A boolean indicating whether to place the specified animation in the animation queue for each element (default false)
