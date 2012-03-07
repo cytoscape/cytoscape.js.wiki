@@ -18,11 +18,11 @@ Callback functions specified with `eles.animate()` and the like are not called w
 ## Examples
 
 ```js
-cy.nodes().animate({
+cy.nodes().animate({ // animate to red for 1 second
   bypass: { fillColor: "red" }
 }, {
   duration: 1000
-}).animate({
+}).animate({ // then animate to blue for 1 second
   bypass: { fillColor: "blue" }
 }, {
   duration: 1000
