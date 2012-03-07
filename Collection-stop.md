@@ -28,12 +28,12 @@ cy.nodes().animate({ // animate to red for 1 second
   duration: 1000
 });
 
-// stop animating some elements after 100 ms
+// stop animating some elements after 500 ms
 setTimeout(function(){
 
   cy.nodes().eq(0).stop(); // stop animate to red, and continue to blue
   cy.nodes().eq(1).stop( true ); // stop animate to red, and don't animate to blue either
   cy.nodes().eq(2).stop( true, true ); // jump to end of animate to red, and don't animate to blue
 
-}, 100);
+}, 500);
 ```
