@@ -3,9 +3,11 @@ Animate the elements in the collection.
 
 > ## eles.animate( properties, options )
 > Animate the elements in the collection with the specified properties and options  
+>
 > **properties** : A plain object containing properties to animate  
 > `position` : A position object to animate the elements to  
 > `bypass` : A bypass object to animate the elements to  
+>
 > **options** : A plain object containing animation options  
 > `duration` : The duration of the animation in milliseconds (default 400 ms)  
 > `complete( currentTime )` : A callback function that is called when the animation is complete  
