@@ -12,7 +12,7 @@ Animate the elements in the collection.
 > `duration` : The duration of the animation in milliseconds (default 400 ms)  
 > `complete( currentTime )` : A callback function that is called when the animation is complete  
 > `step( currentTime )` : A callback function that is called each time the animation steps  
-> `queue` : A boolean indicating whether to place the specified animation in the animation queue for each element (default undefined &mdash; try to run the animation now; queue if currently animating)
+> `queue` : A boolean indicating whether to place the specified animation in the animation queue for each element (default `undefined` &mdash; try to run the animation now; queue if currently animating)
 
 ## Details
 
