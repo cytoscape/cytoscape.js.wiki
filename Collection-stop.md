@@ -22,10 +22,18 @@ cy.nodes().animate({
   bypass: { fillColor: "red" }
 }, {
   duration: 1000
+}).animate({
+  bypass: { fillColor: "blue" }
+}, {
+  duration: 1000
 });
 
-// stop animating n1 after 100 ms
+// stop animating some elements after 100 ms
 setTimeout(function(){
-  cy.nodes("#n1").stop();
+
+  cy.nodes().eq(0).stop(); // stop animate to red, and continue to blue
+  cy.nodes().eq(1).stop( true ); // stop animate to red, and don't animate to blue either
+  cy.nodes().eq(2).stop( true, true ); // jump to end of animate to red, and don't animate to blue
+
 }, 100);
 ```
