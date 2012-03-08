@@ -6,6 +6,8 @@ Get parallel edges with the same direction as the edges in the collection.
 > Gets the codirected edges
 > 
 > ## edges.codirectedEdges( selector )
+> Gets the codirected edges matching the specified selector
+>
 > **selector** : A selector to filter the codirected edges
 
 ## Details
