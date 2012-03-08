@@ -7,15 +7,18 @@ Get or set the [rendered position](PositionObject) of a node or a collection of 
 > 
 > ## node.renderedPosition( dimension )
 > Gets the specified rendered dimension for the node  
+>
 > **dimension** : The name of the dimension value to get (e.g. `"x"`)
 > 
 > ## nodes.renderedPosition( dimension, value )
 > Sets the value of the specified rendered dimension for all nodes in the collection  
+>
 > **dimension** : The name of the dimension value to set (e.g. `"x"`)  
 > **value** : The value of the dimension to set (e.g. `100`)
 >
 > ## nodes.renderedPosition( position )
-> Sets the the rendered [position object](PostionObject)  for all nodes in the collection  
+> Sets the the rendered [position object](PostionObject)  for all nodes in the collection 
+> 
 > **position** : The [position object](PostionObject) to set as the rendered position
 
 ## Details
