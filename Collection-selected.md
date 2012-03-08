@@ -3,6 +3,7 @@
 Get whether the element is selected.
 
 > ## ele.selected()
+> Gets whether the element is selected
 
 ## Details
 
