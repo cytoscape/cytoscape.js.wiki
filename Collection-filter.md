@@ -10,7 +10,9 @@ Get elements that match a specified filter function or selector.
 > ## eles.filter( function(i, element) )
 > Gets the elements in the collection for which the specified callback function returns a truthy value  
 >
-> **function(i, element)** : The filter function which returns true for elements desired to be in the returned collection
+> **function(i, element)** : The filter function which returns true for elements desired to be in the returned collection  
+> `i` : The index of `element` in the collection  
+> `element` : The current element in the iteration
 
 ## Details
 
