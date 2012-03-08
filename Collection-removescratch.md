@@ -6,6 +6,7 @@ Remove per-element data used to store things like extension state.
 > 
 > ## eles.removeScratch( name )
 > Removes the scratchpad data for the specified name for all elements in the collection  
+>
 > **name** : The name of the scratchpad data (e.g. extension name) to delete
 
 ## Details
