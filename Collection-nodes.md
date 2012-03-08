@@ -7,6 +7,7 @@ Get the nodes in the collection matching an optional selector.
 > 
 > ## eles.nodes( selector )
 > Gets the nodes in the collection matching the specified selector  
+>
 > **selector** : Nodes matching this selector will be returned in the new collection
 
 ## Details
