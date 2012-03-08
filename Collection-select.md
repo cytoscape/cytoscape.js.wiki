@@ -2,7 +2,7 @@
 
 Make the elements selected.
 
-> # eles.select()
+> ## eles.select()
 > Selects all elements in the collection
 
 ## Details
