@@ -6,16 +6,19 @@ Get or set the position of the node.
 > Gets the [position object](PositionObject) of the node
 > 
 > ## node.position( dimension )
-> Gets the value of the specified dimension for the node  
+> Gets the value of the specified dimension for the node 
+> 
 > **dimension** : The name of the position dimension to get for the node
 >
 > ## nodes.position( dimension, value )
 > Sets the value of the specified dimension for all nodes in the collection  
+>
 > **dimension** : The name of the position dimension to set for the nodes  
 > **value** : The value to set to the position dimension for the nodes
 > 
 > ## nodes.position( positionObj )
-> Sets the position of all nodes in the collection to the specified position  
+> Sets the position of all nodes in the collection to the specified position
+>  
 > **positionObj** : A [position object](PositionObject) with position dimensions to update for the nodes
 
 ## Details
