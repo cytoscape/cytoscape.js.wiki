@@ -4,6 +4,7 @@ Determine whether any element in this collection matches a selector.
 
 > ## eles.is( selector )
 > Gets whether at least one element in the collection matches the specified selector  
+>
 > **selector** : A [selector](Selector) string to compare the collection to  
 
 ## Details
