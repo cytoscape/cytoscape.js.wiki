@@ -3,7 +3,9 @@
 Get the edges from this set of nodes to another set of nodes.
 
 > ## nodes.edgesTo( otherNodes )
-> * **otherNodes** : The node or collection of nodes to find connected edges for
+> Gets edges from any node in the collection to nodes in `otherNodes`
+>
+> **otherNodes** : The node or collection of nodes to find connected edges for
 
 ## Details
 
