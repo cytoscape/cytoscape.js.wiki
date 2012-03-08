@@ -5,12 +5,12 @@ Set the positions for the nodes in the collection dynamically in one call.
 > ## nodes.positions( function(index, element) )
 > Sets the positions of the nodes via a callback function  
 >
-> * **function(index, element)** : A function that returns a [position object](PositionObject) for a given node, `element`, at index, `index`, in the collection
+> **function(index, element)** : A function that returns a [position object](PositionObject) for a given node, `element`, at index, `index`, in the collection
 > 
 > ## nodes.positions( positionObj )
 > Sets the positions of the nodes all to the specified position 
 >
-> * **positionObj** : A [position object](PositionObject) which is used as the position for all elements in the collection
+> **positionObj** : A [position object](PositionObject) which is used as the position for all elements in the collection
 
 ## Details
 
