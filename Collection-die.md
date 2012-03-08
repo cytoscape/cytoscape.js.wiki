@@ -1,6 +1,6 @@
 # eles.die()
 
-Remove a callback function bound via `eles.live()`.
+Remove a callback function bound via [`eles.live()`](Collection-live).
 
 > ## eles.die( eventType )
 > Removes all handler functions for the specified event type for the top-level selector of the collection
