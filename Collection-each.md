@@ -5,7 +5,9 @@ Call a callback function for each element in the collection.
 > ## eles.each( function(i, element) )
 > Calls the specified callback function on each element in the collection 
 >
-> **function(i, element)** : The callback function to execute for each element in the collection
+> **function(i, element)** : The callback function to execute for each element in the collection  
+> `i` : The index of the element in the collection  
+> `element` : The current element
 
 ## Details
 
