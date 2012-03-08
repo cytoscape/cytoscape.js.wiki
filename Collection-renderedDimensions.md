@@ -7,6 +7,7 @@ Get the rendered (i.e. on-screen) dimensions of the node.
 >
 > ## node.renderedDimensions( dimension )
 > Get the value of the specified dimension for the node  
+>
 > **dimension** The name of the dimension to get
 
 ## Details
