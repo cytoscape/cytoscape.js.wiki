@@ -7,10 +7,12 @@ Deletes specified client-defined data associated with the elements.
 > 
 > ## eles.removeData( key )
 > Deletes data for the specified key for all elements in the collection
+>
 > **key** : The name of the data field to remove for the elements
 > 
 > ## eles.removeData( list )
 > Deletes data for all specified keys in the list for all elements in the collection
+>
 > **list** : A string of space-separated data field names to remove, or an array of data field names to remove for the elements
 
 ## Details
