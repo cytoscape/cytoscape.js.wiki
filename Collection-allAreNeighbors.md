@@ -3,7 +3,9 @@
 Determine whether everything in the specified collection is in the neighbourhood of the element.
 
 > ## eles.allAreNeighbors( elements )
-> * **elements** : The collection that may or may not be in the neighbourhood of the element
+> Gets whether all elements in `elements` are neighbours of the collection
+>
+> **elements** : The collection that may or may not be in the neighbourhood of the element
 
 ## Details
 
