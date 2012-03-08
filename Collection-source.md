@@ -3,6 +3,7 @@
 Get the source node connected to this edge.
 
 > ## edge.source()
+> Gets the source node of the edge 
 
 ## Details
 
