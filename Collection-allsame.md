@@ -3,6 +3,8 @@
 Determine whether this collection contains any of the same elements as another collection.
 
 > ## eles.allSame( collection )
+> Gets whether the collection contains exactly all the same elements as `collection`
+>
 > **collection** : The collection to compare to
 
 ## Details
