@@ -3,6 +3,8 @@
 Determine whether this element is the same as another, specified element.
 
 > ## ele.same( otherElement )
+> Gets whether the element is the same element as `otherElement`
+>
 > **otherElement** : Another element to compare to
 
 ## Details
