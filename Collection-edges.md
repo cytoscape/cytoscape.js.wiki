@@ -7,6 +7,7 @@ Get the edges in the collection matching an optional selector.
 > 
 > ## eles.edges( selector )
 > Gets the edges in the collection matching the specified selector  
+>
 > **selector** : Edges matching this [selector](Selector) will be returned
 
 ## Details
