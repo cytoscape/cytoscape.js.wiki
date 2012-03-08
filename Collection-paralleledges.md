@@ -6,6 +6,8 @@ Get all edges in the graph also between the nodes of any of the edges in the col
 > Gets the parallel edges
 >
 > ## edges.parallelEdges( selector )
+> Gets the parallel edges matching the specified selector  
+>
 > **selector** : A [selector](Selector) to filter the parallel edges
 
 ## Details
