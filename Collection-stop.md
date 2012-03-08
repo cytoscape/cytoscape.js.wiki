@@ -6,6 +6,7 @@ Stop any currently running animations on all elements in the collection.
 >
 > ## eles.stop( clearQueue, jumpToEnd )
 > Stops all running animations, clearing the animation queue and jumping to the end of the currently running animation as so specified  
+>
 > **clearQueue** : Whether to clear the animation queue when stopping  
 > **jumpToEnd** : Whether to set the properties of the elements to the values corresponding to if the stopped animation were to finish
 
