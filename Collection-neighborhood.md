@@ -6,6 +6,7 @@ Get the neighbourhood of the collection.
 > 
 > ## eles.openNeighborhood( selector )
 > Gets the open neighbourhood of the collection; only elements matching the selector are returned in the resultant collection  
+>
 > **selector** : The selector to match the open neighbourhood to  
 >
 > ## eles.closedNeighborhood()
@@ -13,6 +14,7 @@ Get the neighbourhood of the collection.
 > 
 > ## eles.closedNeighborhood( selector )
 > Gets the closed neighbourhood of the collection; only elements matching the selector are returned in the resultant collection  
+>
 > **selector** : The selector to match the open neighbourhood to 
 
 ## Details
