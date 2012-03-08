@@ -2,6 +2,8 @@
 Add a callback function to be called one time when an event first occurs for each element.
 
 > ## eles.one( eventType, function(eventObject) )
+> Runs the specified callback function the next time the specified event occurs for each element  
+>
 > **eventType** A list of [event types](EventType) to bind to the elements.  
 > **function(eventObject)** The callback function to be executed only the first time per element when the event occurs after binding.
 
