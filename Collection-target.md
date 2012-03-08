@@ -3,6 +3,7 @@
 Get the target node connected to this edge.
 
 > ## edge.target()
+> Gets the target node of the edge
 
 ## Details
 
