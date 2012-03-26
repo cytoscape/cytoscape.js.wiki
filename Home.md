@@ -26,6 +26,10 @@ Cytoscape Web is a jQuery UI plugin:  It gives you a reusable graph widget that 
 
 We do follow some similar philosophies with Cytoscape:  Graph style and data should be separate, and the library should provide core functionality with extensions and plugins adding more functionality on top.
 
+## Contact
+
+If you want to contact the developers of Cytoscape Web, please use the Google group, [cytoscapeweb-discuss](https://groups.google.com/forum/?fromgroups#!forum/cytoscapeweb-discuss).
+
 ## Licensing
 
 Cytoscape Web is licensed under the LGPL.  You can find the [license](https://raw.github.com/Cytoweb/cytoscapeweb/master/LGPL-LICENSE.txt) in the [source repository](https://github.com/Cytoweb/cytoscapeweb).
