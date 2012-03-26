@@ -18,6 +18,12 @@ Cytoscape Web also has graph analysis in mind:  The library contains a slew of u
 
 Cytoscape Web was developed at the [Donnelly Centre](http://tdccbr.med.utoronto.ca/) at the [University of Toronto](http://www.utoronto.ca/).
 
+## Cytoscape Web and Cytposcape
+
+Though Cytoscape Web shares its name with Cytoscape, Cytoscape Web is not Cytoscape.  Cytoscape Web is a JavaScript library for _programmers_.  It is not an app for end-users, nor can you just copy-paste some code to "automagically" make you a webapp.
+
+Cytoscape Web is a jQuery UI plugin:  It gives you a reusable graph widget that you can integrate with the rest of your webapp with your own JS+jQuery code.  The keen members of the audience will point out that this means that Cytoscape plugins &mdash; written in Java &mdash; will obviously not work in Cytoscape Web &mdash; written in Java_Script_.
+
 ## Licensing
 
 Cytoscape Web is licensed under the LGPL.  You can find the [license](https://raw.github.com/Cytoweb/cytoscapeweb/master/LGPL-LICENSE.txt) in the [source repository](https://github.com/Cytoweb/cytoscapeweb).
