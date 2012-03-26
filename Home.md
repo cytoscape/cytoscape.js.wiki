@@ -28,6 +28,8 @@ We do follow some similar philosophies with Cytoscape:  Graph style and data sho
 
 ## Contact
 
+The main developers of Cytoscape Web are [Max Franz](http://maxfranz.com) and Christian Lopes.
+
 If you want to contact the developers of Cytoscape Web, please use the Google group, [cytoscapeweb-discuss](https://groups.google.com/forum/?fromgroups#!forum/cytoscapeweb-discuss).
 
 ## Licensing
