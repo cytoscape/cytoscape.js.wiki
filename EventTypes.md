@@ -55,7 +55,7 @@ These events are custom to Cytoscape Web, and they occur on the [core](Core).
 
  * **layoutstart** : when a layout starts running
  * **layoutready** : when a layout has set positions for all the nodes
- * **layoutdone** : when a layout has finished running completely
+ * **layoutstop** : when a layout has finished running completely or otherwise stopped running
  * **load** : when a new graph is loaded via [`cy.load()`](Core-load)
  * **ready** : when a new instance of Cytoscape Web is ready to be interacted with
  * **done** : when a new instance of Cytoscape Web is ready to be interacted with and its initial layout has finished running
