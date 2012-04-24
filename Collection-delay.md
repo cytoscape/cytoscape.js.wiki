@@ -1,10 +1,11 @@
 # eles.delay()
 Add a delay in between one animation and another for all elements in the collection.
 
-> ## eles.delay( time )
+> ## eles.delay( time, function(now) )
 > Adds a delay before future animations
 >
-> **time** : The duration of the delay in milliseconds 
+> **time** : The duration of the delay in milliseconds  
+> **function(now)** : A callback function called after the delay is done where `now` is the current time
 
 ## Details
 
