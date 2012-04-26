@@ -9,7 +9,8 @@ Positions nodes continuously using the [Arbor](http://arborjs.org/) force-direct
 ```js
 var defaults = {
   ready: undefined,
-  maxSimulationTime: 1000,
+  liveUpdate: true,
+  maxSimulationTime: 8000,
   fit: true,
   padding: [ 50, 50, 50, 50 ],
   ungrabifyWhileSimulating: true,
@@ -26,6 +27,8 @@ var defaults = {
 ```
 
 ## Description of options
+
+**liveUpdate** : A boolean indicating whether to show the graph updating as the layout runs.
 
 **ready** : A callback function that executes when the layout is done.
 
