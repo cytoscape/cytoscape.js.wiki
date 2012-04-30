@@ -47,7 +47,7 @@ _stroke_ : A stroke style string (one of `"solid"`, `"dot"`, `"longdash"`, or `"
 
 _nodeshape_ : A node shape string (one of `"ellipse"`, `"rectangle"`, `"roundrectangle"`, or `"triangle"`)
 
-_arrowshape_ : An arrow shape string (one of `"none"`, `"triangle"`, `"circle"`, or `"square"`)
+_arrowshape_ : An arrow shape string (one of `"none"`, `"triangle"`, `"circle"`, `"square"`, `"tee"`, or `"diamond"`)
 
 _cursor_ : A valid CSS cursor string (e.g. `"grabbing"`, `"pointer"`, `"default"`, et cetera)
 
