@@ -23,4 +23,4 @@ A layout must trigger the `layoutready` event on the core when each node has bee
 
 ## Example
 
-See TODO
+See the [random layout](https://raw.github.com/cytoscape/cytoscapeweb/master/src/extensions/jquery.cytoscapeweb.layout.random.js).
