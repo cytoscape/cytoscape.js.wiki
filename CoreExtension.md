@@ -23,13 +23,13 @@ $.cytoscapeweb("core", "someFunctionName", function(){
 Here is a simple extension that calculates the number of nodes in the graph with a given selector.
 
 ```js
-$(function(){
+(function($){
   $.cytoscapeweb("core", "number", function( selector ){
     var cy = this;
 
     return cy.elements( selector ).size();
   });
-});
+})( jQuery );
 ```
 
 We can then use this function as normal in our application code.
