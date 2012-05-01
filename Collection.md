@@ -12,7 +12,7 @@ You can access the collection API by getting a collection from the graph.  You c
  * [Selection](CollectionSelection) : setting and getting whether elements are selected
  * [Events](CollectionEvents) : handling events
  * [Comparison](CollectionComparison) : comparing elements
- * [Graph theory](CollectionGraphTheory) : useful graph theory functions for accessing statistics of, traversing about, and modifying collections
+ * [Statistics](CollectionStatistics) : statistics about nodes and edges
 
 ## Details
 
