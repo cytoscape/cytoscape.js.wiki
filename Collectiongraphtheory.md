@@ -14,6 +14,8 @@ Get the number of elements in the collection.
 ### [eles.slice()](Collection-slice)
 Get a subset of the collection between two indices.
 
+### [eles.toArray()](Collection-toArray)
+Put the elements of the collection in an array.
 
 ## Comparison
 
