@@ -1,7 +1,7 @@
 # ele.id()
 Gets the ID of the element; a convenient shortcut to `ele.data("id")`.
 
-> ele.id()
+> ## ele.id()
 > Gets the ID of the element
 
 ## Details
