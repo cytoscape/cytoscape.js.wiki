@@ -14,6 +14,7 @@ This function triggers the specified event for all elements in the collection, e
 
 ## Examples
 
+Trigger click with extra parameters:
 ```js
 cy.nodes().bind("click", function(eventObj, param1, param2){
   console.log("Extra params: %s, %s", param1, param2);
