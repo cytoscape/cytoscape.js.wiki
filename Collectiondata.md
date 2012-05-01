@@ -6,6 +6,9 @@ Read and write client-defined data associated with the elements.
 ## [eles.removeData()](Collection-removeData)
 Deletes specified client-defined data associated with the elements.
 
+## [ele.id()](Collection-id)
+A convenient shortcut to `ele.data("id")`.
+
 ## [eles.scratch()](Collection-scratch)
 Read or write per-element data used to store things like extension state.
 
