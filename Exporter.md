@@ -1,3 +1,0 @@
-# Exporter specification
-
-TODO
