@@ -35,4 +35,4 @@ If you want to contact the developers of Cytoscape Web, please use the Google gr
 
 ## Licensing
 
-Cytoscape Web is licensed under the LGPL.  You can find the [license](https://raw.github.com/Cytoweb/cytoscapeweb/master/LGPL-LICENSE.txt) in the [source repository](https://github.com/Cytoweb/cytoscapeweb).
+Cytoscape Web is licensed under the LGPL.  You can find the [license](https://raw.github.com/cytoscape/cytoscapeweb/master/LGPL-LICENSE.txt) in the [source repository](https://github.com/Cytoweb/cytoscapeweb).
