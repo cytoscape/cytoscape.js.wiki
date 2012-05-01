@@ -1,4 +1,4 @@
-# Collection interaction & traversing
+# Collection traversing & iteration
 
 ## Iteration
 
