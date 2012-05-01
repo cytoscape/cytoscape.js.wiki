@@ -4,7 +4,8 @@
 
 * [API reference](wiki/Core) : Documentation on the Cytoscape Web core object
 * [Architecture](wiki/Architecture) : A description architecture of Cytoscape Web and how you can extend Cytoscape Web with renderers, layouts, and so on
-* [Google group](https://groups.google.com/d/forum/cytoscapeweb) : Ask questions, start discussions, and get the latest news
+* [Google group](https://groups.google.com/d/forum/cytoscapeweb) : Start discussions and get the latest news
+* Stack Overflow : [View existing questions](http://stackoverflow.com/questions/tagged/cytoscapeweb) or [ask one of your own](http://stackoverflow.com/questions/ask?tags=cytoscapeweb) with the tag `cytoscapeweb`
 
 ## About
 
