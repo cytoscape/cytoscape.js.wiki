@@ -11,14 +11,14 @@ Get the element at a particular index in the collection.
 ### [eles.size()](Collection-size)
 Get the number of elements in the collection.
 
+### [eles.empty()](Collection-empty)
+Determine whether the collection is empty.
+
 ### [eles.slice()](Collection-slice)
 Get a subset of the collection between two indices.
 
 ### [eles.toArray()](Collection-toArray)
 Put the elements of the collection in an array.
-
-### [eles.empty()](Collection-empty)
-Determine whether the collection is empty.
 
 ## Comparison
 
