@@ -8,7 +8,7 @@ The client application accesses Cytoscape Web solely through the [core API](Core
 
 The following diagram summarises the extensions of Cytoscape Web, which are discussed in further detail in the following sections.
 
-![The architecture of Cytoscape Web](https://github.com/Cytoweb/cytoscapeweb/raw/master/doc/arch.png)
+![The architecture of Cytoscape Web](https://github.com/cytoscape/cytoscapeweb/raw/master/doc/arch.png)
 
 ## The renderer
 
