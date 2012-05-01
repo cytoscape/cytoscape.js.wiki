@@ -17,6 +17,9 @@ Get a subset of the collection between two indices.
 ### [eles.toArray()](Collection-toArray)
 Put the elements of the collection in an array.
 
+### [eles.empty()](Collection-empty)
+Determine whether the collection is empty.
+
 ## Comparison
 
 ### [ele.same()](Element-same)
