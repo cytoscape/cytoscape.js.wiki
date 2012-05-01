@@ -33,8 +33,3 @@ Only extension that are included with the default distribution of Cytoscape Web 
 ## Renderers
 
 * [SVG renderer](SVGRenderer)
-
-## Exporters
-
-* [SVG exporter](SVGExporter)
-* [JSON exporter](JSONExporter)
