@@ -4,9 +4,6 @@ Pans the graph to the centre of a [collection](Collection) and adjusts the zoom 
 
 > ## cy.fit( collection )
 > **collection** : The [collection](Collection) to fit the graph to.
->
-> ## cy.fit( element )
-> **element** : The [element](Element) to fit the graph to.
 
 ## Details
 
@@ -16,6 +13,6 @@ If an empty collection or no collection is specified, then the graph is fit to a
 
 Fit the graph to the neighbourhood of node `n0`:
 ```js
-var collection = cy.node("n0").neighborhood();
+var collection = cy.$("#n0").neighborhood();
 cy.fit(collection);
 ```
