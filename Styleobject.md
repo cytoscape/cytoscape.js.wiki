@@ -70,6 +70,60 @@ _fontfamily_ : A valid CSS font family string
 _fontweight_ : A valid CSS font weight string
 
 
+### Mappers
+
+In place of a value, a mapper may be used.  A mapper allows for programatic property values within a selector in the style object.
+
+```js
+var styleObj = {
+
+  ...
+
+  selectors: {
+    "node": {
+      
+      // example continuous mapper
+      width: {
+        defaultValue: 20,
+        continuousMapper: {
+          attr: {
+            name: "weight", // the field in ele.data() to map to
+            min: 0.2, // values below this are mapped to mapped.min; calculated automatically on undefined
+            max: 0.8 // values above this are mapped to mapped.max; calculated automatically on undefined
+          },
+          mapped: {
+            min: 10, // the min value of the visual property to map to
+            max: 30 // the max value of the visual property to map to
+          }
+        }
+      },
+      
+      // example passthrough mapper that maps ele.data("label") to labelText
+      labelText: {
+        defaultValue: "",
+        passthroughMapper: "label" // field in ele.data() to map to
+      },
+
+      // example discrete mapper
+      fillColor: {
+        defaultValue: "grey",
+        discreteMapper: {
+          attr: "type", // field in ele.data() to map to
+          mapped: {
+            "foo": "red", // field value : visual property value
+            "bar": "blue"
+          }
+        }
+      }
+    },
+
+    ...
+
+  }
+};
+```
+
+
 
 ### global
 Contains global visual styles, such as the selection colour.  The list of properties available to set is as follows:
