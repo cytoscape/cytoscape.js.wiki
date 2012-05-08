@@ -2,12 +2,15 @@
 Add elements to the graph.
 
 > ## cy.add( eleObjs )
+> Adds and returns the specified elements  
 > **eleObjs** : An array of elements specified by [plain objects](ElementObject).
 > 
 > ## cy.add( eleObj )
+> Adds and returns the specified elements  
 > **eleObj** : A single element specified by a [plain object](ElementObject).
 > 
 > ## cy.add( collection )
+> Adds and returns the specified elements  
 > **collection** : A [collection](Collection) of elements.
 
 ## Details
