@@ -4,6 +4,10 @@ Get the computed visual style of the element.
 
 > ## ele.style()
 > Gets the computed [style](StyleObject) for the element
+> 
+> ## ele.style( property )
+> Gets the computed value for the specified property
+> **property** : The visual [style property](StyleObject) to get
 
 ## Details
 
