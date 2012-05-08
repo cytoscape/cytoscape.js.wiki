@@ -3,6 +3,9 @@
 ## [ele.style()](Collection-style)
 Get the computed visual style of the element.
 
+## [ele.renderedStyle()](Collection-style)
+Get the computed rendered style of the element.
+
 ## [eles.bypass()](Collection-bypass)
 Override the style of the elements by setting the bypass, or get the current bypass.
 
