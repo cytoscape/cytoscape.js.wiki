@@ -10,7 +10,7 @@ The core object has a number of functions, which are detailed in the categories 
  * [Viewport manipulation](CoreViewport) : Manipulating the view of the nodes and edges (e.g. panning and zooming)
  * [Graph manipulation](CoreGraph) : Accessing, loading, adding, and removing [elements](wiki/Element) from the graph
  * [Events](CoreEvents) : Handling events
- * [Extensions](CoreExtensions) : Extensions to the core, including layouts, styling, and exporting
+ * [Extensions](CoreExtensions) : Extensions to the core, including layouts and styling
 
 ## Other important objects
 
