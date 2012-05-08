@@ -3,7 +3,7 @@
 ## [ele.style()](Collection-style)
 Get the computed visual style of the element.
 
-## [ele.renderedStyle()](Collection-style)
+## [ele.renderedStyle()](Collection-renderedStyle)
 Get the computed rendered style of the element.
 
 ## [eles.bypass()](Collection-bypass)
