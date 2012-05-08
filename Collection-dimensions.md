@@ -1,4 +1,4 @@
-# node.dim
+# node.dimensions()
 
 Get the dimensions of the node.
 
