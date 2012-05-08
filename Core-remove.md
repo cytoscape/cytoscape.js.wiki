@@ -2,10 +2,12 @@
 Remove elements from the graph.
 
 > ## cy.remove( collection )
-> * **collection** : A [collection](Collection) of elements.
+> Removes and returns the specified elements  
+> **collection** : A [collection](Collection) of elements.
 > 
 > ## cy.remove( selector )
-> * **selector** : A [selector](Selector).
+> Removes and returns the elements specified by the selector  
+> **selector** : A [selector](Selector).
 
 ## Details
 
