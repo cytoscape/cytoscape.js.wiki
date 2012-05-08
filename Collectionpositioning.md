@@ -1,4 +1,4 @@
-# Collection dimensions & positioning
+# Collection positioning
 
 ## [node.position()](Collection-position)
 Get or set the position of the node.
@@ -8,12 +8,6 @@ Set the positions for the nodes in the collection dynamically in one call.
 
 ## [node.renderedPosition()](Collection-renderedPosition)
 Get or set the [rendered position](PositionObject) of a node or a collection of nodes.
-
-## [node.dimensions()](Collection-dimensions)
-Get the model dimensions of the node.
-
-## [node.renderedDimensions()](Collection-renderedDimensions)
-Get the rendered (i.e. on-screen) dimensions of the node.
 
 ## [node.grabbed()](Collection-grabbed)
 Get whether the node is currently grabbed, meaning the user is moving the node.
