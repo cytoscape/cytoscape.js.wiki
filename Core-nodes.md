@@ -20,15 +20,7 @@ Get particular elements with a [selector](Selector) or a [filter function](Filte
 
 If no elements in the graph match the selector, an empty [collection](Collection) is returned.
 
-The function `cy.$()` acts as an alias to `cy.filter()`:  It's just convenient to save you typing.  You could even take this further by creating an alias to `cy.filter()` yourself, i.e.
-
-```js
-var $$ = cy.filter;
-
-$$("node[ weight > 50 ]:selected").data("foo", "bar");
-```
-
-In this example, `$$` acts as an entry point to the elements of Cytoscape Web, much as `$` is an entry point to HTMLDomElements in jQuery.
+The function `cy.$()` acts as an alias to `cy.filter()`:  It's just convenient to save you typing.
 
 ## Examples
 
