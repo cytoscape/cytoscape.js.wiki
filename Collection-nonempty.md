@@ -6,7 +6,7 @@ Determines whether the collection is nonempty.
 
 ## Details
 
-This function is simply a convenient alternative to `![eles.empty()](Collection-empty)`
+This function is simply a convenient alternative to [`!eles.empty()`](Collection-empty)
 
 ## Examples
 
