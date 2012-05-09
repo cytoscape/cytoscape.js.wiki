@@ -15,6 +15,7 @@ cy.add({
   selected: false, // or true
   locked: false, // or true
   grabbable: true, // or false
+  selectable: true, // or false
   scratch: { ... }
 });
 ```
@@ -26,22 +27,12 @@ cy.add([
 
 { // 1st node
   data: { ... },
-  position: { ... },
-  group: "nodes", // or "edges"
-  bypass: { ... },
-  selected: false, // or true
-  locked: false, // or true
-  grabbable: true // or false
+  group: "nodes"
 },
 
 { // 2nd node
   data: { ... },
-  position: { ... },
-  group: "nodes", // or "edges"
-  bypass: { ... },
-  selected: false, // or true
-  locked: false, // or true
-  grabbable: true // or false
+  group: "nodes"
 }
 
 ]);
@@ -54,20 +45,10 @@ cy.add({
   nodes: [
     { // 1st node
       data: { ... },
-      position: { ... },
-      bypass: { ... },
-      selected: false, // or true
-      locked: false, // or true
-      grabbable: true // or false
     },
     
     { // 2nd node
       data: { ... },
-      position: { ... },
-      bypass: { ... },
-      selected: false, // or true
-      locked: false, // or true
-      grabbable: true // or false
     } 
   ],
   
