@@ -49,6 +49,8 @@ Get the nodes in the collection matching an optional selector.
 ### [eles.filter()](Collection-filter)
 Get elements that match a specified filter function or selector.
 
+### [eles.intersect()](Collection-intersect)
+Get the intersection of two collections.
 
 ## Edge traversing
 
