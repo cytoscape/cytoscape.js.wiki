@@ -1,13 +1,13 @@
-# edge.source()
+# edges.source()
 
 Get the source node connected to this edge.
 
-> ## edge.source()
+> ## edges.source()
 > Gets the source node of the edge 
 
 ## Details
 
-This function returns the source element (i.e. source node) connected to the edge.
+This function returns the source element (i.e. source node) connected to the edge.  When more than one edge is in the collection, all sources are included in the resultant collection.
 
 ## Example
 
