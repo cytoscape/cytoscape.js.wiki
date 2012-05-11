@@ -14,6 +14,9 @@ Get the number of elements in the collection.
 ### [eles.empty()](Collection-empty)
 Determine whether the collection is empty.
 
+### [eles.nonempty()](Collection-nonempty())
+Determines whether the collection is nonempty.
+
 ### [eles.slice()](Collection-slice)
 Get a subset of the collection between two indices.
 
