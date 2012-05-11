@@ -1,11 +1,14 @@
-# ele.same()
+# eles.same()
 
 Determine whether this element is the same as another, specified element.
 
-> ## ele.same( otherElement )
-> Gets whether the element is the same element as `otherElement`
->
-> **otherElement** : Another element to compare to
+> ## eles.same( otherEles )
+> Gets whether the collections are the same  
+> **otherEles** : The other elements to compare to
+> 
+> ## eles.same( selector )
+> Gets whether this collection is the same as the collection made by querying the graph with the specified selector  
+> **selector** : The selector to make the second collection from
 
 ## Details
 
