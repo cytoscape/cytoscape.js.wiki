@@ -3,9 +3,12 @@
 Get the edges between two sets of nodes.
 
 > ## nodes.edgesWith( otherNodes )
-> Gets edges between nodes in the collection and `otherNodes` 
->
+> Gets edges between nodes in the collection and `otherNodes`  
 > **otherNodes** : The node or collection of nodes to find connected edges for
+> 
+> ## nodes.edgesWith( selector )
+> Gets edges between nodes in the collection and nodes matching the selector  
+> **selector** : Nodes matching this selector will be used to find edges
 
 ## Details
 
