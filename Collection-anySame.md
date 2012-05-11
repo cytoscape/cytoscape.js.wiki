@@ -1,11 +1,14 @@
-# ele.anySame()
+# eles.anySame()
 
 Determine whether this collection contains any of the same elements as another collection.
 
-> ## ele.anySame( collection )
-> Gets whether any element in the collection is the same as any element in `collection`
->
+> ## eles.anySame( collection )
+> Gets whether any element in the collection is the same as any element in `collection`  
 > **collection** : The set of elements to compare to
+> 
+> ## eles.anySame( selector )
+> Gets whether any element in the collection is the same as any element in the collection built from querying the graph with the specified selector (essentially, gets whether any element in the collection matches the selector)  
+> **selector** : The selector to make the second collection from 
 
 ## Details
 
