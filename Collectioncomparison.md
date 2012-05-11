@@ -1,9 +1,6 @@
 # Collection comparison
 
-## [ele.same()](Element-same)
-Determine whether this element is the same as another, specified element.
-
-## [eles.allSame()](Collection-allSame)
+## [eles.same()](Element-same)
 Determine whether this collection contains exactly the same elements as another collection.
 
 ## [eles.anySame()](Collection-anySame)
