@@ -3,8 +3,7 @@
 Get the element at a particular index in the collection.
 
 > ## eles.eq( index )
-> Gets the element in the collection at the specified index 
->
+> Gets the element in the collection at the specified index   
 > **index** : The index of the element to get
 
 ## Details
