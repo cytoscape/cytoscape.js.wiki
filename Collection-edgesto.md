@@ -3,9 +3,12 @@
 Get the edges from this set of nodes to another set of nodes.
 
 > ## nodes.edgesTo( otherNodes )
-> Gets edges from any node in the collection to nodes in `otherNodes`
->
+> Gets edges from any node in the collection to nodes in `otherNodes`  
 > **otherNodes** : The node or collection of nodes to find connected edges for
+>
+> ## nodes.edgesTo( selector )
+> Gets edges from any node in the collection to nodes matching the specified selector  
+> **selector** : Nodes matching this selector are used to find edges
 
 ## Details
 
