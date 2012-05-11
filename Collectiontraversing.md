@@ -22,6 +22,9 @@ Put the elements of the collection in an array.
 
 ## Traversing
 
+### [eles.add()](Collection-add)
+Add two collections together to get their union.
+
 ### [eles.not()](Collection-not)
 Get a new collection without some specified elements.
 
