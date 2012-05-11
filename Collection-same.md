@@ -12,7 +12,9 @@ Determine whether this element is the same as another, specified element.
 
 ## Details
 
-This function returns true if the two elements both reference the same element.  Both `ele` and `otherElement` should be one element. 
+This function returns true if the two elements both reference the same element.  Both `ele` and `otherElement` should be one element.
+
+You can use `eles.allSame()` as an alias of `eles.same()` if you so prefer.  It may make your code easier to read in some cases.
 
 ## Examples
 
