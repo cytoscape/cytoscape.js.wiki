@@ -1,13 +1,13 @@
-# edge.target()
+# edges.target()
 
 Get the target node connected to this edge.
 
-> ## edge.target()
+> ## edges.target()
 > Gets the target node of the edge
 
 ## Details
 
-This function returns the target element (i.e. target node) connected to the edge.
+This function returns the target element (i.e. target node) connected to the edge.  When the collection contains more than one edge, the returned collection contains all targets.
 
 ## Example
 
