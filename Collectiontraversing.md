@@ -55,10 +55,10 @@ Get elements that match a specified filter function or selector.
 ### [edges.connectedNodes()](Collection-connectedNodes)
 Get the nodes connected to the edges in the collection.
 
-### [edge.source()](Collection-source)
+### [edges.source()](Collection-source)
 Get the source nodes connected to the edges in the collection.
 
-### [edge.target()](Collection-target)
+### [edges.target()](Collection-target)
 Get the target node connected to the edges in the collection.
 
 ### [edges.parallelEdges()](Collection-parallelEdges)
