@@ -2,7 +2,7 @@ A collection is an object that contains a set of [elements](Element).  For the p
 
 ## Collection API documentation
 
-You can access the collection API by getting a collection from the graph.  You can get elements via the [graph manipulation and accessor functions](Graph) in the core object API.
+You can access the collection API by getting a collection from the graph.  You can get elements via the [graph manipulation and accessor functions](CoreGraph) in the core object API.
 
  * [Graph manipulation](CollectionGraphManipulation) : adding and removing elements from the graph
  * [Data & group](CollectionData) : storing and reading client data for elements, and reading an elements' groups
