@@ -87,6 +87,12 @@ Matches selected elements.
 ### _:unselected_
 Matches elements that aren't selected.
 
+### _:selectable_
+Matches elements that are selectable.
+
+### _:unselectable_
+Matches elements that aren't selectable.
+
 ### _:locked_
 Matches [locked](Element-lock) elements.
 
