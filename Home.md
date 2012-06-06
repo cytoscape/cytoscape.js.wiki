@@ -27,7 +27,7 @@ We do follow some similar philosophies with Cytoscape:  Graph style and data sho
 
 ## Contact
 
-The main developers of cytoscape.js are [Max Franz](http://maxfranz.com) and Christian Lopes.
+The main developers of cytoscape.js are [Max Franz](http://maxfranz.com) and Christian Lopes.  Please email [Max](mailto:maxkfranz@gmail.com) if you are interested in contributing to cytoscape.js.
 
 If you want to ask a question about cytoscape.js, please [ask it on Stack Overflow](http://stackoverflow.com/questions/ask?tags=cytoscape-web), and tag your question with [`cytoscape-web`](http://stackoverflow.com/questions/tagged/cytoscape-web).
 
