@@ -2,7 +2,7 @@
 
 ## Introduction
 
-cytoscape.js uses an event-driven model with a core API.  The core has several extensions, each of which is notified of events by the core, as needed.  Extensions modify the elements in the graph and notify the core of any changes.
+Cytoscape.js uses an event-driven model with a core API.  The core has several extensions, each of which is notified of events by the core, as needed.  Extensions modify the elements in the graph and notify the core of any changes.
 
 The client application accesses cytoscape.js solely through the [core API](Core).  Clients do not access extensions directly, apart from the case where a client wishes to write his own custom extension.
 
