@@ -8,7 +8,7 @@ The client application accesses cytoscape.js solely through the [core API](Core)
 
 The following diagram summarises the extensions of cytoscape.js, which are discussed in further detail in the following sections.
 
-![The architecture of cytoscape.js](https://github.com/cytoscape/cytoscapeweb/raw/master/doc/arch.png)
+![The architecture of cytoscape.js](https://github.com/cytoscape/cytoscape.js/raw/master/doc/arch.png)
 
 ## The renderer
 
