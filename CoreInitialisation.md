@@ -5,7 +5,7 @@
 You can initialise cytoscape.js on a HTML element using the traditional jQuery style: 
 
 ```js
-$("#cy").cytoscapeweb({ // for some div with id 'cy'
+$("#cy").cytoscape({ // for some div with id 'cy'
   ready: function(cy){
     // you can access the core object API through cy
   },
@@ -18,7 +18,7 @@ This initialises cytoscape.js and returns back to you your instance of jQuery.  
 For example, 
 
 ```js
-$("#cy").cytoscapeweb(options)
+$("#cy").cytoscape(options)
   .css("background", "red")
   .css("border-color", "black"); // can use jquery functions on 'cy' div 
 ```
@@ -26,15 +26,15 @@ $("#cy").cytoscapeweb(options)
 Because this style doesn't give you access to the `cy` object outside of the callback function, there is an option to get the `cy` object from a jQuery selector.
 
 ```js
-$("#cy").cytoscapeweb(options);
-var cy = $("#cy").cytoscapeweb("get"); // now we have a global reference to `cy`
+$("#cy").cytoscape(options);
+var cy = $("#cy").cytoscape("get"); // now we have a global reference to `cy`
 ```
 
 Alternatively, you can call functions on the cytoscape.js object associated with a particular HTML element by using the jQuery function call pattern:
 
 ```js
-// pattern: $("#cy").cytoscapeweb(functionName, param1, param2, param3, ...)
-$("#cy").cytoscapeweb("elements", "[weight>20]");
+// pattern: $("#cy").cytoscape(functionName, param1, param2, param3, ...)
+$("#cy").cytoscape("elements", "[weight>20]");
 cy.elements("[weight>20]"); // functionally the same as the above line
 ```
 
@@ -51,7 +51,7 @@ Because the `ready` event may occur before you can bind to the core, you can use
 // in foo.js
 $(function(){ // on jquery ready
 
-  $("#cy").cytoscapeweb(function(eventObject){ // on cytoscape.js ready on the `cy` div
+  $("#cy").cytoscape(function(eventObject){ // on cytoscape.js ready on the `cy` div
     // this code executes when cytoscape.js is ready even though we
     // don't actually initialise cytoscape.js on the `cy` div until
     // bar.js is loaded
@@ -66,7 +66,7 @@ $(function(){ // on jquery ready
 
 // in bar.js (should be after foo.js in your js includes)
 $(function(){ // on jquery ready
-  $("#cy").cytoscapeweb(options);
+  $("#cy").cytoscape(options);
 });
 ```
 
@@ -76,7 +76,7 @@ $(function(){ // on jquery ready
 An instance of cytoscape.js has a number of options that can be set on initialisation.  They are outlined below.
 
 ```js
-$("#cy").cytoscapeweb({
+$("#cy").cytoscape({
   layout: { ... },
   renderer: { ... },
   style: { ... },
@@ -103,15 +103,15 @@ For example:
 
 ```js
 $("#cy").cy(options); // this line is functionally the same as the longer line below
-$("#cy").cytoscapeweb(options);
+$("#cy").cytoscape(options);
 
 var cy = $("#cy").cy("get"); // these lines are also the same
-var cy = $("#cy").cytoscapeweb("get");
+var cy = $("#cy").cytoscape("get");
 
 $("#cy").cy("nodes", ":selected"); // these lines are also all the same
-$("#cy").cytoscapeweb("nodes", ":selected");
+$("#cy").cytoscape("nodes", ":selected");
 $("#cy").cy("get").nodes(":selected");
-$("#cy").cytoscapeweb("get").nodes(":selected");
+$("#cy").cytoscape("get").nodes(":selected");
 ```
 
-It is important to note that if `jQuery.cy` or `jQuery.fn.cy` has already been defined, then cytoscape.js will not allow the use of the short `cy` alias to avoid naming collisions.  So if another jQuery plugin uses the `cy` name, then you have to use the full `cytoscapeweb` name to use cytoscape.js.
+It is important to note that if `jQuery.cy` or `jQuery.fn.cy` has already been defined, then cytoscape.js will not allow the use of the short `cy` alias to avoid naming collisions.  So if another jQuery plugin uses the `cy` name, then you have to use the full `cytoscape` name to use cytoscape.js.
