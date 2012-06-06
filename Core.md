@@ -1,12 +1,12 @@
-# The core Cytoscape Web object
+# The core cytoscape.js object
 
 ## Core API documentation
 
-The core object is your interface to the Cytoscape Web visualisation.  It is your entry point to Cytoscape Web:  All of Cytoscape Web's features are accessed through this object.
+The core object is your interface to the cytoscape.js visualisation.  It is your entry point to cytoscape.js:  All of cytoscape.js's features are accessed through this object.
 
 The core object has a number of functions, which are detailed in the categories below.
 
- * [Initialisation](CoreInitialisation) : Creating an instance of Cytoscape Web
+ * [Initialisation](CoreInitialisation) : Creating an instance of cytoscape.js
  * [Viewport manipulation](CoreViewport) : Manipulating the view of the nodes and edges (e.g. panning and zooming)
  * [Graph manipulation](CoreGraph) : Accessing, loading, adding, and removing [elements](wiki/Element) from the graph
  * [Events](CoreEvents) : Handling events
@@ -14,7 +14,7 @@ The core object has a number of functions, which are detailed in the categories 
 
 ## Other important objects
 
-In addition, there are a few objects that are integral to using Cytoscape Web:
+In addition, there are a few objects that are integral to using cytoscape.js:
 
  * [Collection](Collection) : A set of elements (nodes and edges)
  * [Selector](Selector) : A string used to select elements in the graph
@@ -26,7 +26,7 @@ In addition, there are a few objects that are integral to using Cytoscape Web:
 
 ## Notation
 
-This is the documentation for the core Cytoscape Web object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`), as "the core object", or simply as "the core".
+This is the documentation for the core cytoscape.js object, referred to throughout this documentation as `cy` (i.e. `var cy = ...`), as "the core object", or simply as "the core".
 
 There are several types that different functions can be executed on, and the variable names used to denote these types in the documentation are outlined below.
 
