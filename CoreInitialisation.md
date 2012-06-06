@@ -18,7 +18,7 @@ To use cytoscape.js in your HTML document, you must include the following JS:
         * `jquery.mousewheel.js`
         * `jquery.svg.js`
 		
-    * cytoscape.all[.min].js`
+    * `cytoscape.all[.min].js`
 		    
         Either the minified or unminified cytoscape.js code _with all_ dependencies.  When using this file, you do not need to include any of the dependencies for the SVG renderer.
 
