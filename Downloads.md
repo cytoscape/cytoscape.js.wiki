@@ -1,1 +1,4 @@
-TODO
+
+[2.0.0beta2](http://cytoscape.github.com/cytoscape.js/download/cytoscape.js-2.0.0beta2.zip)
+ 
+[2.0.0beta1](http://cytoscape.github.com/cytoscape.js/download/cytoscape.js-2.0.0beta1.zip)
