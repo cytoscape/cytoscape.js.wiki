@@ -1,4 +1,4 @@
-Please note that although we offer downloads of previous versions of Cytoscape.js, you should use the latest version whenever possible.  The old versions are provided for legacy reasons (i.e. you started your app on with an old version of Cytoscape.js), but we strongly suggest you use the latest version.
+Please note that although we offer downloads of previous versions of Cytoscape.js, you should use the latest version whenever possible.  The old versions are provided for legacy reasons (i.e. you started your app with an old version of Cytoscape.js), but we strongly suggest you use the latest version.
 
 ## 2.0
  * [2.0.2](http://cytoscape.github.com/cytoscape.js/download/cytoscape.js-2.0.2.zip) (latest)
