@@ -1,3 +1,0 @@
-# Renderer specification
-
-TODO
